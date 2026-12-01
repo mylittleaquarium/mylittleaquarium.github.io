@@ -3,22 +3,22 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>My Little Aquarium: 3D Sim — Download on Google Play</title>
-  <meta name="description" content="A virtual aquarium in your pocket. Raise 34 aquatic species, balance real water chemistry &amp; grow up to 300 L tanks. Available now free on Google Play; iOS coming soon." />
+  <title>My Little Aquarium: 3D Sim — Download on Google Play &amp; App Store</title>
+  <meta name="description" content="A virtual aquarium in your pocket. Raise 34 aquatic species, balance real water chemistry &amp; grow up to 300 L tanks. Available now free on Google Play and the App Store." />
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#07212B" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="My Little Aquarium: 3D Sim — Available Now on Google Play" />
-  <meta property="og:description" content="Raise 34 aquatic species, balance real water chemistry &amp; grow up to 300 L 3D tanks. Download free on Google Play now, or join the iOS launch notify list." />
+  <meta property="og:title" content="My Little Aquarium: 3D Sim — Available Now on Google Play &amp; App Store" />
+  <meta property="og:description" content="Raise 34 aquatic species, balance real water chemistry &amp; grow up to 300 L 3D tanks. Download free on Google Play and the App Store." />
   <meta property="og:url" content="https://mylittleaquarium.github.io/" />
   <meta property="og:image" content="https://mylittleaquarium.github.io/assets/og-preview.png" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@MyLilAquarium" />
-  <meta name="twitter:title" content="My Little Aquarium: 3D Sim — Available Now on Google Play" />
-  <meta name="twitter:description" content="Available now free on Google Play! Raise 34 aquatic species &amp; balance real water chemistry. iOS coming soon." />
+  <meta name="twitter:title" content="My Little Aquarium: 3D Sim — Available Now on Google Play &amp; App Store" />
+  <meta name="twitter:description" content="Available now free on Google Play &amp; the App Store! Raise 34 aquatic species &amp; balance real water chemistry." />
   <meta name="twitter:image" content="https://mylittleaquarium.github.io/assets/og-preview.png" />
 
   <link rel="icon" type="image/png" href="./assets/icon.png" />
@@ -194,19 +194,26 @@
     /* Download Focus Grid */
     .download-grid {
       display: grid;
-      grid-template-columns: 1.08fr 0.92fr;
+      grid-template-columns: 1fr 1fr;
       gap: 16px;
       margin-bottom: 24px;
-      align-items: start;
+      align-items: stretch;
     }
 
     .card {
+      display: flex;
+      flex-direction: column;
       background: var(--card-bg);
       border: 1px solid var(--border);
       border-radius: 20px;
       padding: 20px;
       backdrop-filter: blur(10px);
       box-shadow: 0 12px 28px rgba(3, 15, 20, 0.34);
+    }
+
+    #android-live-block,
+    #ios-live-block {
+      margin-top: auto;
     }
 
     .card-primary {
@@ -853,16 +860,16 @@
       </section>
 
       <!-- iOS Waitlist / Live -->
-      <section class="card" aria-labelledby="t-ios-title">
+      <section class="card card-primary" aria-labelledby="t-ios-title">
         <div class="card-head">
-          <h2 class="card-title" id="t-ios-title">🍎 iOS / App Store</h2>
-          <span class="badge badge-waitlist" id="t-ios-badge">Notify List</span>
+          <h2 class="card-title" id="t-ios-title">🍎 iOS · App Store</h2>
+          <span class="badge badge-live" id="t-ios-badge">Available Now</span>
         </div>
         <p class="card-desc" id="t-ios-desc">
-          iPhone &amp; iPad build is in App Store review — leave your email for a one-time launch alert.
+          Download My Little Aquarium on iPhone &amp; iPad directly from the App Store.
         </p>
 
-        <div id="ios-waitlist-block">
+        <div id="ios-waitlist-block" hidden>
           <iframe
             name="ios-waitlist-target"
             id="ios-waitlist-target"
@@ -914,11 +921,11 @@
           </p>
         </div>
 
-        <div id="ios-live-block" hidden>
+        <div id="ios-live-block">
           <a
             class="btn btn-primary"
             id="t-ios-live-link"
-            href="https://apps.apple.com/"
+            href="https://apps.apple.com/app/id6832643202"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -1007,7 +1014,7 @@
     </div>
   </div>
 
-  <script src="./assets/site-i18n.js?v=20261201d"></script>
+  <script src="./assets/site-i18n.js?v=20261201e"></script>
   <script>
     (function () {
       "use strict";
