@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>My Little Aquarium — Official Links &amp; Android Beta</title>
-  <meta name="description" content="Make room for a virtual aquarium in your pocket. Join the My Little Aquarium Android Closed Beta directly on Google Play or connect with our community." />
+  <title>My Little Aquarium: Fish Care — Android Beta, Screenshots &amp; Press Kit</title>
+  <meta name="description" content="Make room for a virtual aquarium in your pocket. Built in Godot 4.7 — raise 34 species, balance real water chemistry, breed morphs, join Android Closed Beta or follow iOS launch." />
   <meta name="theme-color" content="#07212B" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="My Little Aquarium — Android Beta &amp; Official Links" />
-  <meta property="og:description" content="Start with a little tank. Join our Android Closed Beta directly in 2 taps — keep all your beta progress at launch." />
+  <meta property="og:title" content="My Little Aquarium: Fish Care — Official Hub &amp; Android Beta" />
+  <meta property="og:description" content="Cozy 3D aquarium simulator in Godot 4.7. Raise 34 aquatic species, balance nitrogen cycle chemistry &amp; join Android Closed Beta in 2 taps." />
   <meta property="og:url" content="https://mylittleaquarium.github.io/" />
   <meta property="og:image" content="https://mylittleaquarium.github.io/assets/og-preview.png" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@MyLilAquarium" />
-  <meta name="twitter:title" content="My Little Aquarium — Android Beta &amp; Official Links" />
-  <meta name="twitter:description" content="Join our Android Closed Beta directly in 2 taps or visit our community." />
+  <meta name="twitter:title" content="My Little Aquarium: Fish Care — Official Hub &amp; Android Beta" />
+  <meta name="twitter:description" content="Cozy 3D aquarium simulator in Godot 4.7. Join Android Closed Beta, watch 11-language trailers &amp; browse real gameplay screenshots." />
   <meta name="twitter:image" content="https://mylittleaquarium.github.io/assets/og-preview.png" />
 
   <link rel="icon" type="image/png" href="./assets/icon.png" />
@@ -37,14 +37,18 @@
       --aqua: #26C6DA;
       --aqua-bright: #5FE3F3;
       --gold: #FFD375;
-      --gold-dark: #10323E;
+      --gold-dark: #07232E;
       --mint: #53E3B8;
-      --pill-bg: rgba(7, 29, 38, 0.72);
+      --pill-bg: rgba(7, 29, 38, 0.78);
     }
 
     * {
       box-sizing: border-box;
       -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     html, body {
@@ -54,11 +58,10 @@
       background: radial-gradient(circle at 50% -10%, #145368 0%, var(--bg-top) 42%, var(--bg-bot) 100%);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Apple SD Gothic Neo", "Noto Sans JP", "Noto Sans SC", sans-serif;
-      line-height: 1.5;
+      line-height: 1.55;
       overflow-x: hidden;
     }
 
-    /* Subtle floating ocean bubbles */
     .bubbles {
       position: fixed;
       inset: 0;
@@ -72,77 +75,80 @@
       bottom: -80px;
       border-radius: 999px;
       background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.35), rgba(95, 227, 243, 0.08) 65%, transparent 100%);
-      border: 1px solid rgba(150, 236, 248, 0.22);
+      border: 1px solid rgba(150, 236, 248, 0.2);
       animation: floatUp linear infinite;
     }
 
-    .b1 { width: 18px; height: 18px; left: 10%; animation-duration: 14s; animation-delay: 0s; }
-    .b2 { width: 10px; height: 10px; left: 26%; animation-duration: 10s; animation-delay: 3s; }
-    .b3 { width: 26px; height: 26px; left: 48%; animation-duration: 18s; animation-delay: 1s; }
-    .b4 { width: 14px; height: 14px; left: 72%; animation-duration: 12s; animation-delay: 5s; }
-    .b5 { width: 20px; height: 20px; left: 88%; animation-duration: 16s; animation-delay: 2s; }
-    .b6 { width: 8px; height: 8px; left: 61%; animation-duration: 9s; animation-delay: 6s; }
+    .b1 { width: 18px; height: 18px; left: 8%; animation-duration: 14s; }
+    .b2 { width: 12px; height: 12px; left: 26%; animation-duration: 11s; animation-delay: 2s; }
+    .b3 { width: 26px; height: 26px; left: 50%; animation-duration: 18s; animation-delay: 1s; }
+    .b4 { width: 14px; height: 14px; left: 74%; animation-duration: 13s; animation-delay: 4s; }
+    .b5 { width: 22px; height: 22px; left: 90%; animation-duration: 16s; animation-delay: 2.5s; }
 
     @keyframes floatUp {
       0% { transform: translateY(0) scale(0.9); opacity: 0; }
-      12% { opacity: 0.7; }
-      85% { opacity: 0.55; }
-      100% { transform: translateY(-112vh) scale(1.12); opacity: 0; }
+      12% { opacity: 0.65; }
+      85% { opacity: 0.45; }
+      100% { transform: translateY(-112vh) scale(1.1); opacity: 0; }
     }
 
     .wrap {
       position: relative;
       z-index: 1;
-      max-width: 480px;
+      max-width: 980px;
       margin: 0 auto;
-      padding: 16px 16px 40px;
+      padding: 18px 18px 52px;
     }
 
-    /* Top Bar */
     .topbar {
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 8px;
+      gap: 10px;
+      margin-bottom: 18px;
     }
 
-    .press-pill {
+    .nav-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill-link, .lang-wrap {
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
       background: var(--pill-bg);
       border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 5px 11px;
-      color: var(--muted);
-      font-size: 12.5px;
+      color: var(--text);
+      font-size: 13px;
       font-weight: 700;
       text-decoration: none;
       backdrop-filter: blur(8px);
-      transition: border-color 0.15s ease, color 0.15s ease;
+      transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
     }
 
-    .press-pill:hover {
+    .pill-link:hover, .lang-wrap:hover {
       border-color: var(--border-strong);
-      color: var(--text);
+      background: rgba(16, 62, 77, 0.9);
+      transform: translateY(-1px);
     }
 
-    .lang-wrap {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: var(--pill-bg);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 5px 10px;
-      backdrop-filter: blur(8px);
-    }
-
-    .lang-wrap span {
-      font-size: 14px;
-      line-height: 1;
+    .pill-press {
+      background: linear-gradient(135deg, rgba(255, 211, 117, 0.18), rgba(38, 198, 218, 0.18));
+      border-color: rgba(255, 211, 117, 0.42);
+      color: var(--gold);
     }
 
     select#lang-select {
@@ -150,8 +156,9 @@
       background: transparent;
       border: none;
       color: var(--text);
+      font: inherit;
       font-size: 13px;
-      font-weight: 600;
+      font-weight: 700;
       cursor: pointer;
       outline: none;
       padding-right: 4px;
@@ -162,16 +169,28 @@
       color: #F2FAFC;
     }
 
-    /* Hero Header */
-    .hero {
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 22px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 12px 30px rgba(3, 15, 20, 0.34);
+      margin-bottom: 18px;
+    }
+
+    .card-hero {
+      background: var(--card-hero);
+      border: 1.5px solid var(--border-strong);
       text-align: center;
-      padding: 6px 8px 20px;
+      padding: 28px 22px;
+      box-shadow: 0 18px 40px rgba(3, 18, 26, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.12);
     }
 
     .logo-frame {
-      width: min(210px, 56vw);
-      margin: 0 auto 8px;
-      filter: drop-shadow(0 10px 22px rgba(0, 0, 0, 0.42));
+      width: min(230px, 54vw);
+      margin: 0 auto 10px;
+      filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.42));
     }
 
     .logo-frame img {
@@ -181,52 +200,112 @@
     }
 
     .hero-tagline {
-      margin: 0;
-      font-size: 16px;
-      font-weight: 600;
-      color: #DFF6FA;
-      letter-spacing: 0.01em;
+      margin: 0 0 6px;
+      font-size: clamp(22px, 3.6vw, 31px);
+      font-weight: 850;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
     }
 
     .hero-sub {
-      margin: 4px 0 0;
-      font-size: 13.5px;
+      margin: 0 auto 16px;
+      max-width: 720px;
+      font-size: 15px;
       color: var(--muted);
     }
 
-    /* Cards */
-    .stack {
+    .hero-pills {
       display: flex;
-      flex-direction: column;
-      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
     }
 
-    .card {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 18px;
-      backdrop-filter: blur(10px);
-      box-shadow: 0 12px 28px rgba(3, 15, 20, 0.34);
+    .spec-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(83, 227, 184, 0.11);
+      border: 1px solid rgba(83, 227, 184, 0.3);
+      color: #D2FAF0;
+      font-size: 12px;
+      font-weight: 700;
     }
 
-    .card-hero {
-      background: var(--card-hero);
-      border: 1.5px solid var(--border-strong);
-      box-shadow: 0 16px 36px rgba(3, 18, 26, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 14px;
+      border: 1px solid transparent;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.14s ease, filter 0.14s ease;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.05);
+    }
+
+    .cta-gold {
+      background: linear-gradient(135deg, #FFE18A, #FFB84D);
+      color: var(--gold-dark);
+      box-shadow: 0 8px 20px rgba(255, 196, 86, 0.25);
+    }
+
+    .cta-aqua {
+      background: rgba(38, 198, 218, 0.18);
+      border-color: rgba(95, 227, 243, 0.45);
+      color: var(--text);
+    }
+
+    .cta-ghost {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.22);
+      color: var(--text);
+    }
+
+    /* Two-column Download Grid */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 18px;
+      margin-bottom: 18px;
+      align-items: start;
+    }
+
+    .grid-2 .card {
+      margin-bottom: 0;
     }
 
     .card-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
+      flex-wrap: wrap;
       gap: 10px;
       margin-bottom: 8px;
     }
 
     .card-title {
       margin: 0;
-      font-size: 18px;
+      font-size: 19px;
       font-weight: 800;
       letter-spacing: -0.01em;
       display: flex;
@@ -251,12 +330,6 @@
       border: 1px solid rgba(83, 227, 184, 0.42);
     }
 
-    .badge-soon {
-      background: rgba(255, 211, 117, 0.14);
-      color: var(--gold);
-      border: 1px solid rgba(255, 211, 117, 0.35);
-    }
-
     .badge-waitlist {
       background: rgba(82, 214, 240, 0.16);
       color: #8DEEFF;
@@ -269,7 +342,7 @@
       color: var(--muted);
     }
 
-    /* Gameplay Preview Strip */
+    /* Fresh preview thumbnails inside Android card */
     .preview-strip {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -285,12 +358,15 @@
     }
 
     .preview-frame {
-      position: relative;
-      border-radius: 11px;
+      display: block;
+      width: 100%;
+      padding: 0;
+      border-radius: 10px;
       overflow: hidden;
       border: 1px solid rgba(114, 218, 238, 0.34);
       background: #08242E;
       aspect-ratio: 16 / 9;
+      cursor: pointer;
       box-shadow: 0 4px 12px rgba(3, 15, 20, 0.36);
     }
 
@@ -299,10 +375,15 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      transition: transform 0.18s ease;
+    }
+
+    .preview-frame:hover img {
+      transform: scale(1.05);
     }
 
     .preview-caption {
-      font-size: 10.5px;
+      font-size: 11px;
       font-weight: 600;
       color: var(--muted);
       text-align: center;
@@ -331,14 +412,6 @@
       font-size: 11px;
       font-weight: 700;
       line-height: 1.2;
-    }
-
-    .trust-note {
-      margin: 8px 2px 0;
-      font-size: 11.5px;
-      color: var(--dim);
-      line-height: 1.4;
-      text-align: center;
     }
 
     .steps {
@@ -370,9 +443,7 @@
       box-shadow: 0 8px 20px rgba(255, 196, 86, 0.25);
     }
 
-    .btn-primary:hover {
-      filter: brightness(1.04);
-    }
+    .btn-primary:hover { filter: brightness(1.04); }
 
     .btn-aqua {
       background: linear-gradient(135deg, #2AD0E4 0%, #1599B8 100%);
@@ -380,18 +451,17 @@
       box-shadow: 0 8px 20px rgba(38, 198, 218, 0.24);
     }
 
-    .btn-aqua:hover {
-      filter: brightness(1.05);
-    }
+    .btn-aqua:hover { filter: brightness(1.05); }
 
     .btn-secondary {
-      background: rgba(8, 34, 44, 0.78);
+      background: rgba(6, 25, 33, 0.78);
       color: var(--text);
-      border: 1px solid rgba(114, 218, 238, 0.28);
+      border: 1px solid rgba(114, 218, 238, 0.26);
     }
 
     .btn-secondary:hover {
       border-color: rgba(114, 218, 238, 0.6);
+      transform: translateY(-1px);
     }
 
     .btn-left {
@@ -413,50 +483,25 @@
       flex-shrink: 0;
     }
 
-    .btn-primary .step-num {
-      background: rgba(16, 50, 62, 0.16);
-      color: var(--gold-dark);
-    }
+    .btn-primary .step-num { background: rgba(16, 50, 62, 0.16); color: var(--gold-dark); }
+    .btn-aqua .step-num { background: rgba(6, 33, 43, 0.16); color: #06212B; }
 
-    .btn-aqua .step-num {
-      background: rgba(6, 33, 43, 0.16);
-      color: #06212B;
-    }
+    .btn-icon { font-size: 19px; flex-shrink: 0; line-height: 1; }
+    .btn-text { display: flex; flex-direction: column; min-width: 0; }
+    .btn-label { font-size: 14.5px; line-height: 1.25; }
+    .btn-sub { font-size: 11.5px; font-weight: 500; opacity: 0.84; margin-top: 2px; line-height: 1.3; }
+    .arrow { font-size: 18px; font-weight: 800; flex-shrink: 0; opacity: 0.85; }
 
-    .btn-icon {
-      font-size: 19px;
-      flex-shrink: 0;
-      line-height: 1;
-    }
-
-    .btn-text {
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
-
-    .btn-label {
-      font-size: 14.5px;
-      line-height: 1.25;
-    }
-
-    .btn-sub {
+    .trust-note {
+      margin: 9px 2px 0;
       font-size: 11.5px;
-      font-weight: 500;
-      opacity: 0.84;
-      margin-top: 2px;
-      line-height: 1.3;
-    }
-
-    .arrow {
-      font-size: 18px;
-      font-weight: 800;
-      flex-shrink: 0;
-      opacity: 0.85;
+      color: var(--dim);
+      line-height: 1.4;
+      text-align: center;
     }
 
     .direct-store-row {
-      margin-top: 8px;
+      margin: 8px 0 0;
       text-align: center;
       font-size: 12.5px;
       color: var(--dim);
@@ -468,32 +513,18 @@
       text-decoration: none;
     }
 
-    .direct-store-row a:hover {
-      text-decoration: underline;
-    }
+    .direct-store-row a:hover { text-decoration: underline; }
 
-    /* Helper / Fallback Box */
     .helper-box {
-      margin-top: 14px;
+      margin-top: 12px;
       padding: 13px 14px;
       border-radius: 15px;
       background: rgba(6, 25, 33, 0.72);
       border: 1px dashed rgba(114, 218, 238, 0.3);
     }
 
-    .helper-title {
-      margin: 0 0 5px;
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--aqua-bright);
-    }
-
-    .helper-tip {
-      margin: 0 0 10px;
-      font-size: 12px;
-      color: var(--muted);
-      line-height: 1.45;
-    }
+    .helper-title { margin: 0 0 5px; font-size: 12.5px; font-weight: 700; color: var(--aqua-bright); }
+    .helper-tip { margin: 0 0 10px; font-size: 12px; color: var(--muted); line-height: 1.45; }
 
     .gmail-btn {
       display: flex;
@@ -512,67 +543,39 @@
       text-align: center;
     }
 
-    .gmail-btn:hover {
-      background: rgba(255, 255, 255, 0.14);
-    }
+    .gmail-btn:hover { background: rgba(255, 255, 255, 0.14); }
 
-    .support-row {
-      margin: 8px 0 0;
-      text-align: center;
-      font-size: 11.5px;
-      color: var(--dim);
-    }
+    .support-row { margin: 8px 0 0; text-align: center; font-size: 11.5px; color: var(--dim); }
+    .support-row a { color: var(--muted); text-decoration: underline; }
 
-    .support-row a {
-      color: var(--muted);
-      text-decoration: underline;
-    }
-
-    /* Compact iOS & Community cards */
-    .ios-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .ios-desc {
-      margin: 6px 0 12px;
-      font-size: 13.5px;
-      color: var(--muted);
-    }
-
+    /* iOS Form */
     .ios-form {
       display: flex;
-      gap: 8px;
-      align-items: stretch;
+      flex-direction: column;
+      gap: 9px;
     }
 
     .ios-input {
-      flex: 1 1 auto;
-      min-width: 0;
+      width: 100%;
       padding: 12px 14px;
       border-radius: 13px;
       border: 1px solid rgba(154, 226, 235, 0.34);
       background: rgba(4, 20, 27, 0.72);
       color: var(--text);
       font: inherit;
-      font-size: 16px;
+      font-size: 15.5px;
       outline: none;
       transition: border-color 0.15s ease, box-shadow 0.15s ease;
     }
 
-    .ios-input::placeholder {
-      color: rgba(176, 216, 224, 0.62);
-    }
-
+    .ios-input::placeholder { color: rgba(176, 216, 224, 0.62); }
     .ios-input:focus {
       border-color: var(--aqua);
       box-shadow: 0 0 0 3px rgba(56, 200, 216, 0.22);
     }
 
     .ios-submit {
-      flex-shrink: 0;
+      width: 100%;
       border: none;
       border-radius: 13px;
       padding: 12px 16px;
@@ -584,23 +587,10 @@
       background: linear-gradient(135deg, #FFE18A, #FFB84D);
       box-shadow: 0 6px 16px rgba(255, 196, 86, 0.28);
       transition: transform 0.14s ease, filter 0.14s ease, opacity 0.14s ease;
-      white-space: nowrap;
     }
 
-    .ios-submit:hover {
-      transform: translateY(-1px);
-      filter: brightness(1.04);
-    }
-
-    .ios-submit:active {
-      transform: translateY(0);
-    }
-
-    .ios-submit:disabled {
-      opacity: 0.72;
-      cursor: default;
-      transform: none;
-    }
+    .ios-submit:hover { transform: translateY(-1px); filter: brightness(1.04); }
+    .ios-submit:disabled { opacity: 0.72; cursor: default; transform: none; }
 
     .ios-status {
       margin-top: 10px;
@@ -623,25 +613,193 @@
       color: #FFD1D1;
     }
 
-    @media (max-width: 480px) {
-      .ios-form {
-        flex-direction: column;
-      }
-      .ios-submit {
-        width: 100%;
-      }
+    /* Section Headers & Galleries */
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      margin-bottom: 14px;
     }
 
-    .social-list {
+    .section-head h2 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-sub {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .shot-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .shot-card {
+      background: rgba(6, 25, 33, 0.74);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      overflow: hidden;
       display: flex;
       flex-direction: column;
-      gap: 9px;
+    }
+
+    .shot-thumb {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: #041319;
+      cursor: pointer;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+    }
+
+    .shot-thumb img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.2s ease;
+    }
+
+    .shot-thumb:hover img { transform: scale(1.04); }
+
+    .shot-foot {
+      padding: 9px 11px;
+      font-size: 12.5px;
+      color: var(--muted);
+      font-weight: 600;
+      text-align: center;
+    }
+
+    /* Trailer tabs */
+    .tab-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .tab-btn {
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(6, 25, 33, 0.72);
+      color: var(--muted);
+      font: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: border-color 0.14s ease, background 0.14s ease, color 0.14s ease;
+    }
+
+    .tab-btn:hover { border-color: var(--border-strong); color: var(--text); }
+
+    .tab-btn.active {
+      background: rgba(38, 198, 218, 0.24);
+      border-color: var(--aqua-bright);
+      color: var(--text);
+    }
+
+    .video-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(114, 218, 238, 0.25);
+      background: #041319;
+    }
+
+    .video-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .video-links {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px 16px;
+      font-size: 13px;
+      color: var(--dim);
+    }
+
+    .video-links a {
+      color: var(--aqua-bright);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .video-links a:hover { text-decoration: underline; }
+
+    /* Features Grid */
+    .feat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .feat-card {
+      background: rgba(6, 25, 33, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .feat-icon {
+      font-size: 22px;
+      line-height: 1;
+    }
+
+    .feat-card h3 {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .feat-card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.48;
+    }
+
+    /* Community 2-col grid */
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .btn-press-highlight {
+      border-color: rgba(255, 211, 117, 0.4);
+      background: linear-gradient(135deg, rgba(255, 211, 117, 0.11), rgba(10, 44, 56, 0.85));
     }
 
     .footer {
       margin-top: 22px;
       text-align: center;
-      font-size: 12px;
+      font-size: 12.5px;
       color: var(--dim);
       display: flex;
       flex-direction: column;
@@ -655,14 +813,81 @@
       gap: 12px;
     }
 
-    .footer a {
-      color: var(--muted);
-      text-decoration: none;
+    .footer a { color: var(--muted); text-decoration: none; }
+    .footer a:hover { text-decoration: underline; color: var(--text); }
+
+    /* Lightbox */
+    .lightbox[hidden] { display: none; }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(3, 12, 16, 0.9);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
     }
 
-    .footer a:hover {
-      text-decoration: underline;
+    .lightbox-inner {
+      max-width: min(1040px, 96vw);
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .lightbox-inner img {
+      max-width: 100%;
+      max-height: 78vh;
+      border-radius: 14px;
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.65);
+    }
+
+    .lightbox-bar {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
       color: var(--text);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .lightbox-actions { display: flex; align-items: center; gap: 8px; }
+
+    .lb-btn {
+      padding: 7px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: rgba(12, 48, 60, 0.92);
+      color: var(--text);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .lb-btn:hover { background: rgba(24, 84, 102, 0.95); }
+
+    @media (max-width: 900px) {
+      .grid-2 { grid-template-columns: 1fr; }
+      .shot-grid-3, .feat-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 560px) {
+      .wrap { padding: 14px 12px 40px; }
+      .card { padding: 16px; border-radius: 18px; }
+      .shot-grid-3, .feat-grid, .social-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .cta-btn { width: 100%; }
     }
   </style>
 </head>
@@ -673,77 +898,84 @@
     <div class="bubble b3"></div>
     <div class="bubble b4"></div>
     <div class="bubble b5"></div>
-    <div class="bubble b6"></div>
   </div>
 
   <main class="wrap">
-    <div class="topbar">
-      <a class="press-pill" id="t-press-top" href="./press/">📰 Press Kit</a>
-      <label class="lang-wrap" aria-label="Language">
-        <span aria-hidden="true">🌐</span>
-        <select id="lang-select" aria-label="Language">
-          <option value="en">English</option>
-          <option value="tr">Türkçe</option>
-          <option value="de">Deutsch</option>
-          <option value="fr">Français</option>
-          <option value="es">Español</option>
-          <option value="pt">Português</option>
-          <option value="it">Italiano</option>
-          <option value="ru">Русский</option>
-          <option value="ja">日本語</option>
-          <option value="ko">한국어</option>
-          <option value="zh">简体中文</option>
-        </select>
-      </label>
-    </div>
+    <nav class="topbar" aria-label="Primary navigation">
+      <div class="nav-links">
+        <a class="pill-link" href="#download" id="t-nav-dl">Play / Beta</a>
+        <a class="pill-link" href="#screenshots" id="t-nav-shots">Screenshots</a>
+        <a class="pill-link" href="#trailer" id="t-nav-trailer">Trailer</a>
+        <a class="pill-link" href="#features" id="t-nav-feat">Features</a>
+        <a class="pill-link" href="#community" id="t-nav-comm">Community</a>
+      </div>
+      <div class="topbar-right">
+        <a class="pill-link pill-press" id="t-press-top" href="./press/">📰 Press Kit</a>
+        <label class="lang-wrap" aria-label="Language">
+          <span aria-hidden="true">🌐</span>
+          <select id="lang-select" aria-label="Language"></select>
+        </label>
+      </div>
+    </nav>
 
-    <header class="hero">
+    <section class="card card-hero">
       <div class="logo-frame">
         <img src="./assets/logo.png" alt="My Little Aquarium" />
       </div>
-      <p class="hero-tagline" id="t-tagline">A virtual aquarium in your pocket</p>
-      <p class="hero-sub" id="t-sub">Start small, grow together • Raise fry, plants &amp; explore</p>
-    </header>
+      <h1 class="hero-tagline" id="t-tagline">Make room for a virtual aquarium in your pocket</h1>
+      <p class="hero-sub" id="t-sub">Built in Godot 4.7 • Raise 34 species, balance live water chemistry &amp; grow up to 300 L tanks</p>
+      <div class="hero-pills">
+        <span class="spec-pill" id="t-pill-species">🐠 34 Species</span>
+        <span class="spec-pill" id="t-pill-chem">🧪 Real Nitrogen Cycle</span>
+        <span class="spec-pill" id="t-pill-langs">🌐 11 Languages</span>
+        <span class="spec-pill" id="t-pill-fair">💎 Zero Pay-to-Win</span>
+      </div>
+      <div class="cta-row">
+        <a class="cta-btn cta-gold" href="#download" id="t-hero-android">🧪 Join Android Beta</a>
+        <a class="cta-btn cta-aqua" href="#download" id="t-hero-ios">🍎 iOS Notify List</a>
+        <a class="cta-btn cta-ghost" href="#trailer" id="t-hero-trailer">🎬 Watch Trailer</a>
+      </div>
+    </section>
 
-    <div class="stack">
-      <!-- Card 1: Direct Android Closed Beta -->
-      <section class="card card-hero" aria-labelledby="t-beta-title">
+    <div class="grid-2" id="download">
+      <!-- Android Closed Beta / Live Card -->
+      <section class="card" aria-labelledby="t-beta-title">
         <div class="card-head">
-          <h1 class="card-title" id="t-beta-title">🧪 Android Closed Beta</h1>
+          <h2 class="card-title" id="t-beta-title">🧪 Android Closed Beta</h2>
           <span class="badge badge-live" id="t-beta-badge">Open Now</span>
         </div>
         <p class="card-desc" id="t-beta-desc">
           Direct Google Play access in 2 taps. All your aquariums &amp; progress carry over permanently at launch.
         </p>
 
-        <div class="preview-strip" aria-label="In-game screenshots">
-          <figure class="preview-item">
-            <div class="preview-frame">
-              <img src="./assets/preview_forest_neons.jpg" alt="Planted Forest aquarium with Neon Tetras" />
-            </div>
-            <figcaption class="preview-caption" id="t-prev1">Forest Tank</figcaption>
-          </figure>
-          <figure class="preview-item">
-            <div class="preview-frame">
-              <img src="./assets/preview_zen_night.jpg" alt="Zen night tank with auto clip-on LED glow" loading="lazy" />
-            </div>
-            <figcaption class="preview-caption" id="t-prev2">Day/Night LED</figcaption>
-          </figure>
-          <figure class="preview-item">
-            <div class="preview-frame">
-              <img src="./assets/preview_coastal_betta.jpg" alt="Coastal tank with Betta and living plants" loading="lazy" />
-            </div>
-            <figcaption class="preview-caption" id="t-prev3">Coastal Care</figcaption>
-          </figure>
-        </div>
-
-        <div class="perks-row">
-          <span class="perk-pill" id="t-perk1">💾 Progress Saved</span>
-          <span class="perk-pill" id="t-perk2">⚡ 10s Access</span>
-          <span class="perk-pill" id="t-perk3">🔒 Zero Spam</span>
-        </div>
-
         <div id="android-beta-block">
+          <div class="preview-strip" aria-label="In-game gameplay highlights">
+            <figure class="preview-item">
+              <button class="preview-frame" type="button" data-shot-index="0" aria-label="Coastal Starter Tank">
+                <img src="./assets/ingame/01-coastal-30l.jpg" alt="Coastal 30L Betta aquarium" />
+              </button>
+              <figcaption class="preview-caption" id="t-prev1">Coastal Starter Tank (30 L)</figcaption>
+            </figure>
+            <figure class="preview-item">
+              <button class="preview-frame" type="button" data-shot-index="2" aria-label="Zen Midnight LED Tank">
+                <img src="./assets/ingame/03-zen-night-300l.jpg" alt="Zen 300L night tank with Discus and rare morph" loading="lazy" />
+              </button>
+              <figcaption class="preview-caption" id="t-prev2">Zen Midnight LED (300 L)</figcaption>
+            </figure>
+            <figure class="preview-item">
+              <button class="preview-frame" type="button" data-shot-index="3" aria-label="Living Breeding & Fry">
+                <img src="./assets/ingame/04-living-breeding.jpg" alt="Live fish breeding with eggs, bubble nest and fry" loading="lazy" />
+              </button>
+              <figcaption class="preview-caption" id="t-prev3">Breeding &amp; Fry</figcaption>
+            </figure>
+          </div>
+
+          <div class="perks-row">
+            <span class="perk-pill" id="t-perk1">💾 Progress Saved</span>
+            <span class="perk-pill" id="t-perk2">⚡ 10s Access</span>
+            <span class="perk-pill" id="t-perk3">🔒 Zero Spam</span>
+          </div>
+
           <div class="steps">
             <a
               class="btn btn-primary"
@@ -795,14 +1027,14 @@
           <div class="helper-box">
             <p class="helper-title" id="t-helper-title">Using Instagram’s built-in browser?</p>
             <p class="helper-tip" id="t-helper-tip">
-              If Google asks you to sign in, tap ⋮ at top right and choose "Open in external browser", or join in 1 tap with your Gmail app below:
+              If Google asks you to sign in, tap ⋮ at top right and choose "Open in browser", or join with your Gmail app below:
             </p>
             <a
               class="gmail-btn"
               href="mailto:mylittleaquarium-beta+subscribe@googlegroups.com?subject=Join%20My%20Little%20Aquarium%20Beta&body=Subscribe"
             >
               <span aria-hidden="true">✉️</span>
-              <span id="t-gmail-btn">Join Automatically via Gmail App (+Reply Confirmation)</span>
+              <span id="t-gmail-btn">Join via Gmail App (Reply to Confirm)</span>
             </a>
             <p class="support-row">
               <span id="t-support-pre">Need help?</span>
@@ -834,13 +1066,13 @@
         </div>
       </section>
 
-      <!-- Card 2: iOS Status & Launch Waitlist -->
+      <!-- iOS Waitlist / Live Card -->
       <section class="card" aria-labelledby="t-ios-title">
         <div class="card-head">
           <h2 class="card-title" id="t-ios-title">🍎 iOS / App Store</h2>
           <span class="badge badge-waitlist" id="t-ios-badge">Notify List</span>
         </div>
-        <p class="ios-desc" id="t-ios-desc">
+        <p class="card-desc" id="t-ios-desc">
           iPhone &amp; iPad version is in App Store review — leave your email to get notified the moment it launches.
         </p>
 
@@ -883,7 +1115,7 @@
           <div id="ios-status" class="ios-status" role="status" aria-live="polite" hidden></div>
 
           <p class="trust-note" id="t-ios-trust">
-            🔒 One-time iOS launch alert only — zero spam. For Android Beta, use the Android section above.
+            🔒 One-time iOS launch alert only — zero spam. For Android Beta, use the Android section.
           </p>
 
           <p class="direct-store-row">
@@ -915,1015 +1147,578 @@
           </a>
         </div>
       </section>
-
-      <!-- Card 3: Separate Community & Social -->
-      <section class="card" aria-labelledby="t-comm-title">
-        <div class="card-head">
-          <h2 class="card-title" id="t-comm-title">💬 Community &amp; Social</h2>
-        </div>
-        <p class="card-desc" id="t-comm-desc">
-          Optional spaces to share tanks, suggestions, and follow updates.
-        </p>
-
-        <div class="social-list">
-          <a
-            class="btn btn-secondary"
-            href="https://discord.gg/ZMyXMDa5DD"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <div class="btn-left">
-              <span class="btn-icon" aria-hidden="true">🫧</span>
-              <div class="btn-text">
-                <span class="btn-label" id="t-discord-label">Official Discord Community</span>
-                <span class="btn-sub" id="t-discord-sub">11 language chats &amp; player showcase</span>
-              </div>
-            </div>
-            <span class="arrow" aria-hidden="true">↗</span>
-          </a>
-
-          <a
-            class="btn btn-secondary"
-            href="https://x.com/MyLilAquarium"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <div class="btn-left">
-              <span class="btn-icon" aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-              </span>
-              <div class="btn-text">
-                <span class="btn-label" id="t-x-label">X (Twitter) · @MyLilAquarium</span>
-                <span class="btn-sub" id="t-x-sub">News, dev updates &amp; announcements</span>
-              </div>
-            </div>
-            <span class="arrow" aria-hidden="true">↗</span>
-          </a>
-
-          <a
-            class="btn btn-secondary"
-            href="https://www.instagram.com/mylilaquariumgame/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <div class="btn-left">
-              <span class="btn-icon" aria-hidden="true">📸</span>
-              <div class="btn-text">
-                <span class="btn-label" id="t-ig-label">Instagram · @mylilaquariumgame</span>
-                <span class="btn-sub" id="t-ig-sub">Updates, reels &amp; aquarium tips</span>
-              </div>
-            </div>
-            <span class="arrow" aria-hidden="true">↗</span>
-          </a>
-
-          <a
-            class="btn btn-secondary"
-            href="https://www.tiktok.com/@mylilaquariumgame"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <div class="btn-left">
-              <span class="btn-icon" aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
-              </span>
-              <div class="btn-text">
-                <span class="btn-label" id="t-tt-label">TikTok · @mylilaquariumgame</span>
-                <span class="btn-sub" id="t-tt-sub">Devlogs, cozy clips &amp; updates</span>
-              </div>
-            </div>
-            <span class="arrow" aria-hidden="true">↗</span>
-          </a>
-
-          <a
-            class="btn btn-secondary"
-            href="https://www.youtube.com/@MyLilAquarium"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <div class="btn-left">
-              <span class="btn-icon" aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-              </span>
-              <div class="btn-text">
-                <span class="btn-label" id="t-yt-label">YouTube · @MyLilAquarium</span>
-                <span class="btn-sub" id="t-yt-sub">Trailers, Shorts &amp; gameplay videos</span>
-              </div>
-            </div>
-            <span class="arrow" aria-hidden="true">↗</span>
-          </a>
-        </div>
-      </section>
     </div>
+
+    <!-- Real In-Game Screenshots Gallery -->
+    <section class="card" id="screenshots" aria-labelledby="t-ingame-title">
+      <div class="section-head">
+        <div>
+          <h2 id="t-ingame-title">📸 In-Game Screenshots</h2>
+          <p class="section-sub" id="t-ingame-sub">Real unedited 3D gameplay captures (click to enlarge)</p>
+        </div>
+      </div>
+      <div class="shot-grid-3" id="ingame-grid"></div>
+    </section>
+
+    <!-- 11-Language Official Gameplay Trailer -->
+    <section class="card" id="trailer" aria-labelledby="t-trailer-title">
+      <div class="section-head">
+        <div>
+          <h2 id="t-trailer-title">🎬 Official Gameplay Trailer</h2>
+          <p class="section-sub" id="t-trailer-sub">Switch language anytime to preview any of the 11 localized trailers</p>
+        </div>
+      </div>
+      <div class="tab-row" id="trailer-tabs" role="tablist" aria-label="Trailer languages"></div>
+      <div class="video-frame">
+        <iframe
+          id="trailer-iframe"
+          src="https://www.youtube-nocookie.com/embed/3K7vg5jYtp0?rel=0"
+          title="My Little Aquarium Official Gameplay Trailer"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          loading="lazy"
+        ></iframe>
+      </div>
+      <div class="video-links">
+        <span><span id="t-trailer-note">Playing localized trailer:</span> <strong id="t-trailer-active-lang">EN</strong></span>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;">
+          <a href="https://www.youtube.com/watch?v=3K7vg5jYtp0" target="_blank" rel="noopener noreferrer" id="t-trailer-yt">Watch Trailer on YouTube ↗</a>
+          <a href="https://www.youtube.com/shorts/Ru0I7ILa8fw" target="_blank" rel="noopener noreferrer" id="t-trailer-short">Latest Short: Bristlenose Pleco Breeding ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features Showcase -->
+    <section class="card" id="features" aria-labelledby="t-features-title">
+      <div class="section-head">
+        <div>
+          <h2 id="t-features-title">✨ Core Aquarium Simulation Features</h2>
+          <p class="section-sub" id="t-features-sub">Designed for real aquarium hobbyists and cozy-sim fans alike — no energy bars, no paywalls.</p>
+        </div>
+      </div>
+      <div class="feat-grid">
+        <article class="feat-card">
+          <div class="feat-icon" aria-hidden="true">🐠</div>
+          <h3 id="t-f1-title">34 Aquatic Species</h3>
+          <p id="t-f1-desc">Freshwater community fish, labyrinth fish, plecos, cichlids, dwarf/amano shrimp, and snails — each with distinct care &amp; tank-size needs.</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-icon" aria-hidden="true">🧪</div>
+          <h3 id="t-f2-title">Real Water Chemistry</h3>
+          <p id="t-f2-desc">Live nitrogen cycle (ammonia → nitrite → nitrate), pH, GH, KH, temperature, dissolved oxygen, water changes, and filter upkeep.</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-icon" aria-hidden="true">🧬</div>
+          <h3 id="t-f3-title">Living Breeding &amp; 5% Rare Morphs</h3>
+          <p id="t-f3-desc">6 visible strategies (livebearers, bubble nesters, cave spawners, mouthbrooders, leaf/substrate spawners, scatterers) plus collectible rare color variants.</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-icon" aria-hidden="true">🌿</div>
+          <h3 id="t-f4-title">5 Tank Sizes (30 L – 300 L)</h3>
+          <p id="t-f4-desc">Aquascape freely with 10 living plant species (that consume nitrates &amp; oxygenate water) and 3D caves/decorations.</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-icon" aria-hidden="true">📷</div>
+          <h3 id="t-f5-title">Photo Studio &amp; Explore</h3>
+          <p id="t-f5-desc">Frame macro shots in-game, hide UI to share tanks, and visit other keepers’ aquariums.</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-icon" aria-hidden="true">🏆</div>
+          <h3 id="t-f6-title">Breeder’s Orders &amp; Care Goals</h3>
+          <p id="t-f6-desc">Raise healthy specimens for reputation and gold without stamina bars or paywalls.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Community, Social & Press -->
+    <section class="card" id="community" aria-labelledby="t-comm-title">
+      <div class="section-head">
+        <div>
+          <h2 id="t-comm-title">💬 Community, Updates &amp; Press</h2>
+          <p class="section-sub" id="t-comm-desc">Share tank builds, send suggestions, or grab logos and screenshots in our Press Kit.</p>
+        </div>
+      </div>
+
+      <div class="social-grid">
+        <a class="btn btn-secondary" href="https://discord.gg/ZMyXMDa5DD" target="_blank" rel="noopener noreferrer">
+          <div class="btn-left">
+            <span class="btn-icon" aria-hidden="true">🫧</span>
+            <div class="btn-text">
+              <span class="btn-label" id="t-discord-label">Official Discord Community</span>
+              <span class="btn-sub" id="t-discord-sub">11 language chats &amp; player showcase</span>
+            </div>
+          </div>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="btn btn-secondary" href="https://x.com/MyLilAquarium" target="_blank" rel="noopener noreferrer">
+          <div class="btn-left">
+            <span class="btn-icon" aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </span>
+            <div class="btn-text">
+              <span class="btn-label" id="t-x-label">X (Twitter) · @MyLilAquarium</span>
+              <span class="btn-sub" id="t-x-sub">News, dev updates &amp; announcements</span>
+            </div>
+          </div>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="btn btn-secondary" href="https://www.instagram.com/mylilaquariumgame/" target="_blank" rel="noopener noreferrer">
+          <div class="btn-left">
+            <span class="btn-icon" aria-hidden="true">📸</span>
+            <div class="btn-text">
+              <span class="btn-label" id="t-ig-label">Instagram · @mylilaquariumgame</span>
+              <span class="btn-sub" id="t-ig-sub">Updates, reels &amp; aquarium tips</span>
+            </div>
+          </div>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="btn btn-secondary" href="https://www.tiktok.com/@mylilaquariumgame" target="_blank" rel="noopener noreferrer">
+          <div class="btn-left">
+            <span class="btn-icon" aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+            </span>
+            <div class="btn-text">
+              <span class="btn-label" id="t-tt-label">TikTok · @mylilaquariumgame</span>
+              <span class="btn-sub" id="t-tt-sub">Devlogs, cozy clips &amp; updates</span>
+            </div>
+          </div>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="btn btn-secondary" href="https://www.youtube.com/@MyLilAquarium" target="_blank" rel="noopener noreferrer">
+          <div class="btn-left">
+            <span class="btn-icon" aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </span>
+            <div class="btn-text">
+              <span class="btn-label" id="t-yt-label">YouTube · @MyLilAquarium</span>
+              <span class="btn-sub" id="t-yt-sub">Trailers, Shorts &amp; gameplay videos</span>
+            </div>
+          </div>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="btn btn-secondary btn-press-highlight" id="t-press-card-link" href="./press/">
+          <div class="btn-left">
+            <span class="btn-icon" aria-hidden="true">📰</span>
+            <div class="btn-text">
+              <span class="btn-label" id="t-press-cta-label">Press &amp; Creator Kit (.zip)</span>
+              <span class="btn-sub" id="t-press-cta-sub">Logos, 11-lang screenshots &amp; fact sheet</span>
+            </div>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
 
     <footer class="footer">
       <div class="footer-links">
-        <a
-          id="t-press-footer"
-          href="./press/"
-        >Press Kit</a>
+        <a id="t-press-footer" href="./press/">Press Kit</a>
         <span>•</span>
-        <a
-          id="t-privacy"
-          href="https://my-little-aquarium-privacy.fearlessosprey8.chatgpt.site/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >Privacy Policy</a>
+        <a id="t-privacy" href="https://my-little-aquarium-privacy.fearlessosprey8.chatgpt.site/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
         <span>•</span>
-        <a
-          id="t-rules"
-          href="https://my-little-aquarium-privacy.fearlessosprey8.chatgpt.site/community.html"
-          target="_blank"
-          rel="noopener noreferrer"
-        >Community Rules</a>
+        <a id="t-rules" href="https://my-little-aquarium-privacy.fearlessosprey8.chatgpt.site/community.html" target="_blank" rel="noopener noreferrer">Community Rules</a>
       </div>
-      <div>My Little Aquarium: Fish Care · Ali Çağatay Yılmaz</div>
+      <div>My Little Aquarium: Fish Care · Ali Çağatay Yılmaz · <a href="mailto:yilmazalicagatay@gmail.com">yilmazalicagatay@gmail.com</a></div>
     </footer>
   </main>
 
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+    <div class="lightbox-inner">
+      <img id="lb-img" src="" alt="" />
+      <div class="lightbox-bar">
+        <span id="lb-caption"></span>
+        <div class="lightbox-actions">
+          <button class="lb-btn" type="button" id="lb-prev" aria-label="Previous">←</button>
+          <button class="lb-btn" type="button" id="lb-next" aria-label="Next">→</button>
+          <a class="lb-btn" id="lb-dl" href="" download>⬇ Download</a>
+          <button class="lb-btn" type="button" id="lb-close" aria-label="Close">✕ Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./assets/site-i18n.js"></script>
   <script>
-    const I18N = {
-      en: {
-        title: "My Little Aquarium — Official Links & Android Beta",
-        tagline: "A virtual aquarium in your pocket",
-        sub: "Start small, grow together • Raise fry, plants & explore",
-        betaTitle: "🧪 Android Closed Beta",
-        betaBadge: "Open Now",
-        betaDesc: "Direct Google Play access in 2 taps. All your aquariums & progress carry over permanently at launch.",
-        preview1: "Forest Tank",
-        preview2: "Day/Night LED",
-        preview3: "Coastal Care",
-        perk1: "💾 Progress Saved",
-        perk2: "⚡ 10s Access",
-        perk3: "🔒 Zero Spam",
-        trustNote: "Google Play requires group access for Closed Beta — instant unlock, no marketing emails.",
-        step1Label: "Join Beta Tester Group (1 Tap)",
-        step1Sub: "Your email stays hidden from all other members",
-        step2Label: "Accept Test & Download on Google Play",
-        step2Sub: "Tap \"Become a Tester\" after completing Step 1",
-        alreadyOpted: "Already accepted?",
-        storeLink: "Open Google Play Store",
-        helperTitle: "Using Instagram’s built-in browser?",
-        helperTip: "If Google asks you to sign in, tap ⋮ at top right and choose \"Open in browser\", or join with your Gmail app below:",
-        gmailBtn: "Join via Gmail App (Reply to Confirm)",
-        supportPre: "Need help?",
-        supportLink: "Email the developer",
-        iosTitle: "🍎 iOS / App Store",
-        iosDesc: "iPhone & iPad version is in App Store review — leave your email to get notified the moment it launches.",
-        iosBadge: "Notify List",
-        iosPlaceholder: "you@example.com",
-        iosBtn: "🔔 Notify Me",
-        iosTrust: "🔒 One-time iOS launch alert only — zero spam. For Android Beta, use the Android section above.",
-        iosSuccess: "✅ You're on the iOS list! We'll email you once when My Little Aquarium launches on the App Store.",
-        iosInvalid: "Please enter a valid email address.",
-        iosDirect: "Or open the iOS Google Form directly ↗",
-        commTitle: "💬 Community & Social",
-        commDesc: "Optional spaces to share tanks, suggestions, and follow updates.",
-        discordLabel: "Official Discord Community",
-        discordSub: "11 language chats & player showcase",
-        igLabel: "Instagram · @mylilaquariumgame",
-        igSub: "Updates, reels & aquarium tips",
-        xLabel: "X (Twitter) · @MyLilAquarium",
-        xSub: "News, dev updates & announcements",
-        ttLabel: "TikTok · @mylilaquariumgame",
-        ttSub: "Devlogs, cozy clips & updates",
-        ytLabel: "YouTube · @MyLilAquarium",
-        ytSub: "Trailers, Shorts & gameplay videos",
-        privacy: "Privacy Policy",
-        rules: "Community Rules",
-        pressKit: "Press Kit",
-        androidLiveTitle: "▶ Android · Google Play",
-        androidLiveBadge: "Available Now",
-        androidLiveDesc: "Download My Little Aquarium directly on Google Play. All Closed Beta aquariums carry over automatically.",
-        androidLiveBtn: "Download on Google Play",
-        androidLiveSub: "Free · Android · All beta progress carries over",
-        iosLiveBadge: "Available Now",
-        iosLiveDesc: "Download My Little Aquarium on iPhone & iPad directly from the App Store.",
-        iosLiveBtn: "Download on the App Store",
-        iosLiveSub: "Free · iPhone & iPad"
-      },
-      tr: {
-        title: "My Little Aquarium — Android Beta & Resmi Bağlantılar",
-        tagline: "Cebinizde kendi sanal akvaryumunuz",
-        sub: "Küçük başla, birlikte büyüt • Yavru balıklar, bitkiler ve Keşfet",
-        betaTitle: "🧪 Android Kapalı Beta",
-        betaBadge: "Şimdi Açık",
-        betaDesc: "2 adımda doğrudan Google Play'den indirin. Beta sürecindeki tüm ilerlemeniz tam sürüme kalıcı olarak aktarılır.",
-        preview1: "Orman Akvaryumu",
-        preview2: "Gece/Gündüz LED",
-        preview3: "Kıyı Bakımı",
-        perk1: "💾 İlerleme Kaydedilir",
-        perk2: "⚡ 10 Sn Erişim",
-        perk3: "🔒 Spam Yok",
-        trustNote: "Google Play Kapalı Beta kuralı gereği erişimi anında açar — pazarlama e-postası gönderilmez.",
-        step1Label: "Beta Test Grubuna Katıl (1 Tık)",
-        step1Sub: "E-posta adresiniz diğer üyelere tamamen gizlidir",
-        step2Label: "Testi Onayla & Google Play'den İndir",
-        step2Sub: "1. adımı tamamladıktan sonra \"Test kullanıcısı ol\" dokunun",
-        alreadyOpted: "Daha önce onayladınız mı?",
-        storeLink: "Google Play Mağazasını Aç",
-        helperTitle: "Instagram tarayıcısından mı açtınız?",
-        helperTip: "Google oturum açma isterse sağ üstten ⋮ -> \"Harici tarayıcıda aç\" (Chrome) seçin veya aşağıdan Gmail uygulamasıyla otomatik katılın:",
-        gmailBtn: "Gmail Uygulamasıyla Katıl (Gelen Maili Yanıtla)",
-        supportPre: "Sorun mu yaşıyorsunuz?",
-        supportLink: "Geliştiriciye e-posta gönder",
-        iosTitle: "🍎 iOS / App Store",
-        iosDesc: "iPhone ve iPad sürümü App Store incelemesinde — yayınlandığı an haber almak için e-postanı bırak.",
-        iosBadge: "Kayıt Açık",
-        iosPlaceholder: "ornek@eposta.com",
-        iosBtn: "🔔 Haber Ver",
-        iosTrust: "🔒 Sadece iOS çıkışında 1 kez bildirim gönderilir — spam yok. Android Beta için yukarıdaki bölümü kullanın.",
-        iosSuccess: "✅ iOS listesine kaydın alındı! App Store'da yayınlandığı an sana haber vereceğiz.",
-        iosInvalid: "Lütfen geçerli bir e-posta adresi gir.",
-        iosDirect: "Veya doğrudan iOS Google Formunu aç ↗",
-        commTitle: "💬 Topluluk ve Sosyal Medya",
-        commDesc: "Akvaryumunu paylaşmak ve gelişmeleri takip etmek için isteğe bağlı kanallar.",
-        discordLabel: "Resmi Discord Sunucusu",
-        discordSub: "Topluluk sohbeti ve etkinlikler",
-        igLabel: "Instagram · @mylilaquariumgame",
-        igSub: "Güncellemeler, Reels videoları ve bakım ipuçları",
-        xLabel: "X (Twitter) · @MyLilAquarium",
-        xSub: "Duyurular, geliştirici notları ve haberler",
-        ttLabel: "TikTok · @mylilaquariumgame",
-        ttSub: "Devloglar, kısa videolar ve güncellemeler",
-        ytLabel: "YouTube · @MyLilAquarium",
-        ytSub: "Fragmanlar, Shorts ve oynanış videoları",
-        privacy: "Gizlilik Politikası",
-        rules: "Topluluk Kuralları",
-        pressKit: "Basın Kiti",
-        androidLiveTitle: "▶ Android · Google Play",
-        androidLiveBadge: "Şimdi Yayında",
-        androidLiveDesc: "My Little Aquarium'u doğrudan Google Play'den indirin. Kapalı Beta'daki tüm ilerlemeniz otomatik aktarılır.",
-        androidLiveBtn: "Google Play'den İndir",
-        androidLiveSub: "Ücretsiz · Android · Tüm beta ilerlemesi korunur",
-        iosLiveBadge: "Şimdi Yayında",
-        iosLiveDesc: "iPhone ve iPad için My Little Aquarium'u doğrudan App Store'dan indirin.",
-        iosLiveBtn: "App Store'dan İndir",
-        iosLiveSub: "Ücretsiz · iPhone ve iPad"
-      },
-      de: {
-        title: "My Little Aquarium — Offizielle Links & Android Beta",
-        tagline: "Dein virtuelles Aquarium für die Hosentasche",
-        sub: "Klein anfangen, gemeinsam wachsen • Fische, Pflanzen & Entdecken",
-        betaTitle: "🧪 Android Closed Beta",
-        betaBadge: "Jetzt offen",
-        betaDesc: "Direkter Google-Play-Zugang in 2 Schritten. Dein Fortschritt bleibt zum Release dauerhaft erhalten.",
-        preview1: "Wald-Aquarium",
-        preview2: "Tag/Nacht-LED",
-        preview3: "Küsten-Pflege",
-        perk1: "💾 Spielstand bleibt",
-        perk2: "⚡ In 10s bereit",
-        perk3: "🔒 Kein Spam",
-        trustNote: "Google Play verlangt den Gruppenbeitritt für die Closed Beta — sofort frei, ohne Werbemails.",
-        step1Label: "Beta-Testgruppe beitreten (1 Klick)",
-        step1Sub: "Deine E-Mail-Adresse bleibt für andere unsichtbar",
-        step2Label: "Test annehmen & bei Google Play laden",
-        step2Sub: "Nach Schritt 1 einfach auf „Tester werden“ tippen",
-        alreadyOpted: "Schon beigetreten?",
-        storeLink: "Google Play Store öffnen",
-        helperTitle: "Im Instagram-Browser geöffnet?",
-        helperTip: "Falls Google nach dem Login fragt, tippe oben rechts auf ⋮ → „Im Browser öffnen“, oder nutze deine Gmail-App:",
-        gmailBtn: "Über Gmail-App beitreten (Antwort bestätigen)",
-        supportPre: "Hilfe nötig?",
-        supportLink: "Entwickler per E-Mail kontaktieren",
-        iosTitle: "🍎 iOS / App Store",
-        iosDesc: "Die iPhone- & iPad-Version ist in App-Store-Prüfung — hinterlasse deine E-Mail für eine Benachrichtigung zum Start.",
-        iosBadge: "Benachrichtigen",
-        iosPlaceholder: "name@beispiel.de",
-        iosBtn: "🔔 Benachrichtigen",
-        iosTrust: "🔒 Nur eine einmalige iOS-Startmail — kein Spam. Für die Android-Beta siehe Bereich oben.",
-        iosSuccess: "✅ Du stehst auf der iOS-Liste! Wir schreiben dir einmalig zum App-Store-Release.",
-        iosInvalid: "Bitte gib eine gültige E-Mail-Adresse ein.",
-        iosDirect: "Oder iOS-Google-Formular direkt öffnen ↗",
-        commTitle: "💬 Community & Social",
-        commDesc: "Optionale Kanäle für Tipps, Feedback und Aquarien-Vorstellungen.",
-        discordLabel: "Offizieller Discord-Server",
-        discordSub: "11 Sprachkanäle & Community",
-        igLabel: "Instagram · @mylilaquariumgame",
-        igSub: "Updates, Reels & Pflege-Tipps",
-        xLabel: "X (Twitter) · @MyLilAquarium",
-        xSub: "Neuigkeiten, Entwickler-Updates & Ankündigungen",
-        ttLabel: "TikTok · @mylilaquariumgame",
-        ttSub: "Devlogs, kurze Clips & Updates",
-        ytLabel: "YouTube · @MyLilAquarium",
-        ytSub: "Trailer, Shorts & Gameplay-Videos",
-        privacy: "Datenschutz",
-        rules: "Community-Regeln",
-        pressKit: "Pressekit",
-        androidLiveTitle: "▶ Android · Google Play",
-        androidLiveBadge: "Jetzt verfügbar",
-        androidLiveDesc: "Lade My Little Aquarium direkt bei Google Play herunter. Dein Beta-Fortschritt bleibt vollständig erhalten.",
-        androidLiveBtn: "Bei Google Play laden",
-        androidLiveSub: "Kostenlos · Android · Beta-Spielstand bleibt",
-        iosLiveBadge: "Jetzt verfügbar",
-        iosLiveDesc: "Lade My Little Aquarium direkt im App Store für iPhone & iPad herunter.",
-        iosLiveBtn: "Im App Store laden",
-        iosLiveSub: "Kostenlos · iPhone & iPad"
-      },
-      fr: {
-        title: "My Little Aquarium — Liens officiels & Bêta Android",
-        tagline: "Un aquarium virtuel dans votre poche",
-        sub: "Commencez petit, grandissez ensemble • Poissons, plantes & Explorer",
-        betaTitle: "🧪 Bêta fermée Android",
-        betaBadge: "Ouverte",
-        betaDesc: "Accès direct à Google Play en 2 clics. Votre progression est conservée pour le lancement.",
-        preview1: "Bac Forêt",
-        preview2: "LED Jour/Nuit",
-        preview3: "Bac Côtier",
-        perk1: "💾 Progrès gardé",
-        perk2: "⚡ Accès 10s",
-        perk3: "🔒 Zéro spam",
-        trustNote: "Google Play exige l'adhésion au groupe pour la Bêta fermée — accès immédiat, sans e-mails pub.",
-        step1Label: "Rejoindre le groupe Bêta (1 clic)",
-        step1Sub: "Votre adresse e-mail reste privée pour tous les membres",
-        step2Label: "Accepter et télécharger sur Google Play",
-        step2Sub: "Appuyez sur « Devenir testeur » après l'étape 1",
-        alreadyOpted: "Déjà inscrit ?",
-        storeLink: "Ouvrir Google Play",
-        helperTitle: "Dans le navigateur d’Instagram ?",
-        helperTip: "Si Google demande une connexion, touchez ⋮ en haut à droite → « Ouvrir dans le navigateur », ou passez par Gmail :",
-        gmailBtn: "Rejoindre via Gmail (Répondre pour confirmer)",
-        supportPre: "Besoin d’aide ?",
-        supportLink: "Écrire au développeur",
-        iosTitle: "🍎 iOS / App Store",
-        iosDesc: "La version iPhone & iPad est en validation App Store — laissez votre e-mail pour être prévenu dès la sortie.",
-        iosBadge: "Liste ouverte",
-        iosPlaceholder: "nom@exemple.fr",
-        iosBtn: "🔔 Me prévenir",
-        iosTrust: "🔒 Une seule alerte à la sortie iOS — zéro spam. Pour la bêta Android, voir la section ci-dessus.",
-        iosSuccess: "✅ Vous êtes sur la liste iOS ! Vous recevrez un seul e-mail dès le lancement sur l'App Store.",
-        iosInvalid: "Veuillez saisir une adresse e-mail valide.",
-        iosDirect: "Ou ouvrir directement le Google Form iOS ↗",
-        commTitle: "💬 Communauté & Réseaux",
-        commDesc: "Espaces optionnels pour partager vos aquariums et suivre l’actu.",
-        discordLabel: "Serveur Discord officiel",
-        discordSub: "Salons en 11 langues & entraide",
-        igLabel: "Instagram · @mylilaquariumgame",
-        igSub: "Actualités, Reels et astuces d’aquariophilie",
-        xLabel: "X (Twitter) · @MyLilAquarium",
-        xSub: "Actualités, mises à jour et annonces",
-        ttLabel: "TikTok · @mylilaquariumgame",
-        ttSub: "Devlogs, clips courts et actus",
-        ytLabel: "YouTube · @MyLilAquarium",
-        ytSub: "Bandes-annonces, Shorts et gameplay",
-        privacy: "Confidentialité",
-        rules: "Règles de la communauté",
-        pressKit: "Kit Presse",
-        androidLiveTitle: "▶ Android · Google Play",
-        androidLiveBadge: "Disponible",
-        androidLiveDesc: "Téléchargez My Little Aquarium directement sur Google Play. Toute votre progression bêta est conservée.",
-        androidLiveBtn: "Télécharger sur Google Play",
-        androidLiveSub: "Gratuit · Android · Progression bêta conservée",
-        iosLiveBadge: "Disponible",
-        iosLiveDesc: "Téléchargez My Little Aquarium sur iPhone & iPad directement depuis l’App Store.",
-        iosLiveBtn: "Télécharger dans l’App Store",
-        iosLiveSub: "Gratuit · iPhone & iPad"
-      },
-      es: {
-        title: "My Little Aquarium — Enlaces oficiales y Beta Android",
-        tagline: "Un acuario virtual en tu bolsillo",
-        sub: "Empieza poco a poco, creced juntos • Peces, plantas y Explorar",
-        betaTitle: "🧪 Beta cerrada de Android",
-        betaBadge: "Abierta",
-        betaDesc: "Acceso directo en Google Play en 2 toques. Todo tu progreso se guarda para el lanzamiento.",
-        preview1: "Acuario Bosque",
-        preview2: "LED Día/Noche",
-        preview3: "Cuidado Costa",
-        perk1: "💾 Progreso guardado",
-        perk2: "⚡ Acceso 10s",
-        perk3: "🔒 Cero spam",
-        trustNote: "Google Play exige unirse al grupo para la Beta cerrada — acceso al instante y sin correos de spam.",
-        step1Label: "Unirse al grupo Beta (1 toque)",
-        step1Sub: "Tu correo electrónico permanece oculto para los demás",
-        step2Label: "Aceptar y descargar en Google Play",
-        step2Sub: "Pulsa «Convertirse en tester» después del paso 1",
-        alreadyOpted: "¿Ya te uniste?",
-        storeLink: "Abrir Google Play Store",
-        helperTitle: "¿Usas el navegador de Instagram?",
-        helperTip: "Si Google pide iniciar sesión, toca ⋮ arriba a la derecha → «Abrir en el navegador», o únete desde tu app de Gmail:",
-        gmailBtn: "Unirse con la app de Gmail (Responder para confirmar)",
-        supportPre: "¿Necesitas ayuda?",
-        supportLink: "Escribir al desarrollador",
-        iosTitle: "🍎 iOS / App Store",
-        iosDesc: "La versión de iPhone y iPad está en revisión del App Store — deja tu correo para avisarte en cuanto salga.",
-        iosBadge: "Lista abierta",
-        iosPlaceholder: "correo@ejemplo.com",
-        iosBtn: "🔔 Avísame",
-        iosTrust: "🔒 Solo un aviso al salir en iOS — cero spam. Para la beta de Android, usa la sección superior.",
-        iosSuccess: "✅ ¡Apuntado en la lista iOS! Te avisaremos una vez cuando salga en el App Store.",
-        iosInvalid: "Por favor, introduce un correo electrónico válido.",
-        iosDirect: "O abrir el formulario de Google de iOS ↗",
-        commTitle: "💬 Comunidad y Redes",
-        commDesc: "Espacios opcionales para compartir acuarios y novedades.",
-        discordLabel: "Comunidad oficial en Discord",
-        discordSub: "Chats en 11 idiomas y galería",
-        igLabel: "Instagram · @mylilaquariumgame",
-        igSub: "Novedades, Reels y consejos",
-        xLabel: "X (Twitter) · @MyLilAquarium",
-        xSub: "Noticias, actualizaciones y anuncios",
-        ttLabel: "TikTok · @mylilaquariumgame",
-        ttSub: "Devlogs, clips cortos y novedades",
-        ytLabel: "YouTube · @MyLilAquarium",
-        ytSub: "Tráileres, Shorts y videos de gameplay",
-        privacy: "Política de privacidad",
-        rules: "Normas de la comunidad",
-        pressKit: "Kit de Prensa",
-        androidLiveTitle: "▶ Android · Google Play",
-        androidLiveBadge: "Disponible",
-        androidLiveDesc: "Descarga My Little Aquarium directamente en Google Play. Todo tu progreso de la beta se conserva.",
-        androidLiveBtn: "Descargar en Google Play",
-        androidLiveSub: "Gratis · Android · Tu progreso beta se conserva",
-        iosLiveBadge: "Disponible",
-        iosLiveDesc: "Descarga My Little Aquarium para iPhone y iPad directamente desde el App Store.",
-        iosLiveBtn: "Descargar en el App Store",
-        iosLiveSub: "Gratis · iPhone y iPad"
-      },
-      pt: {
-        title: "My Little Aquarium — Links Oficiais e Beta Android",
-        tagline: "Um aquário virtual no seu bolso",
-        sub: "Comece pequeno, cresça junto • Peixes, plantas e Explorar",
-        betaTitle: "🧪 Beta Fechado Android",
-        betaBadge: "Aberto Agora",
-        betaDesc: "Acesso direto na Google Play em 2 toques. Todo o seu progresso é mantido no lançamento.",
-        preview1: "Aquário Floresta",
-        preview2: "LED Dia/Noite",
-        preview3: "Cuidado Costeiro",
-        perk1: "💾 Progresso salvo",
-        perk2: "⚡ Acesso 10s",
-        perk3: "🔒 Zero spam",
-        trustNote: "O Google Play exige o grupo para o Beta Fechado — liberação na hora, sem e-mails de spam.",
-        step1Label: "Entrar no Grupo Beta (1 toque)",
-        step1Sub: "Seu e-mail fica oculto para todos os outros membros",
-        step2Label: "Aceitar e baixar na Google Play",
-        step2Sub: "Toque em \"Tornar-se testador\" após concluir a Etapa 1",
-        alreadyOpted: "Já aceitou o convite?",
-        storeLink: "Abrir Google Play Store",
-        helperTitle: "No navegador do Instagram?",
-        helperTip: "Se o Google pedir login, toque em ⋮ no topo → \"Abrir no navegador\", ou entre pelo seu app do Gmail abaixo:",
-        gmailBtn: "Entrar via App Gmail (Responda para confirmar)",
-        supportPre: "Precisa de ajuda?",
-        supportLink: "Enviar e-mail ao desenvolvedor",
-        iosTitle: "🍎 iOS / App Store",
-        iosDesc: "Versão para iPhone e iPad em revisão na App Store — deixe seu e-mail para ser avisado no lançamento.",
-        iosBadge: "Lista aberta",
-        iosPlaceholder: "seu@email.com",
-        iosBtn: "🔔 Avisar-me",
-        iosTrust: "🔒 Apenas um aviso no lançamento do iOS — zero spam. Para o Beta Android, use a seção acima.",
-        iosSuccess: "✅ Você entrou na lista iOS! Vamos avisar uma única vez quando lançar na App Store.",
-        iosInvalid: "Por favor, digite um e-mail válido.",
-        iosDirect: "Ou abrir o Google Forms do iOS diretamente ↗",
-        commTitle: "💬 Comunidade e Redes",
-        commDesc: "Espaços opcionais para mostrar seus aquários e novidades.",
-        discordLabel: "Comunidade Oficial no Discord",
-        discordSub: "Chats em 11 idiomas e sugestões",
-        igLabel: "Instagram · @mylilaquariumgame",
-        igSub: "Novidades, Reels e dicas de cuidados",
-        xLabel: "X (Twitter) · @MyLilAquarium",
-        xSub: "Notícias, atualizações e anúncios",
-        ttLabel: "TikTok · @mylilaquariumgame",
-        ttSub: "Devlogs, clipes curtos e novidades",
-        ytLabel: "YouTube · @MyLilAquarium",
-        ytSub: "Trailers, Shorts e vídeos de gameplay",
-        privacy: "Privacidade",
-        rules: "Regras da comunidade",
-        pressKit: "Kit de Imprensa",
-        androidLiveTitle: "▶ Android · Google Play",
-        androidLiveBadge: "Disponível",
-        androidLiveDesc: "Baixe My Little Aquarium direto na Google Play. Todo o progresso do beta fechado é mantido.",
-        androidLiveBtn: "Baixar na Google Play",
-        androidLiveSub: "Grátis · Android · Progresso do beta mantido",
-        iosLiveBadge: "Disponível",
-        iosLiveDesc: "Baixe My Little Aquarium para iPhone e iPad diretamente na App Store.",
-        iosLiveBtn: "Baixar na App Store",
-        iosLiveSub: "Grátis · iPhone e iPad"
-      },
-      it: {
-        title: "My Little Aquarium — Link Ufficiali e Beta Android",
-        tagline: "Un acquario virtuale sempre in tasca",
-        sub: "Inizia in piccolo, cresci insieme • Pesci, piante ed Esplora",
-        betaTitle: "🧪 Closed Beta Android",
-        betaBadge: "Aperta ora",
-        betaDesc: "Accesso diretto su Google Play in 2 tocchi. I tuoi progressi restano al lancio.",
-        preview1: "Vasca Foresta",
-        preview2: "LED Giorno/Notte",
-        preview3: "Cura Costiera",
-        perk1: "💾 Progressi salvati",
-        perk2: "⚡ Accesso 10s",
-        perk3: "🔒 Zero spam",
-        trustNote: "Google Play richiede l'accesso al gruppo per la Closed Beta — sblocco immediato, zero email.",
-        step1Label: "Unisciti al gruppo Beta (1 tocco)",
-        step1Sub: "La tua email rimane nascosta agli altri membri",
-        step2Label: "Accetta e scarica su Google Play",
-        step2Sub: "Tocca \"Diventa tester\" dopo aver completato il passo 1",
-        alreadyOpted: "Hai già accettato?",
-        storeLink: "Apri Google Play Store",
-        helperTitle: "Stai usando il browser di Instagram?",
-        helperTip: "Se Google chiede l'accesso, tocca ⋮ in alto a destra → \"Apri nel browser\", oppure unisciti tramite Gmail:",
-        gmailBtn: "Unisciti con l'app Gmail (Rispondi per confermare)",
-        supportPre: "Serve aiuto?",
-        supportLink: "Scrivi allo sviluppatore",
-        iosTitle: "🍎 iOS / App Store",
-        iosDesc: "La versione iPhone e iPad è in revisione su App Store — lascia la tua email per ricevere l'avviso all'uscita.",
-        iosBadge: "Lista aperta",
-        iosPlaceholder: "nome@esempio.it",
-        iosBtn: "🔔 Avvisami",
-        iosTrust: "🔒 Solo un avviso all'uscita iOS — zero spam. Per la Beta Android usa la sezione sopra.",
-        iosSuccess: "✅ Sei in lista per iOS! Ti avviseremo una sola volta al lancio su App Store.",
-        iosInvalid: "Inserisci un indirizzo email valido.",
-        iosDirect: "Oppure apri direttamente il Google Form iOS ↗",
-        commTitle: "💬 Community e Social",
-        commDesc: "Spazi facoltativi per condividere acquari e aggiornamenti.",
-        discordLabel: "Community ufficiale Discord",
-        discordSub: "Chat in 11 lingue e consigli",
-        igLabel: "Instagram · @mylilaquariumgame",
-        igSub: "Aggiornamenti, Reel e guide",
-        xLabel: "X (Twitter) · @MyLilAquarium",
-        xSub: "Novità, aggiornamenti e annunci",
-        ttLabel: "TikTok · @mylilaquariumgame",
-        ttSub: "Devlog, clip brevi e aggiornamenti",
-        ytLabel: "YouTube · @MyLilAquarium",
-        ytSub: "Trailer, Shorts e video di gameplay",
-        privacy: "Privacy Policy",
-        rules: "Regole della community",
-        pressKit: "Press Kit",
-        androidLiveTitle: "▶ Android · Google Play",
-        androidLiveBadge: "Disponibile",
-        androidLiveDesc: "Scarica My Little Aquarium direttamente su Google Play. Tutti i progressi della beta restano salvati.",
-        androidLiveBtn: "Scarica su Google Play",
-        androidLiveSub: "Gratis · Android · Progressi beta conservati",
-        iosLiveBadge: "Disponibile",
-        iosLiveDesc: "Scarica My Little Aquarium su iPhone e iPad direttamente dall'App Store.",
-        iosLiveBtn: "Scarica su App Store",
-        iosLiveSub: "Gratis · iPhone e iPad"
-      },
-      ru: {
-        title: "My Little Aquarium — Официальные ссылки и Бета Android",
-        tagline: "Уютный виртуальный аквариум в кармане",
-        sub: "Начните с малого • Рыбки, живые растения и режим Обзор",
-        betaTitle: "🧪 Закрытая бета Android",
-        betaBadge: "Открыта",
-        betaDesc: "Прямой доступ в Google Play в 2 нажатия. Весь прогресс сохранится навсегда к выходу игры.",
-        preview1: "Лесной аквариум",
-        preview2: "День/Ночь LED",
-        preview3: "Береговой уход",
-        perk1: "💾 Прогресс сохранится",
-        perk2: "⚡ Доступ за 10 с",
-        perk3: "🔒 Без спама",
-        trustNote: "Для закрытой беты Google Play нужен вход в группу — доступ открывается сразу, без рассылок.",
-        step1Label: "Вступить в бета-группу (1 клик)",
-        step1Sub: "Ваш email скрыт от других участников группы",
-        step2Label: "Принять участие и скачать в Google Play",
-        step2Sub: "Нажмите «Стать тестировщиком» после Шага 1",
-        alreadyOpted: "Уже подтвердили?",
-        storeLink: "Открыть Google Play",
-        helperTitle: "Открыто во встроенном браузере Instagram?",
-        helperTip: "Если Google попросит войти, нажмите ⋮ сверху справа → «Открыть в браузере» или отправьте заявку через Gmail:",
-        gmailBtn: "Войти через приложение Gmail (ответьте на письмо)",
-        supportPre: "Нужна помощь?",
-        supportLink: "Написать разработчику",
-        iosTitle: "🍎 iOS / App Store",
-        iosDesc: "Версия для iPhone и iPad на проверке в App Store — оставьте email, чтобы получить уведомление в день выхода.",
-        iosBadge: "Список открыт",
-        iosPlaceholder: "name@example.com",
-        iosBtn: "🔔 Уведомить",
-        iosTrust: "🔒 Только одно письмо в день релиза iOS — без спама. Для Android-беты используйте блок выше.",
-        iosSuccess: "✅ Вы в списке ожидания iOS! Сообщим один раз сразу после выхода в App Store.",
-        iosInvalid: "Пожалуйста, введите корректный email.",
-        iosDirect: "Или открыть iOS-форму Google напрямую ↗",
-        commTitle: "💬 Сообщество и соцсети",
-        commDesc: "Необязательные каналы для общения и новостей.",
-        discordLabel: "Официальный Discord-сервер",
-        discordSub: "Чаты на 11 языках и отзывы",
-        igLabel: "Instagram · @mylilaquariumgame",
-        igSub: "Новости, Reels и советы по уходу",
-        xLabel: "X (Twitter) · @MyLilAquarium",
-        xSub: "Новости, обновления и анонсы",
-        ttLabel: "TikTok · @mylilaquariumgame",
-        ttSub: "Девлоги, короткие клипы и новости",
-        ytLabel: "YouTube · @MyLilAquarium",
-        ytSub: "Трейлеры, Shorts и геймплей",
-        privacy: "Политика конфиденциальности",
-        rules: "Правила сообщества",
-        pressKit: "Пресс-кит",
-        androidLiveTitle: "▶ Android · Google Play",
-        androidLiveBadge: "Уже доступно",
-        androidLiveDesc: "Скачайте My Little Aquarium в Google Play. Весь прогресс из закрытой беты сохранится автоматически.",
-        androidLiveBtn: "Скачать в Google Play",
-        androidLiveSub: "Бесплатно · Android · Прогресс беты сохранён",
-        iosLiveBadge: "Уже доступно",
-        iosLiveDesc: "Скачайте My Little Aquarium для iPhone и iPad в App Store.",
-        iosLiveBtn: "Загрузить в App Store",
-        iosLiveSub: "Бесплатно · iPhone и iPad"
-      },
-      ja: {
-        title: "My Little Aquarium — 公式リンク＆Androidベータ",
-        tagline: "ポケットの中に小さなアクアリウムを",
-        sub: "小さな水槽から始めよう • 稚魚の育成・水草・他プレイヤー訪問",
-        betaTitle: "🧪 Android クローズドベータ",
-        betaBadge: "参加受付中",
-        betaDesc: "2タップでGoogle Playからすぐダウンロード。ベータの進行データは正式リリースへそのまま引き継がれます。",
-        preview1: "フォレスト水槽",
-        preview2: "昼夜LEDライト",
-        preview3: "コースト育成",
-        perk1: "💾 データ引き継ぎ",
-        perk2: "⚡ 10秒で参加",
-        perk3: "🔒 スパムなし",
-        trustNote: "Google Playのクローズドベータ参加にグループ登録が必要です。即開放・広告メールなし。",
-        step1Label: "ベータテスターグループに参加（1タップ）",
-        step1Sub: "メールアドレスは他の参加者に非公開です",
-        step2Label: "テストを承認してGoogle Playで入手",
-        step2Sub: "ステップ1完了後「テスターになる」をタップ",
-        alreadyOpted: "承認済みの方はこちら：",
-        storeLink: "Google Play ストアを開く",
-        helperTitle: "Instagram内ブラウザで開いていますか？",
-        helperTip: "Googleのログイン画面が出たら右上の ⋮ →「外部ブラウザで開く」を選ぶか、下のGmailアプリから参加できます：",
-        gmailBtn: "Gmailアプリで参加（確認メールに返信）",
-        supportPre: "お困りですか？",
-        supportLink: "開発者にメールする",
-        iosTitle: "🍎 iOS / App Store",
-        iosDesc: "iPhone・iPad版はApp Store審査中です。公開時に1回だけ通知をお届けします。",
-        iosBadge: "通知受付中",
-        iosPlaceholder: "name@example.com",
-        iosBtn: "🔔 公開通知を受け取る",
-        iosTrust: "🔒 iOS公開時の1回限りの通知のみ・スパムなし（Androidベータは上のセクションへ）。",
-        iosSuccess: "✅ iOS通知リストに登録しました！App Store公開時にお知らせします。",
-        iosInvalid: "有効なメールアドレスを入力してください。",
-        iosDirect: "Googleフォームから直接登録する ↗",
-        commTitle: "💬 コミュニティ＆SNS",
-        commDesc: "水槽の共有や最新情報チェックはこちら（ベータ参加には任意）。",
-        discordLabel: "公式 Discord コミュニティ",
-        discordSub: "11言語チャット＆フィードバック",
-        igLabel: "Instagram · @mylilaquariumgame",
-        igSub: "アップデート情報・リール動画",
-        xLabel: "X (Twitter) · @MyLilAquarium",
-        xSub: "最新ニュース・開発アップデート・お知らせ",
-        ttLabel: "TikTok · @mylilaquariumgame",
-        ttSub: "開発ログ・ショート動画・最新情報",
-        ytLabel: "YouTube · @MyLilAquarium",
-        ytSub: "トレーラー・ショート動画・ゲームプレイ",
-        privacy: "プライバシーポリシー",
-        rules: "コミュニティルール",
-        pressKit: "プレスキット",
-        androidLiveTitle: "▶ Android · Google Play",
-        androidLiveBadge: "配信中",
-        androidLiveDesc: "Google Playから今すぐダウンロード。クローズドベータの進行データはそのまま引き継がれます。",
-        androidLiveBtn: "Google Playで入手",
-        androidLiveSub: "無料 · Android · ベータデータ引き継ぎ対応",
-        iosLiveBadge: "配信中",
-        iosLiveDesc: "iPhone・iPad版をApp Storeから直接ダウンロードできます。",
-        iosLiveBtn: "App Storeでダウンロード",
-        iosLiveSub: "無料 · iPhone & iPad"
-      },
-      ko: {
-        title: "My Little Aquarium — 공식 링크 & Android 베타",
-        tagline: "내 손안의 작은 가상 아쿠아리움",
-        sub: "작은 수조에서 시작해 함께 키워 보세요 • 물고기, 수초 & 탐험",
-        betaTitle: "🧪 Android 비공개 베타",
-        betaBadge: "참여 가능",
-        betaDesc: "2번의 탭으로 Google Play에서 바로 다운로드하세요. 모든 베타 진행 데이터는 정식 출시 후에도 영구 유지됩니다.",
-        preview1: "포레스트 수조",
-        preview2: "주야간 LED",
-        preview3: "코스트 케어",
-        perk1: "💾 진행도 영구 저장",
-        perk2: "⚡ 10초 참여",
-        perk3: "🔒 스팸 없음",
-        trustNote: "Google Play 비공개 베타 정책상 그룹 가입 시 즉시 다운로드가 열리며 스팸 메일은 없습니다.",
-        step1Label: "베타 테스터 그룹 가입 (1탭)",
-        step1Sub: "이메일 주소는 다른 멤버에게 완전히 비공개입니다",
-        step2Label: "테스트 수락 후 Google Play 다운로드",
-        step2Sub: "1단계 완료 후 '테스터 되기'를 누르세요",
-        alreadyOpted: "이미 수락하셨나요?",
-        storeLink: "Google Play 스토어 열기",
-        helperTitle: "Instagram 인앱 브라우저를 사용 중인가요?",
-        helperTip: "Google 로그인 화면이 나오면 오른쪽 위 ⋮ → '외부 브라우저에서 열기'를 선택하거나 아래 Gmail 앱으로 참여하세요:",
-        gmailBtn: "Gmail 앱으로 자동 가입 (답장 확인)",
-        supportPre: "도움이 필요하신가요?",
-        supportLink: "개발자에게 이메일 보내기",
-        iosTitle: "🍎 iOS / App Store",
-        iosDesc: "iPhone 및 iPad 버전이 App Store 심사 중입니다. 출시 즉시 알림을 받으려면 이메일을 남겨주세요.",
-        iosBadge: "알림 신청",
-        iosPlaceholder: "name@example.com",
-        iosBtn: "🔔 출시 알림 받기",
-        iosTrust: "🔒 iOS 출시 시 단 1회만 알림을 보냅니다 — 스팸 없음 (Android 베타는 위 섹션 이용).",
-        iosSuccess: "✅ iOS 알림 명단에 등록되었습니다! App Store 출시 당일에 바로 알려드릴게요.",
-        iosInvalid: "올바른 이메일 주소를 입력해 주세요.",
-        iosDirect: "또는 iOS Google 폼에서 바로 신청하기 ↗",
-        commTitle: "💬 커뮤니티 & 소셜",
-        commDesc: "수조 자랑과 업데이트 소식을 위한 선택형 공간입니다.",
-        discordLabel: "공식 Discord 커뮤니티",
-        discordSub: "11개 언어 채팅 & 소통",
-        igLabel: "Instagram · @mylilaquariumgame",
-        igSub: "업데이트 소식, 릴스 및 관리 팁",
-        xLabel: "X (Twitter) · @MyLilAquarium",
-        xSub: "최신 소식, 개발 업데이트 및 공지사항",
-        ttLabel: "TikTok · @mylilaquariumgame",
-        ttSub: "개발 일지, 짧은 영상 및 업데이트",
-        ytLabel: "YouTube · @MyLilAquarium",
-        ytSub: "트레일러, 쇼츠 및 게임플레이 영상",
-        privacy: "개인정보 처리방침",
-        rules: "커뮤니티 규칙",
-        pressKit: "프레스 키트",
-        androidLiveTitle: "▶ Android · Google Play",
-        androidLiveBadge: "지금 다운로드",
-        androidLiveDesc: "Google Play에서 바로 다운로드하세요. 비공개 베타의 모든 진행 데이터가 그대로 유지됩니다.",
-        androidLiveBtn: "Google Play에서 다운로드",
-        androidLiveSub: "무료 · Android · 베타 진행 데이터 유지",
-        iosLiveBadge: "지금 다운로드",
-        iosLiveDesc: "iPhone 및 iPad용 My Little Aquarium을 App Store에서 바로 다운로드하세요.",
-        iosLiveBtn: "App Store에서 다운로드",
-        iosLiveSub: "무료 · iPhone & iPad"
-      },
-      zh: {
-        title: "My Little Aquarium — 官方链接与 Android 封测",
-        tagline: "口袋里的专属虚拟水族箱",
-        sub: "从小小鱼缸开始共同成长 • 养鱼、水草与拜访玩家",
-        betaTitle: "🧪 Android 封闭测试",
-        betaBadge: "开放参与",
-        betaDesc: "两步即可直接从 Google Play 下载。测试期间的所有水族箱与养成进度将永久保留至正式版。",
-        preview1: "森林水草缸",
-        preview2: "昼夜自动灯光",
-        preview3: "海岸养护缸",
-        perk1: "💾 进度永久保留",
-        perk2: "⚡ 10秒解锁",
-        perk3: "🔒 零垃圾邮件",
-        trustNote: "Google Play 封测要求加入测试组即可立即解锁下载，绝不发送营销邮件。",
-        step1Label: "加入封测测试组（一键）",
-        step1Sub: "您的邮箱对其他成员完全隐藏保密",
-        step2Label: "确认测试并在 Google Play 下载",
-        step2Sub: "完成第 1 步后点击“成为测试人员”",
-        alreadyOpted: "已经确认资格？",
-        storeLink: "打开 Google Play 商店",
-        helperTitle: "正在使用 Instagram 内置浏览器？",
-        helperTip: "如 Google 提示登录，请点击右上角 ⋮ →“在浏览器中打开”，或直接通过下方 Gmail 应用一键申请：",
-        gmailBtn: "通过 Gmail 应用加入（回复确认邮件即可）",
-        supportPre: "遇到问题？",
-        supportLink: "联系开发者邮箱",
-        iosTitle: "🍎 iOS / App Store",
-        iosDesc: "iPhone 与 iPad 版本正在 App Store 审核中 — 留下邮箱，上线第一时间通知您。",
-        iosBadge: "开放预约",
-        iosPlaceholder: "name@example.com",
-        iosBtn: "🔔 上线通知我",
-        iosTrust: "🔒 仅在 iOS 正式上线时发送 1 次通知，绝无垃圾邮件（Android 封测请使用上方入口）。",
-        iosSuccess: "✅ 已加入 iOS 通知名单！App Store 上线后我们将第一时间邮件通知您。",
-        iosInvalid: "请输入有效的电子邮箱地址。",
-        iosDirect: "或直接打开 iOS Google 表单填写 ↗",
-        commTitle: "💬 玩家社区与社交账号",
-        commDesc: "分享造景、交流建议并获取最新动态。",
-        discordLabel: "官方 Discord 社区",
-        discordSub: "11 种语言交流频道与反馈",
-        igLabel: "Instagram · @mylilaquariumgame",
-        igSub: "游戏动态、Reels 视频与养护指南",
-        xLabel: "X (Twitter) · @MyLilAquarium",
-        xSub: "最新资讯、开发动态与官方公告",
-        ttLabel: "TikTok · @mylilaquariumgame",
-        ttSub: "开发日志、短视频与最新动态",
-        ytLabel: "YouTube · @MyLilAquarium",
-        ytSub: "宣传片、Shorts 短视频与实机演示",
-        privacy: "隐私政策",
-        rules: "社区规则",
-        pressKit: "媒体资料包",
-        androidLiveTitle: "▶ Android · Google Play",
-        androidLiveBadge: "现已上线",
-        androidLiveDesc: "立即前往 Google Play 下载《My Little Aquarium》。封闭测试期间的所有进度都会自动保留。",
-        androidLiveBtn: "在 Google Play 下载",
-        androidLiveSub: "免费 · Android · 保留所有封测进度",
-        iosLiveBadge: "现已上线",
-        iosLiveDesc: "立即前往 App Store 下载 iPhone 与 iPad 版《My Little Aquarium》。",
-        iosLiveBtn: "前往 App Store 下载",
-        iosLiveSub: "免费 · iPhone & iPad"
-      }
-    };
+    (function () {
+      "use strict";
+      const S = window.MLA_SITE;
+      const WAITLIST_STORAGE_KEY = "mla_ios_waitlist_done";
 
-    const MAP = [
-      ["t-tagline", "tagline"],
-      ["t-sub", "sub"],
-      ["t-beta-title", "betaTitle"],
-      ["t-beta-badge", "betaBadge"],
-      ["t-beta-desc", "betaDesc"],
-      ["t-prev1", "preview1"],
-      ["t-prev2", "preview2"],
-      ["t-prev3", "preview3"],
-      ["t-perk1", "perk1"],
-      ["t-perk2", "perk2"],
-      ["t-perk3", "perk3"],
-      ["t-trust-note", "trustNote"],
-      ["t-step1-label", "step1Label"],
-      ["t-step1-sub", "step1Sub"],
-      ["t-step2-label", "step2Label"],
-      ["t-step2-sub", "step2Sub"],
-      ["t-already-opted", "alreadyOpted"],
-      ["t-store-link", "storeLink"],
-      ["t-helper-title", "helperTitle"],
-      ["t-helper-tip", "helperTip"],
-      ["t-gmail-btn", "gmailBtn"],
-      ["t-support-pre", "supportPre"],
-      ["t-support-link", "supportLink"],
-      ["t-ios-title", "iosTitle"],
-      ["t-ios-desc", "iosDesc"],
-      ["t-ios-badge", "iosBadge"],
-      ["t-ios-btn", "iosBtn"],
-      ["t-ios-trust", "iosTrust"],
-      ["t-ios-direct", "iosDirect"],
-      ["t-comm-title", "commTitle"],
-      ["t-comm-desc", "commDesc"],
-      ["t-discord-label", "discordLabel"],
-      ["t-discord-sub", "discordSub"],
-      ["t-x-label", "xLabel"],
-      ["t-x-sub", "xSub"],
-      ["t-ig-label", "igLabel"],
-      ["t-ig-sub", "igSub"],
-      ["t-tt-label", "ttLabel"],
-      ["t-tt-sub", "ttSub"],
-      ["t-yt-label", "ytLabel"],
-      ["t-yt-sub", "ytSub"],
-      ["t-privacy", "privacy"],
-      ["t-rules", "rules"],
-      ["t-press-footer", "pressKit"]
-    ];
+      const TEXT_MAP = [
+        ["t-nav-dl", "navDownload"],
+        ["t-nav-shots", "navScreenshots"],
+        ["t-nav-trailer", "navTrailer"],
+        ["t-nav-feat", "navFeatures"],
+        ["t-nav-comm", "navCommunity"],
+        ["t-tagline", "tagline"],
+        ["t-sub", "sub"],
+        ["t-pill-species", "heroPillSpecies"],
+        ["t-pill-chem", "heroPillChem"],
+        ["t-pill-langs", "heroPillLangs"],
+        ["t-pill-fair", "heroPillFair"],
+        ["t-hero-trailer", "heroCtaTrailer"],
+        ["t-beta-title", "betaTitle"],
+        ["t-beta-badge", "betaBadge"],
+        ["t-beta-desc", "betaDesc"],
+        ["t-prev1", "ingame1"],
+        ["t-prev2", "ingame3"],
+        ["t-prev3", "ingame4"],
+        ["t-perk1", "perk1"],
+        ["t-perk2", "perk2"],
+        ["t-perk3", "perk3"],
+        ["t-step1-label", "step1Label"],
+        ["t-step1-sub", "step1Sub"],
+        ["t-step2-label", "step2Label"],
+        ["t-step2-sub", "step2Sub"],
+        ["t-trust-note", "trustNote"],
+        ["t-already-opted", "alreadyOpted"],
+        ["t-store-link", "storeLink"],
+        ["t-helper-title", "helperTitle"],
+        ["t-helper-tip", "helperTip"],
+        ["t-gmail-btn", "gmailBtn"],
+        ["t-support-pre", "supportPre"],
+        ["t-support-link", "supportLink"],
+        ["t-ios-title", "iosTitle"],
+        ["t-ios-desc", "iosDesc"],
+        ["t-ios-badge", "iosBadge"],
+        ["t-ios-btn", "iosBtn"],
+        ["t-ios-trust", "iosTrust"],
+        ["t-ios-direct", "iosDirect"],
+        ["t-ingame-title", "ingameTitle"],
+        ["t-ingame-sub", "ingameSub"],
+        ["t-trailer-title", "trailerTitle"],
+        ["t-trailer-sub", "trailerSub"],
+        ["t-trailer-note", "trailerLangNote"],
+        ["t-trailer-yt", "trailerWatchYt"],
+        ["t-trailer-short", "trailerLatestShort"],
+        ["t-features-title", "featuresTitle"],
+        ["t-features-sub", "featuresSub"],
+        ["t-f1-title", "feat1Title"],
+        ["t-f1-desc", "feat1Desc"],
+        ["t-f2-title", "feat2Title"],
+        ["t-f2-desc", "feat2Desc"],
+        ["t-f3-title", "feat3Title"],
+        ["t-f3-desc", "feat3Desc"],
+        ["t-f4-title", "feat4Title"],
+        ["t-f4-desc", "feat4Desc"],
+        ["t-f5-title", "feat5Title"],
+        ["t-f5-desc", "feat5Desc"],
+        ["t-f6-title", "feat6Title"],
+        ["t-f6-desc", "feat6Desc"],
+        ["t-comm-title", "commTitle"],
+        ["t-comm-desc", "commDesc"],
+        ["t-discord-label", "discordLabel"],
+        ["t-discord-sub", "discordSub"],
+        ["t-x-label", "xLabel"],
+        ["t-x-sub", "xSub"],
+        ["t-ig-label", "igLabel"],
+        ["t-ig-sub", "igSub"],
+        ["t-tt-label", "ttLabel"],
+        ["t-tt-sub", "ttSub"],
+        ["t-yt-label", "ytLabel"],
+        ["t-yt-sub", "ytSub"],
+        ["t-press-cta-label", "pressCtaLabel"],
+        ["t-press-cta-sub", "pressCtaSub"],
+        ["t-press-footer", "pressKit"],
+        ["t-privacy", "privacy"],
+        ["t-rules", "rules"],
+        ["lb-dl", "lbDownload"],
+        ["lb-close", "lbClose"]
+      ];
 
-    const RELEASE_CONFIG = {
-      androidLive: false,
-      iosLive: false,
-      playStoreUrl: "https://play.google.com/store/apps/details?id=com.oyun.maviakvaryum.prototype",
-      appStoreUrl: ""
-    };
+      let currentLang = S.detectLang();
+      let activeTrailerLang = currentLang;
+      let iosStatusKind = "";
+      let lbIndex = 0;
 
-    const IOS_FORM_VIEW_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfNIoZebxK2hLUbK_LO6A11ewC8XzZZI36Mw0ol6XDj1tOfOw/viewform";
-    const WAITLIST_STORAGE_KEY = "mla_ios_waitlist_done";
-    let currentLang = "en";
-    let iosStatusKind = "";
+      function applyReleaseMode(code) {
+        const t = S.I18N[code] || S.I18N.en;
+        const flags = S.resolveReleaseFlags();
 
-    function resolveReleaseFlags() {
-      const preview = (new URLSearchParams(window.location.search).get("preview") || "").toLowerCase();
-      return {
-        androidLive: RELEASE_CONFIG.androidLive || preview === "launch" || preview === "android",
-        iosLive: RELEASE_CONFIG.iosLive || preview === "launch" || preview === "ios"
-      };
-    }
+        const heroAndroid = document.getElementById("t-hero-android");
+        const heroIos = document.getElementById("t-hero-ios");
+        if (heroAndroid) heroAndroid.textContent = flags.androidLive ? t.heroCtaAndroidLive : t.heroCtaAndroid;
+        if (heroIos) heroIos.textContent = flags.iosLive ? t.heroCtaIosLive : t.heroCtaIos;
 
-    function applyReleaseMode(code) {
-      const t = I18N[code] || I18N.en;
-      const flags = resolveReleaseFlags();
+        const androidBeta = document.getElementById("android-beta-block");
+        const androidLiveBlock = document.getElementById("android-live-block");
+        const betaTitle = document.getElementById("t-beta-title");
+        const betaBadge = document.getElementById("t-beta-badge");
+        const betaDesc = document.getElementById("t-beta-desc");
+        const androidLiveBtn = document.getElementById("t-android-live-btn");
+        const androidLiveSub = document.getElementById("t-android-live-sub");
+        const androidLiveLink = document.getElementById("t-android-live-link");
 
-      const androidBeta = document.getElementById("android-beta-block");
-      const androidLiveBlock = document.getElementById("android-live-block");
-      const betaTitle = document.getElementById("t-beta-title");
-      const betaBadge = document.getElementById("t-beta-badge");
-      const betaDesc = document.getElementById("t-beta-desc");
-      const androidLiveBtn = document.getElementById("t-android-live-btn");
-      const androidLiveSub = document.getElementById("t-android-live-sub");
-      const androidLiveLink = document.getElementById("t-android-live-link");
-
-      if (androidBeta && androidLiveBlock) {
-        androidBeta.hidden = flags.androidLive;
-        androidLiveBlock.hidden = !flags.androidLive;
-      }
-      if (flags.androidLive) {
-        if (betaTitle) betaTitle.textContent = t.androidLiveTitle;
-        if (betaBadge) {
-          betaBadge.textContent = t.androidLiveBadge;
-          betaBadge.className = "badge badge-live";
+        if (androidBeta && androidLiveBlock) {
+          androidBeta.hidden = flags.androidLive;
+          androidLiveBlock.hidden = !flags.androidLive;
         }
-        if (betaDesc) betaDesc.textContent = t.androidLiveDesc;
-        if (androidLiveBtn) androidLiveBtn.textContent = t.androidLiveBtn;
-        if (androidLiveSub) androidLiveSub.textContent = t.androidLiveSub;
-        if (androidLiveLink) androidLiveLink.href = RELEASE_CONFIG.playStoreUrl;
-      } else if (betaBadge) {
-        betaBadge.className = "badge badge-live";
-      }
-
-      const iosWaitlist = document.getElementById("ios-waitlist-block");
-      const iosLiveBlock = document.getElementById("ios-live-block");
-      const iosBadge = document.getElementById("t-ios-badge");
-      const iosDesc = document.getElementById("t-ios-desc");
-      const iosLiveBtn = document.getElementById("t-ios-live-btn");
-      const iosLiveSub = document.getElementById("t-ios-live-sub");
-      const iosLiveLink = document.getElementById("t-ios-live-link");
-
-      if (iosWaitlist && iosLiveBlock) {
-        iosWaitlist.hidden = flags.iosLive;
-        iosLiveBlock.hidden = !flags.iosLive;
-      }
-      if (flags.iosLive) {
-        if (iosBadge) {
-          iosBadge.textContent = t.iosLiveBadge;
-          iosBadge.className = "badge badge-live";
+        if (flags.androidLive) {
+          if (betaTitle) betaTitle.textContent = t.androidLiveTitle;
+          if (betaBadge) betaBadge.textContent = t.androidLiveBadge;
+          if (betaDesc) betaDesc.textContent = t.androidLiveDesc;
+          if (androidLiveBtn) androidLiveBtn.textContent = t.androidLiveBtn;
+          if (androidLiveSub) androidLiveSub.textContent = t.androidLiveSub;
+          if (androidLiveLink) androidLiveLink.href = S.RELEASE_CONFIG.playStoreUrl;
         }
-        if (iosDesc) iosDesc.textContent = t.iosLiveDesc;
-        if (iosLiveBtn) iosLiveBtn.textContent = t.iosLiveBtn;
-        if (iosLiveSub) iosLiveSub.textContent = t.iosLiveSub;
-        if (iosLiveLink) iosLiveLink.href = RELEASE_CONFIG.appStoreUrl || "https://apps.apple.com/";
-      } else if (iosBadge) {
-        iosBadge.className = "badge badge-waitlist";
-      }
-    }
 
-    function showIosStatus(kind, msg) {
-      const box = document.getElementById("ios-status");
-      if (!box) return;
-      iosStatusKind = kind;
-      if (!kind) {
-        box.hidden = true;
-        box.removeAttribute("data-kind");
-        box.textContent = "";
-        return;
-      }
-      box.hidden = false;
-      box.setAttribute("data-kind", kind);
-      box.textContent = msg;
-    }
+        const iosWaitlist = document.getElementById("ios-waitlist-block");
+        const iosLiveBlock = document.getElementById("ios-live-block");
+        const iosBadge = document.getElementById("t-ios-badge");
+        const iosDesc = document.getElementById("t-ios-desc");
+        const iosLiveBtn = document.getElementById("t-ios-live-btn");
+        const iosLiveSub = document.getElementById("t-ios-live-sub");
+        const iosLiveLink = document.getElementById("t-ios-live-link");
 
-    function detectLang() {
-      const qs = new URLSearchParams(window.location.search).get("lang");
-      const raw = (qs || navigator.language || "en").toLowerCase();
-      const base = raw.split("-")[0];
-      if (I18N[raw]) return raw;
-      if (I18N[base]) return base;
-      if (raw.startsWith("zh")) return "zh";
-      return "en";
-    }
-
-    function applyLang(code) {
-      const lang = I18N[code] ? code : "en";
-      currentLang = lang;
-      const t = I18N[lang];
-      document.documentElement.lang = lang === "zh" ? "zh-CN" : lang;
-      document.title = t.title;
-      for (const [id, key] of MAP) {
-        const el = document.getElementById(id);
-        if (el && t[key]) el.textContent = t[key];
-      }
-      const pressTopEl = document.getElementById("t-press-top");
-      if (pressTopEl && t.pressKit) pressTopEl.textContent = "📰 " + t.pressKit;
-      applyReleaseMode(lang);
-      const emailEl = document.getElementById("ios-email-input");
-      if (emailEl && t.iosPlaceholder) emailEl.placeholder = t.iosPlaceholder;
-      const localeEl = document.getElementById("ios-locale-input");
-      if (localeEl) localeEl.value = lang;
-      const directEl = document.getElementById("t-ios-direct");
-      if (directEl) {
-        directEl.href = `${IOS_FORM_VIEW_URL}?usp=pp_url&entry.1998801079=${encodeURIComponent(lang)}`;
-      }
-      let savedDone = false;
-      try {
-        savedDone = localStorage.getItem(WAITLIST_STORAGE_KEY) === "1";
-      } catch (_err) {}
-      if (iosStatusKind === "success" || savedDone) {
-        showIosStatus("success", t.iosSuccess);
-      } else if (iosStatusKind === "error") {
-        showIosStatus("error", t.iosInvalid);
-      }
-      const sel = document.getElementById("lang-select");
-      if (sel && sel.value !== lang) sel.value = lang;
-    }
-
-    (function initIosWaitlist() {
-      const form = document.getElementById("ios-waitlist-form");
-      const emailEl = document.getElementById("ios-email-input");
-      const localeEl = document.getElementById("ios-locale-input");
-      const btnEl = document.getElementById("t-ios-btn");
-      const frameEl = document.getElementById("ios-waitlist-target");
-      if (!form || !emailEl || !localeEl || !btnEl || !frameEl) return;
-
-      let submitting = false;
-      let timerId = null;
-
-      function completeSubmit() {
-        if (!submitting) return;
-        submitting = false;
-        if (timerId) {
-          clearTimeout(timerId);
-          timerId = null;
+        if (iosWaitlist && iosLiveBlock) {
+          iosWaitlist.hidden = flags.iosLive;
+          iosLiveBlock.hidden = !flags.iosLive;
         }
-        try {
-          localStorage.setItem(WAITLIST_STORAGE_KEY, "1");
-        } catch (_err) {}
-        emailEl.value = "";
-        btnEl.disabled = false;
-        showIosStatus("success", I18N[currentLang].iosSuccess);
+        if (flags.iosLive) {
+          if (iosBadge) {
+            iosBadge.textContent = t.iosLiveBadge;
+            iosBadge.className = "badge badge-live";
+          }
+          if (iosDesc) iosDesc.textContent = t.iosLiveDesc;
+          if (iosLiveBtn) iosLiveBtn.textContent = t.iosLiveBtn;
+          if (iosLiveSub) iosLiveSub.textContent = t.iosLiveSub;
+          if (iosLiveLink) iosLiveLink.href = S.RELEASE_CONFIG.appStoreUrl || "https://apps.apple.com/";
+        } else if (iosBadge) {
+          iosBadge.className = "badge badge-waitlist";
+        }
       }
 
-      frameEl.addEventListener("load", completeSubmit);
+      function renderTrailerTabs() {
+        const row = document.getElementById("trailer-tabs");
+        if (!row) return;
+        row.textContent = "";
+        S.LANG_META.forEach(({ code, short }) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "tab-btn" + (code === activeTrailerLang ? " active" : "");
+          btn.textContent = short;
+          btn.setAttribute("data-trailer-lang", code);
+          btn.addEventListener("click", () => setTrailer(code));
+          row.appendChild(btn);
+        });
+      }
 
-      form.addEventListener("submit", (e) => {
-        const val = emailEl.value.trim();
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
-          e.preventDefault();
-          showIosStatus("error", I18N[currentLang].iosInvalid);
-          emailEl.focus();
+      function setTrailer(langCode) {
+        activeTrailerLang = S.TRAILERS[langCode] ? langCode : "en";
+        const vid = S.TRAILERS[activeTrailerLang];
+        const iframe = document.getElementById("trailer-iframe");
+        const ytLink = document.getElementById("t-trailer-yt");
+        const activeLabel = document.getElementById("t-trailer-active-lang");
+        const meta = S.getLangMeta(activeTrailerLang);
+        if (iframe && iframe.getAttribute("data-vid") !== vid) {
+          iframe.setAttribute("data-vid", vid);
+          iframe.src = `https://www.youtube-nocookie.com/embed/${vid}?rel=0`;
+        }
+        if (ytLink) ytLink.href = `https://www.youtube.com/watch?v=${vid}`;
+        if (activeLabel) activeLabel.textContent = `${meta.short} · ${meta.label}`;
+        document.querySelectorAll("#trailer-tabs .tab-btn").forEach((b) => {
+          b.classList.toggle("active", b.getAttribute("data-trailer-lang") === activeTrailerLang);
+        });
+      }
+
+      function renderIngameGallery() {
+        const grid = document.getElementById("ingame-grid");
+        if (!grid) return;
+        const t = S.I18N[currentLang] || S.I18N.en;
+        grid.textContent = "";
+        S.INGAME_SHOTS.forEach((shot, i) => {
+          const cap = t[shot.key] || shot.file;
+          const card = document.createElement("figure");
+          card.className = "shot-card";
+          card.style.margin = "0";
+
+          const btn = document.createElement("button");
+          btn.className = "shot-thumb";
+          btn.type = "button";
+          btn.setAttribute("aria-label", cap);
+          btn.addEventListener("click", () => openLightbox(i));
+
+          const img = document.createElement("img");
+          img.src = `./assets/ingame/${shot.file}`;
+          img.alt = cap;
+          img.loading = i < 3 ? "eager" : "lazy";
+          btn.appendChild(img);
+
+          const foot = document.createElement("figcaption");
+          foot.className = "shot-foot";
+          foot.textContent = cap;
+
+          card.appendChild(btn);
+          card.appendChild(foot);
+          grid.appendChild(card);
+        });
+      }
+
+      function openLightbox(index) {
+        const shots = S.INGAME_SHOTS;
+        const t = S.I18N[currentLang] || S.I18N.en;
+        lbIndex = (index + shots.length) % shots.length;
+        const shot = shots[lbIndex];
+        const cap = t[shot.key] || shot.file;
+        const src = `./assets/ingame/${shot.file}`;
+        document.getElementById("lb-img").src = src;
+        document.getElementById("lb-img").alt = cap;
+        document.getElementById("lb-caption").textContent = `${lbIndex + 1} / ${shots.length} · ${cap}`;
+        const dl = document.getElementById("lb-dl");
+        dl.href = src;
+        dl.setAttribute("download", `MyLittleAquarium-${shot.file}`);
+        document.getElementById("lightbox").hidden = false;
+      }
+
+      function closeLightbox() {
+        document.getElementById("lightbox").hidden = true;
+      }
+
+      function showIosStatus(kind, msg) {
+        const box = document.getElementById("ios-status");
+        if (!box) return;
+        iosStatusKind = kind;
+        if (!kind) {
+          box.hidden = true;
+          box.removeAttribute("data-kind");
+          box.textContent = "";
           return;
         }
-        emailEl.value = val;
-        localeEl.value = currentLang;
-        showIosStatus("", "");
-        submitting = true;
-        btnEl.disabled = true;
-        timerId = setTimeout(completeSubmit, 950);
-      });
-    })();
+        box.hidden = false;
+        box.setAttribute("data-kind", kind);
+        box.textContent = msg;
+      }
 
-    const selectEl = document.getElementById("lang-select");
-    selectEl.addEventListener("change", (e) => applyLang(e.target.value));
-    applyLang(detectLang());
+      function applyLang(code) {
+        const lang = S.persistLang(code);
+        currentLang = lang;
+        const t = S.I18N[lang];
+        const meta = S.getLangMeta(lang);
+
+        document.documentElement.lang = meta.htmlLang;
+        document.title = t.title;
+
+        for (const [id, key] of TEXT_MAP) {
+          const el = document.getElementById(id);
+          if (el && t[key]) el.textContent = t[key];
+        }
+
+        const pressHref = S.buildPageHref("./press/", lang);
+        const pressTopEl = document.getElementById("t-press-top");
+        if (pressTopEl) {
+          pressTopEl.textContent = `📰 ${t.pressKit}`;
+          pressTopEl.href = pressHref;
+        }
+        const pressFooterEl = document.getElementById("t-press-footer");
+        if (pressFooterEl) pressFooterEl.href = pressHref;
+        const pressCardEl = document.getElementById("t-press-card-link");
+        if (pressCardEl) pressCardEl.href = pressHref;
+
+        applyReleaseMode(lang);
+        setTrailer(lang);
+        renderIngameGallery();
+
+        const emailEl = document.getElementById("ios-email-input");
+        if (emailEl && t.iosPlaceholder) emailEl.placeholder = t.iosPlaceholder;
+        const localeEl = document.getElementById("ios-locale-input");
+        if (localeEl) localeEl.value = lang;
+        const directEl = document.getElementById("t-ios-direct");
+        if (directEl) {
+          directEl.href = `${S.LINKS.iosFormView}?usp=pp_url&entry.1998801079=${encodeURIComponent(lang)}`;
+        }
+
+        let savedDone = false;
+        try {
+          savedDone = localStorage.getItem(WAITLIST_STORAGE_KEY) === "1";
+        } catch (_err) {}
+        if (iosStatusKind === "success" || savedDone) {
+          showIosStatus("success", t.iosSuccess);
+        } else if (iosStatusKind === "error") {
+          showIosStatus("error", t.iosInvalid);
+        }
+
+        const sel = document.getElementById("lang-select");
+        if (sel && sel.value !== lang) sel.value = lang;
+      }
+
+      function initIosWaitlist() {
+        const form = document.getElementById("ios-waitlist-form");
+        const emailEl = document.getElementById("ios-email-input");
+        const localeEl = document.getElementById("ios-locale-input");
+        const btnEl = document.getElementById("t-ios-btn");
+        const frameEl = document.getElementById("ios-waitlist-target");
+        if (!form || !emailEl || !localeEl || !btnEl || !frameEl) return;
+
+        let submitting = false;
+        let timerId = null;
+
+        function completeSubmit() {
+          if (!submitting) return;
+          submitting = false;
+          if (timerId) {
+            clearTimeout(timerId);
+            timerId = null;
+          }
+          try {
+            localStorage.setItem(WAITLIST_STORAGE_KEY, "1");
+          } catch (_err) {}
+          emailEl.value = "";
+          btnEl.disabled = false;
+          showIosStatus("success", S.I18N[currentLang].iosSuccess);
+        }
+
+        frameEl.addEventListener("load", completeSubmit);
+        form.addEventListener("submit", (e) => {
+          const val = emailEl.value.trim();
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
+            e.preventDefault();
+            showIosStatus("error", S.I18N[currentLang].iosInvalid);
+            emailEl.focus();
+            return;
+          }
+          emailEl.value = val;
+          localeEl.value = currentLang;
+          showIosStatus("", "");
+          submitting = true;
+          btnEl.disabled = true;
+          timerId = setTimeout(completeSubmit, 950);
+        });
+      }
+
+      const selectEl = document.getElementById("lang-select");
+      S.populateLangSelect(selectEl);
+      selectEl.addEventListener("change", (e) => applyLang(e.target.value));
+
+      renderTrailerTabs();
+
+      document.querySelectorAll(".preview-frame[data-shot-index]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const idx = parseInt(btn.getAttribute("data-shot-index"), 10) || 0;
+          openLightbox(idx);
+        });
+      });
+
+      document.getElementById("lb-prev").addEventListener("click", () => openLightbox(lbIndex - 1));
+      document.getElementById("lb-next").addEventListener("click", () => openLightbox(lbIndex + 1));
+      document.getElementById("lb-close").addEventListener("click", closeLightbox);
+      document.getElementById("lightbox").addEventListener("click", (e) => {
+        if (e.target.id === "lightbox") closeLightbox();
+      });
+      document.addEventListener("keydown", (e) => {
+        const lb = document.getElementById("lightbox");
+        if (lb.hidden) return;
+        if (e.key === "Escape") closeLightbox();
+        else if (e.key === "ArrowLeft") openLightbox(lbIndex - 1);
+        else if (e.key === "ArrowRight") openLightbox(lbIndex + 1);
+      });
+
+      initIosWaitlist();
+      applyLang(currentLang);
+    })();
   </script>
 </body>
 </html>

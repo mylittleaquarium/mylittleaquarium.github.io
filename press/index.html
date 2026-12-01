@@ -4,19 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>My Little Aquarium: Fish Care — Press &amp; Creator Kit</title>
-  <meta name="description" content="Official Press &amp; Creator Kit for My Little Aquarium: Fish Care — screenshots, transparent logo, app icon, trailers, fact sheet, and 1-click ZIP download." />
+  <meta name="description" content="Official Press &amp; Creator Kit for My Little Aquarium: Fish Care — 11-language localized screenshots, clean 3D in-game captures, logos, 11 trailers, fact sheet, and 1-click ZIP download." />
   <meta name="theme-color" content="#07212B" />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="My Little Aquarium: Fish Care — Press &amp; Creator Kit" />
-  <meta property="og:description" content="Cozy 3D aquarium simulator built in Godot 4. Download high-res screenshots, logos, trailers, and fact sheet." />
+  <meta property="og:description" content="Cozy 3D aquarium simulator built in Godot 4.7. Download high-res screenshots in 11 languages, clean in-game captures, logos, trailers, and fact sheet." />
   <meta property="og:url" content="https://mylittleaquarium.github.io/press/" />
   <meta property="og:image" content="https://mylittleaquarium.github.io/press/assets/feature-banner-1024x500.png" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@MyLilAquarium" />
   <meta name="twitter:title" content="My Little Aquarium: Fish Care — Press &amp; Creator Kit" />
-  <meta name="twitter:description" content="Download official screenshots, logos, trailers, and fact sheet for My Little Aquarium." />
+  <meta name="twitter:description" content="Download official screenshots, logos, 11-language trailers, and fact sheet for My Little Aquarium (Godot 4.7)." />
   <meta name="twitter:image" content="https://mylittleaquarium.github.io/press/assets/feature-banner-1024x500.png" />
 
   <link rel="icon" type="image/png" href="../assets/icon.png" />
@@ -53,7 +53,7 @@
       min-height: 100%;
       background: radial-gradient(circle at 50% -10%, #145368 0%, var(--bg-top) 42%, var(--bg-bot) 100%);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Apple SD Gothic Neo", "Noto Sans JP", "Noto Sans SC", sans-serif;
       line-height: 1.55;
       overflow-x: hidden;
     }
@@ -112,7 +112,7 @@
       flex-wrap: wrap;
     }
 
-    .pill-link, .lang-toggle {
+    .pill-link, .lang-wrap {
       display: inline-flex;
       align-items: center;
       gap: 6px;
@@ -125,11 +125,10 @@
       font-weight: 700;
       text-decoration: none;
       backdrop-filter: blur(8px);
-      cursor: pointer;
       transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
     }
 
-    .pill-link:hover, .lang-toggle:hover {
+    .pill-link:hover, .lang-wrap:hover {
       border-color: var(--border-strong);
       background: rgba(16, 62, 77, 0.9);
       transform: translateY(-1px);
@@ -139,6 +138,24 @@
       background: linear-gradient(135deg, rgba(255, 211, 117, 0.2), rgba(38, 198, 218, 0.18));
       border-color: rgba(255, 211, 117, 0.45);
       color: var(--gold);
+    }
+
+    select#lang-select {
+      appearance: none;
+      background: transparent;
+      border: none;
+      color: var(--text);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      outline: none;
+      padding-right: 4px;
+    }
+
+    select#lang-select option {
+      background: #0B2D38;
+      color: #F2FAFC;
     }
 
     .card {
@@ -180,7 +197,7 @@
 
     .hero-pitch {
       margin: 0 auto 18px;
-      max-width: 680px;
+      max-width: 700px;
       font-size: 15px;
       color: var(--muted);
     }
@@ -208,10 +225,7 @@
       transition: transform 0.14s ease, filter 0.14s ease, border-color 0.14s ease;
     }
 
-    .btn:hover {
-      transform: translateY(-1px);
-      filter: brightness(1.05);
-    }
+    .btn:hover { transform: translateY(-1px); filter: brightness(1.05); }
 
     .btn-gold {
       background: linear-gradient(135deg, #FFE18A, #FFB84D);
@@ -238,9 +252,7 @@
       margin-bottom: 18px;
     }
 
-    .grid-2 .card {
-      margin-bottom: 0;
-    }
+    .grid-2 .card { margin-bottom: 0; }
 
     h2 {
       margin: 0 0 12px;
@@ -249,6 +261,12 @@
       display: flex;
       align-items: center;
       gap: 8px;
+    }
+
+    .section-sub {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--muted);
     }
 
     .fact-list {
@@ -266,10 +284,7 @@
       border-bottom: 1px solid rgba(114, 218, 238, 0.12);
     }
 
-    .fact-list li:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
+    .fact-list li:last-child { border-bottom: none; padding-bottom: 0; }
 
     .fact-label {
       display: block;
@@ -281,9 +296,7 @@
       margin-bottom: 2px;
     }
 
-    .fact-val {
-      color: var(--text);
-    }
+    .fact-val { color: var(--text); }
 
     .fact-val a, .inline-links a {
       color: var(--aqua-bright);
@@ -291,9 +304,7 @@
       font-weight: 600;
     }
 
-    .fact-val a:hover, .inline-links a:hover {
-      text-decoration: underline;
-    }
+    .fact-val a:hover, .inline-links a:hover { text-decoration: underline; }
 
     .inline-links {
       display: flex;
@@ -322,11 +333,8 @@
       color: var(--muted);
     }
 
-    .feature-list strong {
-      color: var(--text);
-    }
+    .feature-list strong { color: var(--text); }
 
-    /* Trailers */
     .section-head {
       display: flex;
       align-items: center;
@@ -336,30 +344,31 @@
       margin-bottom: 12px;
     }
 
-    .section-head h2 {
-      margin: 0;
-    }
+    .section-head h2 { margin: 0; }
 
     .tab-row {
       display: flex;
-      gap: 8px;
+      gap: 6px;
       flex-wrap: wrap;
+      margin-bottom: 12px;
     }
 
     .tab-btn {
-      padding: 6px 12px;
+      padding: 5px 11px;
       border-radius: 999px;
       border: 1px solid var(--border);
       background: rgba(6, 25, 33, 0.72);
       color: var(--muted);
       font: inherit;
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 700;
       cursor: pointer;
     }
 
+    .tab-btn:hover { border-color: var(--border-strong); color: var(--text); }
+
     .tab-btn.active {
-      background: rgba(38, 198, 218, 0.22);
+      background: rgba(38, 198, 218, 0.24);
       border-color: var(--aqua-bright);
       color: var(--text);
     }
@@ -386,6 +395,8 @@
       margin-top: 10px;
       display: flex;
       flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
       gap: 10px 16px;
       font-size: 13px;
       color: var(--dim);
@@ -397,11 +408,8 @@
       font-weight: 600;
     }
 
-    .video-links a:hover {
-      text-decoration: underline;
-    }
+    .video-links a:hover { text-decoration: underline; }
 
-    /* Brand Assets */
     .brand-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -446,15 +454,8 @@
       font-size: 13px;
     }
 
-    .asset-meta strong {
-      color: var(--text);
-    }
-
-    .asset-meta span {
-      display: block;
-      font-size: 11.5px;
-      color: var(--dim);
-    }
+    .asset-meta strong { color: var(--text); }
+    .asset-meta span { display: block; font-size: 11.5px; color: var(--dim); }
 
     .dl-mini {
       display: inline-flex;
@@ -472,11 +473,16 @@
       flex-shrink: 0;
     }
 
-    .dl-mini:hover {
-      background: rgba(38, 198, 218, 0.28);
+    .dl-mini:hover { background: rgba(38, 198, 218, 0.28); }
+
+    /* Clean In-Game Grid: 3x2 */
+    .shot-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
     }
 
-    /* Screenshots Gallery: 4x2 desktop / 2x4 tablet / 1x8 mobile */
+    /* Localized Store Grid: 4x2 */
     .shot-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -511,9 +517,7 @@
       transition: transform 0.2s ease;
     }
 
-    .shot-thumb:hover img {
-      transform: scale(1.04);
-    }
+    .shot-thumb:hover img { transform: scale(1.04); }
 
     .shot-foot {
       padding: 9px 10px;
@@ -535,9 +539,8 @@
       color: var(--muted);
     }
 
-    .notice-box strong {
-      color: var(--mint);
-    }
+    .notice-box strong { color: var(--mint); }
+    .notice-box a { color: var(--aqua-bright); font-weight: 700; }
 
     .footer {
       margin-top: 22px;
@@ -556,20 +559,11 @@
       gap: 12px;
     }
 
-    .footer a {
-      color: var(--muted);
-      text-decoration: none;
-    }
-
-    .footer a:hover {
-      text-decoration: underline;
-      color: var(--text);
-    }
+    .footer a { color: var(--muted); text-decoration: none; }
+    .footer a:hover { text-decoration: underline; color: var(--text); }
 
     /* Lightbox Modal */
-    .lightbox[hidden] {
-      display: none;
-    }
+    .lightbox[hidden] { display: none; }
 
     .lightbox {
       position: fixed;
@@ -613,11 +607,7 @@
       font-weight: 700;
     }
 
-    .lightbox-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
+    .lightbox-actions { display: flex; align-items: center; gap: 8px; }
 
     .lb-btn {
       padding: 7px 12px;
@@ -632,29 +622,16 @@
       cursor: pointer;
     }
 
-    .lb-btn:hover {
-      background: rgba(24, 84, 102, 0.95);
-    }
+    .lb-btn:hover { background: rgba(24, 84, 102, 0.95); }
 
     @media (max-width: 900px) {
-      .shot-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .grid-2 {
-        grid-template-columns: 1fr;
-      }
-      .brand-grid {
-        grid-template-columns: 1fr;
-      }
+      .shot-grid, .shot-grid-3 { grid-template-columns: repeat(2, 1fr); }
+      .grid-2, .brand-grid { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 520px) {
-      .shot-grid {
-        grid-template-columns: 1fr;
-      }
-      .btn {
-        width: 100%;
-      }
+      .shot-grid, .shot-grid-3 { grid-template-columns: 1fr; }
+      .btn { width: 100%; }
     }
   </style>
 </head>
@@ -669,10 +646,13 @@
 
   <main class="wrap">
     <nav class="topbar" aria-label="Press Kit navigation">
-      <a class="pill-link" href="../" id="t-back">← Official Links</a>
+      <a class="pill-link" href="../" id="t-back">← Official Hub</a>
       <div class="topbar-right">
-        <a class="pill-link pill-zip" href="./assets/MyLittleAquarium-PressKit.zip" download id="t-top-zip">⬇ Press Kit (.zip · 8.5 MB)</a>
-        <button class="lang-toggle" type="button" id="lang-btn" aria-label="Switch Language">🌐 EN / TR</button>
+        <a class="pill-link pill-zip" href="./assets/MyLittleAquarium-PressKit.zip" download id="t-top-zip">⬇ Press Kit (.zip · 9.3 MB)</a>
+        <label class="lang-wrap" aria-label="Language">
+          <span aria-hidden="true">🌐</span>
+          <select id="lang-select" aria-label="Language"></select>
+        </label>
       </div>
     </nav>
 
@@ -682,10 +662,10 @@
       </div>
       <h1 id="t-h1">My Little Aquarium: Fish Care — Press &amp; Creator Kit</h1>
       <p class="hero-pitch" id="t-pitch">
-        A cozy 3D aquarium simulator built in Godot 4 by a solo indie developer — real nitrogen cycle chemistry, living plants, visible breeding &amp; rare genetic morphs, with zero pay-to-win.
+        A cozy 3D aquarium simulator built in Godot 4.7 by a solo indie developer — real nitrogen cycle chemistry, living plants, visible breeding &amp; rare genetic morphs, with zero pay-to-win.
       </p>
       <div class="cta-row">
-        <a class="btn btn-gold" href="./assets/MyLittleAquarium-PressKit.zip" download id="t-dl-all">⬇ Download All Assets (.zip)</a>
+        <a class="btn btn-gold" href="./assets/MyLittleAquarium-PressKit.zip" download id="t-dl-all">⬇ Download All Assets (.zip · 9.3 MB)</a>
         <button class="btn btn-aqua" type="button" id="t-copy-pitch">📋 Copy Pitch &amp; Fact Sheet</button>
         <a
           class="btn btn-ghost"
@@ -705,7 +685,7 @@
           </li>
           <li>
             <span class="fact-label" id="t-fl-eng">Engine &amp; Tech</span>
-            <span class="fact-val" id="t-fv-eng">Godot 4 · Real-time 3D tank simulation</span>
+            <span class="fact-val" id="t-fv-eng">Godot 4.7 (4.7.2) · Real-time 3D tank simulation</span>
           </li>
           <li>
             <span class="fact-label" id="t-fl-plat">Platforms &amp; Status</span>
@@ -717,7 +697,7 @@
           </li>
           <li>
             <span class="fact-label" id="t-fl-lang">Languages (11)</span>
-            <span class="fact-val">EN, TR, DE, FR, ES, PT, IT, RU, JA, KO, ZH-CN</span>
+            <span class="fact-val" id="t-fv-lang">EN, TR, DE, FR, ES, PT, IT, RU, JA, KO, ZH-CN</span>
           </li>
           <li>
             <span class="fact-label" id="t-fl-monetize">Creator Monetization</span>
@@ -726,8 +706,8 @@
           <li>
             <span class="fact-label" id="t-fl-links">Official Links</span>
             <div class="inline-links">
-              <a href="https://mylittleaquarium.github.io/" target="_blank" rel="noopener noreferrer">Website</a>
-              <a href="https://play.google.com/apps/testing/com.oyun.maviakvaryum.prototype" target="_blank" rel="noopener noreferrer">Play Beta</a>
+              <a href="https://mylittleaquarium.github.io/" id="t-link-site">Website</a>
+              <a href="https://play.google.com/apps/testing/com.oyun.maviakvaryum.prototype" target="_blank" rel="noopener noreferrer" id="t-link-beta">Play Beta</a>
               <a href="https://discord.gg/ZMyXMDa5DD" target="_blank" rel="noopener noreferrer">Discord</a>
               <a href="https://www.youtube.com/@MyLilAquarium" target="_blank" rel="noopener noreferrer">YouTube</a>
               <a href="https://www.tiktok.com/@mylilaquariumgame" target="_blank" rel="noopener noreferrer">TikTok</a>
@@ -743,25 +723,19 @@
         <blockquote class="about-quote" id="t-quote">
           “Start with a modest 30 L tabletop tank, balance your water naturally with living plants and beneficial bacteria, raise fry from courtship to adulthood, and grow into a serene 300 L underwater ecosystem.”
         </blockquote>
-        <ul class="feature-list">
-          <li id="t-feat-1"><strong>34 Aquatic Species:</strong> Freshwater community fish, labyrinth fish, plecos, cichlids, dwarf/amano shrimp, and snails — each with distinct care &amp; tank-size needs.</li>
-          <li id="t-feat-2"><strong>Real Water Chemistry:</strong> Live nitrogen cycle (ammonia → nitrite → nitrate), pH, GH, KH, temperature, dissolved oxygen, water changes, and filter upkeep.</li>
-          <li id="t-feat-3"><strong>Living Breeding &amp; 5% Rare Morphs:</strong> 6 visible strategies (livebearers, bubble nesters, cave spawners, mouthbrooders, leaf/substrate spawners, scatterers) plus collectible rare color variants.</li>
-          <li id="t-feat-4"><strong>5 Tank Sizes (30 L – 300 L):</strong> Aquascape freely with 10 living plant species (that consume nitrates &amp; oxygenate water) and 3D caves/decorations.</li>
-          <li id="t-feat-5"><strong>Photo Studio &amp; Explore:</strong> Frame macro shots in-game, hide UI to share tanks, and visit other keepers’ aquariums.</li>
-          <li id="t-feat-6"><strong>Breeder’s Orders &amp; Care Goals:</strong> Raise healthy specimens for reputation and gold without stamina bars or paywalls.</li>
-        </ul>
+        <ul class="feature-list" id="feature-list"></ul>
       </section>
     </div>
 
+    <!-- 11-Language Official Gameplay Trailers -->
     <section class="card" aria-labelledby="t-trailer-title">
       <div class="section-head">
-        <h2 id="t-trailer-title">🎬 Official Gameplay Trailers</h2>
-        <div class="tab-row">
-          <button class="tab-btn active" type="button" data-video="3K7vg5jYtp0" id="t-tab-en">🇺🇸 English Trailer</button>
-          <button class="tab-btn" type="button" data-video="JXErHKy3noE" id="t-tab-tr">🇹🇷 Türkçe Fragman</button>
+        <div>
+          <h2 id="t-trailer-title">🎬 Official Gameplay Trailer</h2>
+          <p class="section-sub" id="t-trailer-sub">Switch language anytime to preview any of the 11 localized trailers</p>
         </div>
       </div>
+      <div class="tab-row" id="trailer-tabs" role="tablist" aria-label="Trailer languages"></div>
       <div class="video-frame">
         <iframe
           id="trailer-iframe"
@@ -773,12 +747,15 @@
         ></iframe>
       </div>
       <div class="video-links">
-        <a href="https://www.youtube.com/watch?v=3K7vg5jYtp0" target="_blank" rel="noopener noreferrer" id="t-yt-en">Watch EN Trailer on YouTube ↗</a>
-        <a href="https://www.youtube.com/watch?v=JXErHKy3noE" target="_blank" rel="noopener noreferrer" id="t-yt-tr">Watch TR Trailer on YouTube ↗</a>
-        <a href="https://www.youtube.com/shorts/Ru0I7ILa8fw" target="_blank" rel="noopener noreferrer" id="t-yt-short">Latest Short: Bristlenose Pleco Breeding (Ep 13) ↗</a>
+        <span><span id="t-trailer-note">Playing localized trailer:</span> <strong id="t-trailer-active-lang">EN</strong></span>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;">
+          <a href="https://www.youtube.com/watch?v=3K7vg5jYtp0" target="_blank" rel="noopener noreferrer" id="t-trailer-yt">Watch Trailer on YouTube ↗</a>
+          <a href="https://www.youtube.com/shorts/Ru0I7ILa8fw" target="_blank" rel="noopener noreferrer" id="t-trailer-short">Latest Short: Bristlenose Pleco Breeding ↗</a>
+        </div>
       </div>
     </section>
 
+    <!-- Brand Assets -->
     <section class="card" aria-labelledby="t-brand-title">
       <h2 id="t-brand-title">🎨 Logo, Icon &amp; Feature Banner</h2>
       <div class="brand-grid">
@@ -823,24 +800,38 @@
       </div>
     </section>
 
+    <!-- Clean Unedited In-Game Captures -->
+    <section class="card" aria-labelledby="t-ingame-title">
+      <div class="section-head">
+        <div>
+          <h2 id="t-ingame-title">📸 In-Game Screenshots</h2>
+          <p class="section-sub" id="t-ingame-sub">Real unedited 3D gameplay captures (click to enlarge)</p>
+        </div>
+        <a class="dl-mini" href="./assets/MyLittleAquarium-PressKit.zip" download id="t-ingame-zip">⬇ Download Press Kit (.zip)</a>
+      </div>
+      <div class="shot-grid-3" id="ingame-grid"></div>
+    </section>
+
+    <!-- Localized 11-Language Store Art Gallery -->
     <section class="card" aria-labelledby="t-shots-title">
       <div class="section-head">
-        <h2 id="t-shots-title">📸 High-Res Screenshots (Click to Enlarge)</h2>
-        <a class="dl-mini" href="./assets/MyLittleAquarium-PressKit.zip" download id="t-shots-zip">⬇ Download All 8 (.zip)</a>
+        <div>
+          <h2 id="t-shots-title">🖼️ Localized Store Screenshots (Click to Enlarge)</h2>
+          <p class="section-sub" id="t-shots-sub">Automatically switches to match your selected language across all 11 locales</p>
+        </div>
+        <a class="dl-mini" href="./assets/MyLittleAquarium-PressKit.zip" download id="t-shots-zip">⬇ Download Press Kit (.zip)</a>
       </div>
-      <div class="shot-grid" id="shot-grid"></div>
+      <div class="shot-grid" id="store-shot-grid"></div>
     </section>
 
     <section class="card" aria-labelledby="t-policy-title">
       <h2 id="t-policy-title">📣 Creator &amp; Review Policy</h2>
-      <div class="notice-box" id="t-policy-body">
-        <strong>100% Creator-Friendly &amp; Zero Pay-to-Win:</strong> Press, YouTubers, TikTokers, and streamers have full permission to capture, stream, and monetize gameplay videos, screenshots, and trailers from <em>My Little Aquarium: Fish Care</em>. No sponsored exclusivity or paywall restrictions — email <a href="mailto:yilmazalicagatay@gmail.com" style="color:#5FE3F3;">yilmazalicagatay@gmail.com</a> anytime for TestFlight or Android Beta early builds.
-      </div>
+      <div class="notice-box" id="t-policy-box"></div>
     </section>
 
     <footer class="footer">
       <div class="footer-links">
-        <a href="../" id="t-foot-home">Official Links</a>
+        <a href="../" id="t-foot-home">← Official Hub</a>
         <span>•</span>
         <a href="https://my-little-aquarium-privacy.fearlessosprey8.chatgpt.site/" target="_blank" rel="noopener noreferrer" id="t-foot-priv">Privacy Policy</a>
         <span>•</span>
@@ -865,297 +856,280 @@
     </div>
   </div>
 
+  <script src="../assets/site-i18n.js"></script>
   <script>
-    const SHOTS = [
-      { file: "01-small-start.jpg", en: "Start Small (30 L)", tr: "Küçük Başlangıç (30 L)" },
-      { file: "02-fry-to-adult.jpg", en: "Raise Fry to Adults", tr: "Yavrudan Yetişkine" },
-      { file: "03-large-aquarium.jpg", en: "300 L Show Aquariums", tr: "300 L Geniş Akvaryumlar" },
-      { file: "04-decorations.jpg", en: "3D Caves & Decor", tr: "3B Mağara ve Dekorlar" },
-      { file: "05-living-plants.jpg", en: "Living Plants Ecosystem", tr: "Canlı Bitki Ekosistemi" },
-      { file: "06-explore-tanks.jpg", en: "Explore Player Tanks", tr: "Oyuncu Tanklarını Keşfet" },
-      { file: "07-water-care.jpg", en: "Real Water Chemistry", tr: "Gerçek Su Kimyası" },
-      { file: "08-goals-orders.jpg", en: "Goals & Breeder Orders", tr: "Hedefler & Üretici Siparişleri" }
-    ];
+    (function () {
+      "use strict";
+      const S = window.MLA_SITE;
 
-    const COPY_TEXT = {
-      en: `My Little Aquarium: Fish Care — Press & Creator Quick Sheet
-Genre: Cozy 3D Aquarium Simulator (Solo Indie, Godot 4)
-Price: Free · Zero Pay-to-Win (optional rewarded gold + cosmetic decor)
-Platforms: Android Closed Beta (Live) · iOS App Store (In Review)
-Languages: 11 (EN, TR, DE, FR, ES, PT, IT, RU, JA, KO, ZH-CN)
-
-Pitch:
-Start with a 30 L tabletop tank, balance a real nitrogen cycle with 10 living plant species, raise 34 species of fish, shrimp, and snails from courtship and cave spawning to adulthood (with rare 5% color morphs), and expand up to a 300 L ecosystem.
-
-Links:
-- Website & Beta: https://mylittleaquarium.github.io/
-- Press Kit: https://mylittleaquarium.github.io/press/
-- EN Trailer: https://www.youtube.com/watch?v=3K7vg5jYtp0
-- Contact (Early Access / Press): yilmazalicagatay@gmail.com`,
-      tr: `My Little Aquarium: Fish Care — Basın & Yayıncı Bilgi Kartı
-Tür: Huzurlu 3B Akvaryum Simülasyonu (Bağımsız Solo Geliştirici, Godot 4)
-Ücret: Ücretsiz · Pay-to-Win yok
-Platform: Android Kapalı Beta (Açık) · iOS App Store (İncelemede)
-Diller: 11 Dil (TR, EN, DE, FR, ES, PT, IT, RU, JA, KO, ZH-CN)
-
-Özet:
-30 L başlangıç akvaryumuyla başla; 10 canlı bitki ve gerçek azot döngüsüyle su değerlerini dengede tut, 34 farklı balık/karides/salyangoz türünü kur davranışından üreme ve %5 nadir genetik renklere kadar büyüt, 300 L tanklara ulaş.
-
-Bağlantılar:
-- Site & Beta: https://mylittleaquarium.github.io/
-- Basın Kiti: https://mylittleaquarium.github.io/press/
-- TR Fragman: https://www.youtube.com/watch?v=JXErHKy3noE
-- İletişim: yilmazalicagatay@gmail.com`
-    };
-
-    const TEXT = {
-      en: {
-        back: "← Official Links",
-        topZip: "⬇ Press Kit (.zip · 8.5 MB)",
-        h1: "My Little Aquarium: Fish Care — Press & Creator Kit",
-        pitch: "A cozy 3D aquarium simulator built in Godot 4 by a solo indie developer — real nitrogen cycle chemistry, living plants, visible breeding & rare genetic morphs, with zero pay-to-win.",
-        dlAll: "⬇ Download All Assets (.zip)",
-        copyPitch: "📋 Copy Pitch & Fact Sheet",
-        copied: "✅ Copied to Clipboard!",
-        inquire: "✉️ Request Early Access / Press Inquiry",
-        factsTitle: "📋 Fact Sheet",
-        flDev: "Developer",
-        fvDev: "Ali Çağatay Yılmaz (Solo Indie Dev, Turkey)",
-        flEng: "Engine & Tech",
-        fvEng: "Godot 4 · Real-time 3D tank simulation",
-        flPlat: "Platforms & Status",
-        fvPlat: "Android (Closed Beta Open Now) · iOS (App Store Review in Progress)",
-        flPrice: "Price & Monetization",
-        fvPrice: "Free · Non-Pay-to-Win (optional rewarded gold + cosmetic premium decor)",
-        flLang: "Languages (11)",
-        flMonetize: "Creator Monetization",
-        fvMonetize: "Full permission to stream, record & monetize footage and assets",
-        flLinks: "Official Links",
-        aboutTitle: "🐠 About the Game",
-        quote: "“Start with a modest 30 L tabletop tank, balance your water naturally with living plants and beneficial bacteria, raise fry from courtship to adulthood, and grow into a serene 300 L underwater ecosystem.”",
-        featHtml: [
-          "<strong>34 Aquatic Species:</strong> Freshwater community fish, labyrinth fish, plecos, cichlids, dwarf/amano shrimp, and snails — each with distinct care &amp; tank-size needs.",
-          "<strong>Real Water Chemistry:</strong> Live nitrogen cycle (ammonia → nitrite → nitrate), pH, GH, KH, temperature, dissolved oxygen, water changes, and filter upkeep.",
-          "<strong>Living Breeding &amp; 5% Rare Morphs:</strong> 6 visible strategies (livebearers, bubble nesters, cave spawners, mouthbrooders, leaf/substrate spawners, scatterers) plus collectible rare color variants.",
-          "<strong>5 Tank Sizes (30 L – 300 L):</strong> Aquascape freely with 10 living plant species (that consume nitrates &amp; oxygenate water) and 3D caves/decorations.",
-          "<strong>Photo Studio &amp; Explore:</strong> Frame macro shots in-game, hide UI to share tanks, and visit other keepers’ aquariums.",
-          "<strong>Breeder’s Orders &amp; Care Goals:</strong> Raise healthy specimens for reputation and gold without stamina bars or paywalls."
-        ],
-        trailerTitle: "🎬 Official Gameplay Trailers",
-        ytEn: "Watch EN Trailer on YouTube ↗",
-        ytTr: "Watch TR Trailer on YouTube ↗",
-        ytShort: "Latest Short: Bristlenose Pleco Breeding (Ep 13) ↗",
-        brandTitle: "🎨 Logo, Icon & Feature Banner",
-        assetLogo: "Transparent Logo",
-        assetIcon: "App Icon",
-        assetBanner: "Feature Banner",
-        shotsTitle: "📸 High-Res Screenshots (Click to Enlarge)",
-        shotsZip: "⬇ Download All 8 (.zip)",
-        policyTitle: "📣 Creator & Review Policy",
-        policyHtml: "<strong>100% Creator-Friendly &amp; Zero Pay-to-Win:</strong> Press, YouTubers, TikTokers, and streamers have full permission to capture, stream, and monetize gameplay videos, screenshots, and trailers from <em>My Little Aquarium: Fish Care</em>. No sponsored exclusivity or paywall restrictions — email <a href=\"mailto:yilmazalicagatay@gmail.com\" style=\"color:#5FE3F3;\">yilmazalicagatay@gmail.com</a> anytime for TestFlight or Android Beta early builds.",
-        lbDl: "⬇ Download",
-        lbClose: "✕ Close",
-        footHome: "Official Links",
-        footPriv: "Privacy Policy",
-        footRules: "Community Rules"
-      },
-      tr: {
-        back: "← Resmi Bağlantılar",
-        topZip: "⬇ Basın Kiti (.zip · 8.5 MB)",
-        h1: "My Little Aquarium: Fish Care — Basın & Yayıncı Kiti",
-        pitch: "Tek kişilik bağımsız geliştirici tarafından Godot 4 ile geliştirilen huzurlu 3B akvaryum simülasyonu — gerçek azot döngüsü, canlı bitkiler, görünür üreme ve %5 nadir genetik formlar, pay-to-win yok.",
-        dlAll: "⬇ Tüm Dosyaları İndir (.zip)",
-        copyPitch: "📋 Özet & Bilgi Kartını Kopyala",
-        copied: "✅ Panoya Kopyalandı!",
-        inquire: "✉️ Erken Erişim / Basın İletişimi",
-        factsTitle: "📋 Bilgi Kartı",
-        flDev: "Geliştirici",
-        fvDev: "Ali Çağatay Yılmaz (Bağımsız Solo Geliştirici, Türkiye)",
-        flEng: "Motor & Teknoloji",
-        fvEng: "Godot 4 · Gerçek zamanlı 3B akvaryum simülasyonu",
-        flPlat: "Platformlar & Durum",
-        fvPlat: "Android (Kapalı Beta Açık) · iOS (App Store İncelemede)",
-        flPrice: "Fiyat & Gelir Modeli",
-        fvPrice: "Ücretsiz · Pay-to-Win yok (isteğe bağlı ödüllü altın + kozmetik dekorlar)",
-        flLang: "Diller (11)",
-        flMonetize: "İçerik Üretici İzni",
-        fvMonetize: "Yayın, video ve gelir elde etme için tam kullanım izni",
-        flLinks: "Resmi Bağlantılar",
-        aboutTitle: "🐠 Oyun Hakkında",
-        quote: "“Mütevazı bir 30 L akvaryumla başla; canlı bitkiler ve yararlı bakterilerle su döngünü kur, balıklarını kur davranışından yavru doğumuna kadar büyüt ve 300 L huzurlu bir ekosisteme ulaş.”",
-        featHtml: [
-          "<strong>34 Canlı Türü:</strong> Topluluk balıkları, labirentli türler, vatozlar, cikletler, cüce/amano karidesler ve salyangozlar — her türün özgün bakım ve hacim ihtiyacı var.",
-          "<strong>Gerçek Su Kimyası:</strong> Canlı azot döngüsü (amonyak → nitrit → nitrat), pH, GH, KH, sıcaklık, çözünmüş oksijen, su değişimi ve filtre bakımı.",
-          "<strong>Yaşayan Üreme &amp; %5 Nadir Formlar:</strong> 6 görünür üreme stratejisi (canlı doğuran, köpük yuva, oyuk/mağara, ağızda kuluçka, yaprak/taban yumurtası, yumurta saçıcı) ve nadir genetik varyantlar.",
-          "<strong>5 Akvaryum Boyutu (30 L – 300 L):</strong> Nitrat tüketip oksijen üreten 10 canlı bitki ve 3B mağara/dekorlarla özgürce tasarım.",
-          "<strong>Fotoğraf Stüdyosu &amp; Keşfet:</strong> Makro kareler yakala, arayüzü gizleyip paylaş ve diğer oyuncuların akvaryumlarını ziyaret et.",
-          "<strong>Üretici Siparişleri &amp; Bakım Hedefleri:</strong> Enerji barı veya paywall olmadan sağlıklı balık yetiştirerek itibar ve altın kazan."
-        ],
-        trailerTitle: "🎬 Resmi Oynanış Fragmanları",
-        ytEn: "İngilizce Fragmanı YouTube'da İzle ↗",
-        ytTr: "Türkçe Fragmanı YouTube'da İzle ↗",
-        ytShort: "Son Short: Cüce Vatoz Üremesi (Ep 13) ↗",
-        brandTitle: "🎨 Logo, İkon & Mağaza Afişi",
-        assetLogo: "Şeffaf Logo",
-        assetIcon: "Uygulama İkonu",
-        assetBanner: "Mağaza Afişi",
-        shotsTitle: "📸 Yüksek Çözünürlüklü Ekran Görüntüleri (Büyütmek için Tıkla)",
-        shotsZip: "⬇ 8 Görseli İndir (.zip)",
-        policyTitle: "📣 İçerik Üretici & İnceleme Politikası",
-        policyHtml: "<strong>%100 İçerik Üretici Dostu &amp; Pay-to-Win Yok:</strong> Basın, YouTuber, TikToker ve yayıncılar <em>My Little Aquarium: Fish Care</em> oynanış video, ekran görüntüsü ve fragmanlarını özgürce kaydedip yayınlayabilir ve gelir elde edebilir. Erken TestFlight veya Android Beta erişimi için <a href=\"mailto:yilmazalicagatay@gmail.com\" style=\"color:#5FE3F3;\">yilmazalicagatay@gmail.com</a> adresine yazabilirsiniz.",
-        lbDl: "⬇ İndir",
-        lbClose: "✕ Kapat",
-        footHome: "Resmi Bağlantılar",
-        footPriv: "Gizlilik Politikası",
-        footRules: "Topluluk Kuralları"
-      }
-    };
-
-    let lang = (new URLSearchParams(window.location.search).get("lang") || navigator.language || "en").toLowerCase().startsWith("tr") ? "tr" : "en";
-    let lbIndex = 0;
-
-    function renderGallery() {
-      const grid = document.getElementById("shot-grid");
-      grid.innerHTML = "";
-      SHOTS.forEach((shot, i) => {
-        const cap = lang === "tr" ? shot.tr : shot.en;
-        const card = document.createElement("div");
-        card.className = "shot-card";
-        card.innerHTML = `
-          <button class="shot-thumb" type="button" aria-label="${cap}">
-            <img src="./assets/${shot.file}" alt="${cap}" loading="lazy" />
-          </button>
-          <div class="shot-foot">
-            <span>${cap}</span>
-            <a class="dl-mini" href="./assets/${shot.file}" download="${shot.file}">⬇ JPG</a>
-          </div>
-        `;
-        card.querySelector(".shot-thumb").addEventListener("click", () => openLightbox(i));
-        grid.appendChild(card);
-      });
-    }
-
-    function applyLang(nextLang) {
-      lang = nextLang === "tr" ? "tr" : "en";
-      document.documentElement.lang = lang;
-      const t = TEXT[lang];
-      const map = [
-        ["t-back", t.back],
-        ["t-top-zip", t.topZip],
-        ["t-h1", t.h1],
-        ["t-pitch", t.pitch],
-        ["t-dl-all", t.dlAll],
-        ["t-copy-pitch", t.copyPitch],
-        ["t-inquire", t.inquire],
-        ["t-facts-title", t.factsTitle],
-        ["t-fl-dev", t.flDev],
-        ["t-fv-dev", t.fvDev],
-        ["t-fl-eng", t.flEng],
-        ["t-fv-eng", t.fvEng],
-        ["t-fl-plat", t.flPlat],
-        ["t-fv-plat", t.fvPlat],
-        ["t-fl-price", t.flPrice],
-        ["t-fv-price", t.fvPrice],
-        ["t-fl-lang", t.flLang],
-        ["t-fl-monetize", t.flMonetize],
-        ["t-fv-monetize", t.fvMonetize],
-        ["t-fl-links", t.flLinks],
-        ["t-about-title", t.aboutTitle],
-        ["t-quote", t.quote],
-        ["t-trailer-title", t.trailerTitle],
-        ["t-yt-en", t.ytEn],
-        ["t-yt-tr", t.ytTr],
-        ["t-yt-short", t.ytShort],
-        ["t-brand-title", t.brandTitle],
-        ["t-asset-logo", t.assetLogo],
-        ["t-asset-icon", t.assetIcon],
-        ["t-asset-banner", t.assetBanner],
-        ["t-shots-title", t.shotsTitle],
-        ["t-shots-zip", t.shotsZip],
-        ["t-policy-title", t.policyTitle],
-        ["lb-dl", t.lbDl],
-        ["lb-close", t.lbClose],
-        ["t-foot-home", t.footHome],
-        ["t-foot-priv", t.footPriv],
-        ["t-foot-rules", t.footRules]
+      const TEXT_MAP = [
+        ["t-back", "navHome"],
+        ["t-top-zip", "topZip"],
+        ["t-h1", "pressH1"],
+        ["t-pitch", "pressPitch"],
+        ["t-dl-all", "dlAll"],
+        ["t-copy-pitch", "copyPitch"],
+        ["t-inquire", "inquire"],
+        ["t-facts-title", "factsTitle"],
+        ["t-fl-dev", "flDev"],
+        ["t-fv-dev", "fvDev"],
+        ["t-fl-eng", "flEng"],
+        ["t-fv-eng", "fvEng"],
+        ["t-fl-plat", "flPlat"],
+        ["t-fv-plat", "fvPlat"],
+        ["t-fl-price", "flPrice"],
+        ["t-fv-price", "fvPrice"],
+        ["t-fl-lang", "flLang"],
+        ["t-fv-lang", "fvLang"],
+        ["t-fl-monetize", "flMonetize"],
+        ["t-fv-monetize", "fvMonetize"],
+        ["t-fl-links", "flLinks"],
+        ["t-link-site", "linkWebsite"],
+        ["t-link-beta", "linkPlayBeta"],
+        ["t-about-title", "aboutTitle"],
+        ["t-quote", "aboutQuote"],
+        ["t-trailer-title", "trailerTitle"],
+        ["t-trailer-sub", "trailerSub"],
+        ["t-trailer-note", "trailerLangNote"],
+        ["t-trailer-yt", "trailerWatchYt"],
+        ["t-trailer-short", "trailerLatestShort"],
+        ["t-brand-title", "brandTitle"],
+        ["t-asset-logo", "assetLogo"],
+        ["t-asset-icon", "assetIcon"],
+        ["t-asset-banner", "assetBanner"],
+        ["t-ingame-title", "ingameTitle"],
+        ["t-ingame-sub", "ingameSub"],
+        ["t-ingame-zip", "shotsZip"],
+        ["t-shots-title", "storeShotsTitle"],
+        ["t-shots-sub", "storeShotsSub"],
+        ["t-shots-zip", "shotsZip"],
+        ["t-policy-title", "policyTitle"],
+        ["lb-dl", "lbDownload"],
+        ["lb-close", "lbClose"],
+        ["t-foot-home", "navHome"],
+        ["t-foot-priv", "privacy"],
+        ["t-foot-rules", "rules"]
       ];
-      map.forEach(([id, val]) => {
-        const el = document.getElementById(id);
-        if (el) el.textContent = val;
-      });
-      t.featHtml.forEach((html, idx) => {
-        const el = document.getElementById(`t-feat-${idx + 1}`);
-        if (el) el.innerHTML = html;
-      });
-      const policyEl = document.getElementById("t-policy-body");
-      if (policyEl) policyEl.innerHTML = t.policyHtml;
-      document.getElementById("lang-btn").textContent = lang === "tr" ? "🌐 Türkçe → EN" : "🌐 English → TR";
-      renderGallery();
-    }
 
-    function openLightbox(index) {
-      lbIndex = (index + SHOTS.length) % SHOTS.length;
-      const shot = SHOTS[lbIndex];
-      const cap = lang === "tr" ? shot.tr : shot.en;
-      const lb = document.getElementById("lightbox");
-      document.getElementById("lb-img").src = `./assets/${shot.file}`;
-      document.getElementById("lb-img").alt = cap;
-      document.getElementById("lb-caption").textContent = `${lbIndex + 1} / ${SHOTS.length} · ${cap}`;
-      const dl = document.getElementById("lb-dl");
-      dl.href = `./assets/${shot.file}`;
-      dl.setAttribute("download", shot.file);
-      lb.hidden = false;
-    }
+      let currentLang = S.detectLang();
+      let activeTrailerLang = currentLang;
+      let lbGallery = "store";
+      let lbIndex = 0;
 
-    function closeLightbox() {
-      document.getElementById("lightbox").hidden = true;
-    }
-
-    document.getElementById("lang-btn").addEventListener("click", () => applyLang(lang === "en" ? "tr" : "en"));
-
-    document.getElementById("t-copy-pitch").addEventListener("click", async () => {
-      const btn = document.getElementById("t-copy-pitch");
-      const content = COPY_TEXT[lang];
-      try {
-        await navigator.clipboard.writeText(content);
-      } catch (_err) {
-        const ta = document.createElement("textarea");
-        ta.value = content;
-        ta.style.position = "fixed";
-        ta.style.opacity = "0";
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand("copy");
-        document.body.removeChild(ta);
+      function renderFeatureList(t) {
+        const list = document.getElementById("feature-list");
+        if (!list) return;
+        list.textContent = "";
+        for (let i = 1; i <= 6; i++) {
+          const li = document.createElement("li");
+          const strong = document.createElement("strong");
+          strong.textContent = `${t["feat" + i + "Title"]}: `;
+          li.appendChild(strong);
+          li.appendChild(document.createTextNode(t["feat" + i + "Desc"]));
+          list.appendChild(li);
+        }
       }
-      btn.textContent = TEXT[lang].copied;
-      setTimeout(() => { btn.textContent = TEXT[lang].copyPitch; }, 2200);
-    });
 
-    document.querySelectorAll(".tab-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        const vid = btn.getAttribute("data-video");
-        document.getElementById("trailer-iframe").src = `https://www.youtube-nocookie.com/embed/${vid}?rel=0`;
+      function renderPolicyBox(t) {
+        const box = document.getElementById("t-policy-box");
+        if (!box) return;
+        box.textContent = "";
+        const strong = document.createElement("strong");
+        strong.textContent = t.policyLead + " ";
+        box.appendChild(strong);
+        box.appendChild(document.createTextNode(t.policyBody + " "));
+        const mail = document.createElement("a");
+        mail.href = `mailto:${S.LINKS.email}`;
+        mail.textContent = S.LINKS.email;
+        box.appendChild(mail);
+      }
+
+      function renderTrailerTabs() {
+        const row = document.getElementById("trailer-tabs");
+        if (!row) return;
+        row.textContent = "";
+        S.LANG_META.forEach(({ code, short }) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "tab-btn" + (code === activeTrailerLang ? " active" : "");
+          btn.textContent = short;
+          btn.setAttribute("data-trailer-lang", code);
+          btn.addEventListener("click", () => setTrailer(code));
+          row.appendChild(btn);
+        });
+      }
+
+      function setTrailer(langCode) {
+        activeTrailerLang = S.TRAILERS[langCode] ? langCode : "en";
+        const vid = S.TRAILERS[activeTrailerLang];
+        const iframe = document.getElementById("trailer-iframe");
+        const ytLink = document.getElementById("t-trailer-yt");
+        const activeLabel = document.getElementById("t-trailer-active-lang");
+        const meta = S.getLangMeta(activeTrailerLang);
+        if (iframe && iframe.getAttribute("data-vid") !== vid) {
+          iframe.setAttribute("data-vid", vid);
+          iframe.src = `https://www.youtube-nocookie.com/embed/${vid}?rel=0`;
+        }
+        if (ytLink) ytLink.href = `https://www.youtube.com/watch?v=${vid}`;
+        if (activeLabel) activeLabel.textContent = `${meta.short} · ${meta.label}`;
+        document.querySelectorAll("#trailer-tabs .tab-btn").forEach((b) => {
+          b.classList.toggle("active", b.getAttribute("data-trailer-lang") === activeTrailerLang);
+        });
+      }
+
+      function renderShotGrid(gridId, shots, galleryName, pathFn, dlPrefix) {
+        const grid = document.getElementById(gridId);
+        if (!grid) return;
+        const t = S.I18N[currentLang] || S.I18N.en;
+        grid.textContent = "";
+        shots.forEach((shot, i) => {
+          const cap = t[shot.key] || shot.file;
+          const src = pathFn(shot.file);
+
+          const card = document.createElement("div");
+          card.className = "shot-card";
+
+          const btn = document.createElement("button");
+          btn.className = "shot-thumb";
+          btn.type = "button";
+          btn.setAttribute("aria-label", cap);
+          btn.addEventListener("click", () => openLightbox(galleryName, i));
+
+          const img = document.createElement("img");
+          img.src = src;
+          img.alt = cap;
+          img.loading = i < 4 ? "eager" : "lazy";
+          btn.appendChild(img);
+
+          const foot = document.createElement("div");
+          foot.className = "shot-foot";
+
+          const span = document.createElement("span");
+          span.textContent = cap;
+          foot.appendChild(span);
+
+          const dl = document.createElement("a");
+          dl.className = "dl-mini";
+          dl.href = src;
+          dl.setAttribute("download", `${dlPrefix}${shot.file}`);
+          dl.textContent = "⬇ JPG";
+          foot.appendChild(dl);
+
+          card.appendChild(btn);
+          card.appendChild(foot);
+          grid.appendChild(card);
+        });
+      }
+
+      function getGalleryItems(name) {
+        const t = S.I18N[currentLang] || S.I18N.en;
+        if (name === "ingame") {
+          return S.INGAME_SHOTS.map((s) => ({
+            src: `../assets/ingame/${s.file}`,
+            dl: `MyLittleAquarium-${s.file}`,
+            cap: t[s.key] || s.file
+          }));
+        }
+        return S.STORE_SHOTS.map((s) => ({
+          src: `./assets/localized/${currentLang}/${s.file}`,
+          dl: `MyLittleAquarium-${currentLang}-${s.file}`,
+          cap: t[s.key] || s.file
+        }));
+      }
+
+      function openLightbox(galleryName, index) {
+        lbGallery = galleryName;
+        const items = getGalleryItems(galleryName);
+        lbIndex = (index + items.length) % items.length;
+        const item = items[lbIndex];
+        document.getElementById("lb-img").src = item.src;
+        document.getElementById("lb-img").alt = item.cap;
+        document.getElementById("lb-caption").textContent = `${lbIndex + 1} / ${items.length} · ${item.cap}`;
+        const dl = document.getElementById("lb-dl");
+        dl.href = item.src;
+        dl.setAttribute("download", item.dl);
+        document.getElementById("lightbox").hidden = false;
+      }
+
+      function closeLightbox() {
+        document.getElementById("lightbox").hidden = true;
+      }
+
+      function applyLang(nextLang) {
+        const lang = S.persistLang(nextLang);
+        currentLang = lang;
+        const t = S.I18N[lang];
+        const meta = S.getLangMeta(lang);
+
+        document.documentElement.lang = meta.htmlLang;
+        document.title = t.pressPageTitle;
+
+        for (const [id, key] of TEXT_MAP) {
+          const el = document.getElementById(id);
+          if (el && t[key]) el.textContent = t[key];
+        }
+
+        const homeHref = S.buildPageHref("../", lang);
+        const backEl = document.getElementById("t-back");
+        if (backEl) backEl.href = homeHref;
+        const footHomeEl = document.getElementById("t-foot-home");
+        if (footHomeEl) footHomeEl.href = homeHref;
+        const siteLinkEl = document.getElementById("t-link-site");
+        if (siteLinkEl) siteLinkEl.href = homeHref;
+
+        renderFeatureList(t);
+        renderPolicyBox(t);
+        setTrailer(lang);
+        renderShotGrid("ingame-grid", S.INGAME_SHOTS, "ingame", (f) => `../assets/ingame/${f}`, "MyLittleAquarium-");
+        renderShotGrid("store-shot-grid", S.STORE_SHOTS, "store", (f) => `./assets/localized/${lang}/${f}`, `MyLittleAquarium-${lang}-`);
+
+        const sel = document.getElementById("lang-select");
+        if (sel && sel.value !== lang) sel.value = lang;
+      }
+
+      const selectEl = document.getElementById("lang-select");
+      S.populateLangSelect(selectEl);
+      selectEl.addEventListener("change", (e) => applyLang(e.target.value));
+
+      renderTrailerTabs();
+
+      document.getElementById("t-copy-pitch").addEventListener("click", async () => {
+        const btn = document.getElementById("t-copy-pitch");
+        const content = S.copyTemplate(currentLang);
+        try {
+          await navigator.clipboard.writeText(content);
+        } catch (_err) {
+          const ta = document.createElement("textarea");
+          ta.value = content;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+        }
+        btn.textContent = S.I18N[currentLang].copied;
+        setTimeout(() => {
+          btn.textContent = S.I18N[currentLang].copyPitch;
+        }, 2200);
       });
-    });
 
-    document.getElementById("lb-prev").addEventListener("click", () => openLightbox(lbIndex - 1));
-    document.getElementById("lb-next").addEventListener("click", () => openLightbox(lbIndex + 1));
-    document.getElementById("lb-close").addEventListener("click", closeLightbox);
-    document.getElementById("lightbox").addEventListener("click", (e) => {
-      if (e.target.id === "lightbox") closeLightbox();
-    });
-    document.addEventListener("keydown", (e) => {
-      const lb = document.getElementById("lightbox");
-      if (lb.hidden) return;
-      if (e.key === "Escape") closeLightbox();
-      else if (e.key === "ArrowLeft") openLightbox(lbIndex - 1);
-      else if (e.key === "ArrowRight") openLightbox(lbIndex + 1);
-    });
+      document.getElementById("lb-prev").addEventListener("click", () => openLightbox(lbGallery, lbIndex - 1));
+      document.getElementById("lb-next").addEventListener("click", () => openLightbox(lbGallery, lbIndex + 1));
+      document.getElementById("lb-close").addEventListener("click", closeLightbox);
+      document.getElementById("lightbox").addEventListener("click", (e) => {
+        if (e.target.id === "lightbox") closeLightbox();
+      });
+      document.addEventListener("keydown", (e) => {
+        const lb = document.getElementById("lightbox");
+        if (lb.hidden) return;
+        if (e.key === "Escape") closeLightbox();
+        else if (e.key === "ArrowLeft") openLightbox(lbGallery, lbIndex - 1);
+        else if (e.key === "ArrowRight") openLightbox(lbGallery, lbIndex + 1);
+      });
 
-    applyLang(lang);
+      applyLang(currentLang);
+    })();
   </script>
 </body>
 </html>

@@ -3,35 +3,47 @@ MY LITTLE AQUARIUM: FISH CARE — PRESS & CREATOR FACT SHEET
 
 Title: My Little Aquarium: Fish Care
 Developer: Ali Çağatay Yılmaz (Solo Indie Developer, Turkey)
-Engine: Godot 4 (Real-Time 3D Simulation)
+Engine: Godot 4.7 (4.7.2 · Real-Time 3D Tank Simulation)
 Genre: Cozy Virtual Aquarium / Fish-Care Simulator
 Price & Monetization: Free · Non-Pay-to-Win (optional rewarded gold + cosmetic premium decorations; everything earns through normal play)
 
 Release Status:
-- Android: Closed Beta Open Now via Google Play
-- iOS (iPhone & iPad): App Store Review in Progress (Pre-launch waitlist open)
+- Android: Closed Beta Open Now via Google Play (beta progress carries over permanently)
+- iOS (iPhone & iPad): App Store Review in Progress (pre-launch email waitlist open)
 
 Languages (11 Full Localizations):
-English, Turkish, German, French, Spanish, Portuguese, Italian, Russian, Japanese, Korean, Simplified Chinese
+English (EN), Turkish (TR), German (DE), French (FR), Spanish (ES), Portuguese (PT), Italian (IT), Russian (RU), Japanese (JA), Korean (KO), Simplified Chinese (ZH-CN)
 
 Key Features:
-- 34 Aquatic Species: Freshwater fish, dwarf/amano shrimp, and snails — each with distinct care parameters, shoaling, feeding, and breeding behaviors.
-- Real Aquarium Chemistry: Authentic nitrogen cycle (ammonia, nitrite, nitrate), pH, GH, KH, temperature, dissolved oxygen, water changes, and filter maintenance.
-- Living Breeding & Genetics: 6 natural breeding strategies (livebearers, bubble nesters, cave spawners, mouthbrooders, leaf/substrate spawners, scatterers) plus rare 5% colour morphs.
-- 5 Tank Sizes & Custom Aquascaping: Progress from 30 L starter tanks to 300 L showpieces with 10 living plant species (that absorb nitrates & oxygenate) and 3D caves/decorations.
-- Photo Studio & Explore: Frame macro shots, hide UI for cozy sharing, visit other keepers' live 3D tanks, and complete Breeder's Orders.
+- 34 Aquatic Species: Freshwater community fish, labyrinth fish, plecos, cichlids, dwarf/amano shrimp, and snails — each with distinct care & tank-size needs.
+- Real Water Chemistry: Live nitrogen cycle (ammonia → nitrite → nitrate), pH, GH, KH, temperature, dissolved oxygen, water changes, and filter upkeep.
+- Living Breeding & 5% Rare Morphs: 6 visible strategies (livebearers, bubble nesters, cave spawners, mouthbrooders, leaf/substrate spawners, scatterers) plus collectible rare color variants.
+- 5 Tank Sizes (30 L – 300 L): Aquascape freely with 10 living plant species (that consume nitrates & oxygenate water) and 3D caves/decorations.
+- Photo Studio & Explore: Frame macro shots in-game, hide UI to share tanks, and visit other keepers' aquariums.
+- Breeder's Orders & Care Goals: Raise healthy specimens for reputation and gold without stamina bars or paywalls.
 
 Creator & Press Policy:
 Content creators, streamers, and press have full permission to capture, stream, review, and monetize gameplay and audio/visual assets from My Little Aquarium.
 Need early TestFlight / Android Beta access? Email yilmazalicagatay@gmail.com.
 
+Official Trailers (All 11 Languages):
+- EN: https://www.youtube.com/watch?v=3K7vg5jYtp0
+- TR: https://www.youtube.com/watch?v=JXErHKy3noE
+- DE: https://www.youtube.com/watch?v=tpK4PBT0ZFA
+- FR: https://www.youtube.com/watch?v=yVF75mmJANA
+- ES: https://www.youtube.com/watch?v=mRkmYWlYhJQ
+- PT: https://www.youtube.com/watch?v=iwtycFKTEg4
+- IT: https://www.youtube.com/watch?v=A6PF0K-VPaI
+- RU: https://www.youtube.com/watch?v=Vg2Q7oIoXAY
+- JA: https://www.youtube.com/watch?v=ITWSRR1nQhc
+- KO: https://www.youtube.com/watch?v=TYin4UqwPjU
+- ZH-CN: https://www.youtube.com/watch?v=V1QFTUxOmZE
+
 Official Links:
 - Website & Beta Hub: https://mylittleaquarium.github.io/
-- Press Kit: https://mylittleaquarium.github.io/press/
+- Localized Press Kit: https://mylittleaquarium.github.io/press/
 - Google Play Beta Test: https://play.google.com/apps/testing/com.oyun.maviakvaryum.prototype
 - Google Play Listing: https://play.google.com/store/apps/details?id=com.oyun.maviakvaryum.prototype
-- Official EN Trailer: https://www.youtube.com/watch?v=3K7vg5jYtp0
-- Official TR Trailer: https://www.youtube.com/watch?v=JXErHKy3noE
 - Discord: https://discord.gg/ZMyXMDa5DD
 - YouTube: https://www.youtube.com/@MyLilAquarium
 - TikTok: https://www.tiktok.com/@mylilaquariumgame
