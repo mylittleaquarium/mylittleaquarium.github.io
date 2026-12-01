@@ -3,19 +3,21 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>My Little Aquarium: Fish Care — Download &amp; Android Beta</title>
+  <title>My Little Aquarium: 3D Sim — Download &amp; Android Beta</title>
   <meta name="description" content="A virtual aquarium in your pocket. Raise 34 aquatic species, balance real water chemistry &amp; join the Android Closed Beta in 2 taps or get notified for iOS." />
+  <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#07212B" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="My Little Aquarium: Fish Care — Download &amp; Android Beta" />
+  <meta property="og:title" content="My Little Aquarium: 3D Sim — Download &amp; Android Beta" />
   <meta property="og:description" content="Start small, raise 34 species &amp; balance real water chemistry. Join the Android Closed Beta on Google Play or get notified for iOS." />
   <meta property="og:url" content="https://mylittleaquarium.github.io/" />
   <meta property="og:image" content="https://mylittleaquarium.github.io/assets/og-preview.png" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@MyLilAquarium" />
-  <meta name="twitter:title" content="My Little Aquarium: Fish Care — Download &amp; Android Beta" />
+  <meta name="twitter:title" content="My Little Aquarium: 3D Sim — Download &amp; Android Beta" />
   <meta name="twitter:description" content="Join our Android Closed Beta on Google Play in 2 taps or get notified when iOS launches." />
   <meta name="twitter:image" content="https://mylittleaquarium.github.io/assets/og-preview.png" />
 
@@ -45,15 +47,35 @@
       -webkit-tap-highlight-color: transparent;
     }
 
-    html, body {
+    html {
       margin: 0;
       padding: 0;
       min-height: 100%;
-      background: radial-gradient(circle at 50% -10%, #145368 0%, var(--bg-top) 42%, var(--bg-bot) 100%);
+      background-color: #07212B;
+      color-scheme: dark;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      background-color: #061A22;
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Apple SD Gothic Neo", "Noto Sans JP", "Noto Sans SC", sans-serif;
       line-height: 1.5;
-      overflow-x: hidden;
+      overflow-x: clip;
+    }
+
+    .bg-canvas {
+      position: fixed;
+      top: -120px;
+      right: 0;
+      bottom: -120px;
+      left: 0;
+      z-index: 0;
+      pointer-events: none;
+      background: radial-gradient(circle at 50% 6%, #145368 0%, var(--bg-top) 44%, var(--bg-bot) 100%);
     }
 
     .bubbles {
@@ -90,7 +112,7 @@
       z-index: 1;
       max-width: 820px;
       margin: 0 auto;
-      padding: 14px 16px 44px;
+      padding: calc(14px + env(safe-area-inset-top, 0px)) calc(16px + env(safe-area-inset-right, 0px)) calc(44px + env(safe-area-inset-bottom, 0px)) calc(16px + env(safe-area-inset-left, 0px));
     }
 
     /* Minimal Topbar */
@@ -699,13 +721,14 @@
     }
 
     @media (max-width: 560px) {
-      .wrap { padding: 12px 12px 36px; }
+      .wrap { padding: calc(12px + env(safe-area-inset-top, 0px)) calc(12px + env(safe-area-inset-right, 0px)) calc(36px + env(safe-area-inset-bottom, 0px)) calc(12px + env(safe-area-inset-left, 0px)); }
       .card { padding: 16px; border-radius: 18px; }
       .shot-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
     }
   </style>
 </head>
 <body>
+  <div class="bg-canvas" aria-hidden="true"></div>
   <div class="bubbles" aria-hidden="true">
     <div class="bubble b1"></div>
     <div class="bubble b2"></div>
@@ -966,7 +989,7 @@
         <span>•</span>
         <a id="t-contact" href="mailto:yilmazalicagatay@gmail.com">Contact</a>
       </div>
-      <div>My Little Aquarium: Fish Care · Ali Çağatay Yılmaz</div>
+      <div id="t-brand-credit">My Little Aquarium: 3D Sim · Ali Çağatay Yılmaz</div>
     </footer>
   </main>
 
@@ -1167,6 +1190,9 @@
           const el = document.getElementById(id);
           if (el && t[key]) el.textContent = t[key];
         }
+
+        const creditEl = document.getElementById("t-brand-credit");
+        if (creditEl && t.appName) creditEl.textContent = `${t.appName} · Ali Çağatay Yılmaz`;
 
         applyReleaseMode(lang);
         setTrailer(lang);

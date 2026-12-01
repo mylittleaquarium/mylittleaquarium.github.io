@@ -64,7 +64,8 @@
 
   const I18N = {
     en: {
-      title: "My Little Aquarium: Fish Care — Download & Android Beta",
+      appName: "My Little Aquarium: 3D Sim",
+      title: "My Little Aquarium: 3D Sim — Download & Android Beta",
       tagline: "A virtual aquarium in your pocket",
       sub: "Raise 34 species, balance real water chemistry & grow up to 300 L tanks",
       betaTitle: "🤖 Android Closed Beta",
@@ -115,7 +116,8 @@
       lbClose: "✕"
     },
     tr: {
-      title: "My Little Aquarium: Fish Care — İndir & Android Beta",
+      appName: "My Little Aquarium: 3D Akvaryum",
+      title: "My Little Aquarium: 3D Akvaryum — İndir & Android Beta",
       tagline: "Cebinizde kendi sanal akvaryumunuz",
       sub: "34 canlı türü yetiştirin, gerçek su döngüsünü kurun ve 300 L tanklara ulaşın",
       betaTitle: "🤖 Android Kapalı Beta",
@@ -166,7 +168,8 @@
       lbClose: "✕"
     },
     de: {
-      title: "My Little Aquarium: Fish Care — Download & Android Beta",
+      appName: "My Little Aquarium: 3D Sim",
+      title: "My Little Aquarium: 3D Sim — Download & Android Beta",
       tagline: "Dein virtuelles Aquarium für die Hosentasche",
       sub: "Pflege 34 Arten, halte die Wasserchemie im Gleichgewicht und wachse bis 300 L",
       betaTitle: "🤖 Android Closed Beta",
@@ -217,7 +220,8 @@
       lbClose: "✕"
     },
     fr: {
-      title: "My Little Aquarium: Fish Care — Télécharger & Bêta Android",
+      appName: "My Little Aquarium: 3D Sim",
+      title: "My Little Aquarium: 3D Sim — Télécharger & Bêta Android",
       tagline: "Un aquarium virtuel dans votre poche",
       sub: "Élevez 34 espèces, équilibrez l’eau et passez jusqu’à 300 L",
       betaTitle: "🤖 Bêta fermée Android",
@@ -268,7 +272,8 @@
       lbClose: "✕"
     },
     es: {
-      title: "My Little Aquarium: Fish Care — Descargar y Beta Android",
+      appName: "My Little Aquarium: Acuario 3D",
+      title: "My Little Aquarium: Acuario 3D — Descargar y Beta Android",
       tagline: "Un acuario virtual en tu bolsillo",
       sub: "Cría 34 especies, equilibra el agua real y llega hasta 300 L",
       betaTitle: "🤖 Beta cerrada de Android",
@@ -319,7 +324,8 @@
       lbClose: "✕"
     },
     pt: {
-      title: "My Little Aquarium: Fish Care — Baixar e Beta Android",
+      appName: "My Little Aquarium: Aquário 3D",
+      title: "My Little Aquarium: Aquário 3D — Baixar e Beta Android",
       tagline: "Um aquário virtual no seu bolso",
       sub: "Crie 34 espécies, equilibre a química da água e chegue a 300 L",
       betaTitle: "🤖 Beta Fechado Android",
@@ -370,7 +376,8 @@
       lbClose: "✕"
     },
     it: {
-      title: "My Little Aquarium: Fish Care — Scarica & Beta Android",
+      appName: "My Little Aquarium: Acquario",
+      title: "My Little Aquarium: Acquario — Scarica & Beta Android",
       tagline: "Un acquario virtuale sempre in tasca",
       sub: "Alleva 34 specie, bilancia l’acqua reale e cresci fino a 300 L",
       betaTitle: "🤖 Closed Beta Android",
@@ -421,7 +428,8 @@
       lbClose: "✕"
     },
     ru: {
-      title: "My Little Aquarium: Fish Care — Скачать и Бета Android",
+      appName: "My Little Aquarium: Аквариум",
+      title: "My Little Aquarium: Аквариум — Скачать и Бета Android",
       tagline: "Уютный виртуальный аквариум в кармане",
       sub: "34 вида рыб и креветок, реальная химия воды и аквариумы до 300 л",
       betaTitle: "🤖 Закрытая бета Android",
@@ -472,7 +480,8 @@
       lbClose: "✕"
     },
     ja: {
-      title: "My Little Aquarium: Fish Care — ダウンロード＆Androidベータ",
+      appName: "My Little Aquarium: 3D アクアリウム",
+      title: "My Little Aquarium: 3D アクアリウム — ダウンロード＆Androidベータ",
       tagline: "ポケットの中に小さなアクアリウムを",
       sub: "34種の生き物を育て、本格水質バランスで最大300L水槽へ",
       betaTitle: "🤖 Android クローズドベータ",
@@ -523,7 +532,8 @@
       lbClose: "✕"
     },
     ko: {
-      title: "My Little Aquarium: Fish Care — 다운로드 & Android 베타",
+      appName: "My Little Aquarium: 3D 아쿠아리움",
+      title: "My Little Aquarium: 3D 아쿠아리움 — 다운로드 & Android 베타",
       tagline: "내 손안의 작은 가상 아쿠아리움",
       sub: "34종 생물을 키우고 실제 수질을 관리하며 300L 수조까지 성장하세요",
       betaTitle: "🤖 Android 비공개 베타",
@@ -574,7 +584,8 @@
       lbClose: "✕"
     },
     zh: {
-      title: "My Little Aquarium: Fish Care — 下载与 Android 封测",
+      appName: "My Little Aquarium: 3D 水族箱模拟器",
+      title: "My Little Aquarium: 3D 水族箱模拟器 — 下载与 Android 封测",
       tagline: "口袋里的专属虚拟水族箱",
       sub: "培育 34 种水生生物，维持真实水质化学，拓展至 300L 生态缸",
       betaTitle: "🤖 Android 封闭测试",
