@@ -101,9 +101,32 @@
     /* Top Bar */
     .topbar {
       display: flex;
-      justify-content: flex-end;
+      justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
       margin-bottom: 8px;
+    }
+
+    .press-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 11px;
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+      backdrop-filter: blur(8px);
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .press-pill:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
     }
 
     .lang-wrap {
@@ -655,6 +678,7 @@
 
   <main class="wrap">
     <div class="topbar">
+      <a class="press-pill" id="t-press-top" href="./press/">📰 Press Kit</a>
       <label class="lang-wrap" aria-label="Language">
         <span aria-hidden="true">🌐</span>
         <select id="lang-select" aria-label="Language">
@@ -719,73 +743,94 @@
           <span class="perk-pill" id="t-perk3">🔒 Zero Spam</span>
         </div>
 
-        <div class="steps">
-          <a
-            class="btn btn-primary"
-            href="https://groups.google.com/g/mylittleaquarium-beta"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <div class="btn-left">
-              <span class="step-num">1</span>
-              <div class="btn-text">
-                <span class="btn-label" id="t-step1-label">Join Beta Tester Group (1 Tap)</span>
-                <span class="btn-sub" id="t-step1-sub">Your email stays hidden from all other members</span>
+        <div id="android-beta-block">
+          <div class="steps">
+            <a
+              class="btn btn-primary"
+              href="https://groups.google.com/g/mylittleaquarium-beta"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="btn-left">
+                <span class="step-num">1</span>
+                <div class="btn-text">
+                  <span class="btn-label" id="t-step1-label">Join Beta Tester Group (1 Tap)</span>
+                  <span class="btn-sub" id="t-step1-sub">Your email stays hidden from all other members</span>
+                </div>
               </div>
-            </div>
-            <span class="arrow" aria-hidden="true">→</span>
-          </a>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
 
-          <a
-            class="btn btn-aqua"
-            href="https://play.google.com/apps/testing/com.oyun.maviakvaryum.prototype"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <div class="btn-left">
-              <span class="step-num">2</span>
-              <div class="btn-text">
-                <span class="btn-label" id="t-step2-label">Accept Test &amp; Download on Google Play</span>
-                <span class="btn-sub" id="t-step2-sub">Tap "Become a Tester" after completing Step 1</span>
+            <a
+              class="btn btn-aqua"
+              href="https://play.google.com/apps/testing/com.oyun.maviakvaryum.prototype"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="btn-left">
+                <span class="step-num">2</span>
+                <div class="btn-text">
+                  <span class="btn-label" id="t-step2-label">Accept Test &amp; Download on Google Play</span>
+                  <span class="btn-sub" id="t-step2-sub">Tap "Become a Tester" after completing Step 1</span>
+                </div>
               </div>
-            </div>
-            <span class="arrow" aria-hidden="true">→</span>
-          </a>
+              <span class="arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <p class="trust-note" id="t-trust-note">
+            Google Play requires group access for Closed Beta — instant unlock, no marketing emails.
+          </p>
+
+          <p class="direct-store-row">
+            <span id="t-already-opted">Already accepted?</span>
+            <a
+              id="t-store-link"
+              href="https://play.google.com/store/apps/details?id=com.oyun.maviakvaryum.prototype"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Open Google Play Store</a>
+          </p>
+
+          <div class="helper-box">
+            <p class="helper-title" id="t-helper-title">Using Instagram’s built-in browser?</p>
+            <p class="helper-tip" id="t-helper-tip">
+              If Google asks you to sign in, tap ⋮ at top right and choose "Open in external browser", or join in 1 tap with your Gmail app below:
+            </p>
+            <a
+              class="gmail-btn"
+              href="mailto:mylittleaquarium-beta+subscribe@googlegroups.com?subject=Join%20My%20Little%20Aquarium%20Beta&body=Subscribe"
+            >
+              <span aria-hidden="true">✉️</span>
+              <span id="t-gmail-btn">Join Automatically via Gmail App (+Reply Confirmation)</span>
+            </a>
+            <p class="support-row">
+              <span id="t-support-pre">Need help?</span>
+              <a
+                id="t-support-link"
+                href="mailto:yilmazalicagatay@gmail.com?subject=My%20Little%20Aquarium%20Android%20Beta"
+              >Email the developer</a>
+            </p>
+          </div>
         </div>
 
-        <p class="trust-note" id="t-trust-note">
-          Google Play requires group access for Closed Beta — instant unlock, no marketing emails.
-        </p>
-
-        <p class="direct-store-row">
-          <span id="t-already-opted">Already accepted?</span>
+        <div id="android-live-block" hidden>
           <a
-            id="t-store-link"
+            class="btn btn-primary"
+            id="t-android-live-link"
             href="https://play.google.com/store/apps/details?id=com.oyun.maviakvaryum.prototype"
             target="_blank"
             rel="noopener noreferrer"
-          >Open Google Play Store</a>
-        </p>
-
-        <div class="helper-box">
-          <p class="helper-title" id="t-helper-title">Using Instagram’s built-in browser?</p>
-          <p class="helper-tip" id="t-helper-tip">
-            If Google asks you to sign in, tap ⋮ at top right and choose "Open in external browser", or join in 1 tap with your Gmail app below:
-          </p>
-          <a
-            class="gmail-btn"
-            href="mailto:mylittleaquarium-beta+subscribe@googlegroups.com?subject=Join%20My%20Little%20Aquarium%20Beta&body=Subscribe"
           >
-            <span aria-hidden="true">✉️</span>
-            <span id="t-gmail-btn">Join Automatically via Gmail App (+Reply Confirmation)</span>
+            <div class="btn-left">
+              <span class="btn-icon" aria-hidden="true">▶</span>
+              <div class="btn-text">
+                <span class="btn-label" id="t-android-live-btn">Download on Google Play</span>
+                <span class="btn-sub" id="t-android-live-sub">Free · Android · All beta progress carries over</span>
+              </div>
+            </div>
+            <span class="arrow" aria-hidden="true">→</span>
           </a>
-          <p class="support-row">
-            <span id="t-support-pre">Need help?</span>
-            <a
-              id="t-support-link"
-              href="mailto:yilmazalicagatay@gmail.com?subject=My%20Little%20Aquarium%20Android%20Beta"
-            >Email the developer</a>
-          </p>
         </div>
       </section>
 
@@ -799,55 +844,76 @@
           iPhone &amp; iPad version is in App Store review — leave your email to get notified the moment it launches.
         </p>
 
-        <iframe
-          name="ios-waitlist-target"
-          id="ios-waitlist-target"
-          style="display:none;"
-          aria-hidden="true"
-        ></iframe>
+        <div id="ios-waitlist-block">
+          <iframe
+            name="ios-waitlist-target"
+            id="ios-waitlist-target"
+            style="display:none;"
+            aria-hidden="true"
+          ></iframe>
 
-        <form
-          id="ios-waitlist-form"
-          class="ios-form"
-          action="https://docs.google.com/forms/d/e/1FAIpQLSfNIoZebxK2hLUbK_LO6A11ewC8XzZZI36Mw0ol6XDj1tOfOw/formResponse"
-          method="POST"
-          target="ios-waitlist-target"
-          novalidate
-        >
-          <input
-            id="ios-email-input"
-            class="ios-input"
-            type="email"
-            name="entry.744796049"
-            autocomplete="email"
-            inputmode="email"
-            required
-            placeholder="you@example.com"
-            aria-label="Email Address"
-          />
-          <input
-            id="ios-locale-input"
-            type="hidden"
-            name="entry.1998801079"
-            value="en"
-          />
-          <button id="t-ios-btn" class="ios-submit" type="submit">🔔 Notify Me</button>
-        </form>
+          <form
+            id="ios-waitlist-form"
+            class="ios-form"
+            action="https://docs.google.com/forms/d/e/1FAIpQLSfNIoZebxK2hLUbK_LO6A11ewC8XzZZI36Mw0ol6XDj1tOfOw/formResponse"
+            method="POST"
+            target="ios-waitlist-target"
+            novalidate
+          >
+            <input
+              id="ios-email-input"
+              class="ios-input"
+              type="email"
+              name="entry.744796049"
+              autocomplete="email"
+              inputmode="email"
+              required
+              placeholder="you@example.com"
+              aria-label="Email Address"
+            />
+            <input
+              id="ios-locale-input"
+              type="hidden"
+              name="entry.1998801079"
+              value="en"
+            />
+            <button id="t-ios-btn" class="ios-submit" type="submit">🔔 Notify Me</button>
+          </form>
 
-        <div id="ios-status" class="ios-status" role="status" aria-live="polite" hidden></div>
+          <div id="ios-status" class="ios-status" role="status" aria-live="polite" hidden></div>
 
-        <p class="trust-note" id="t-ios-trust">
-          🔒 One-time iOS launch alert only — zero spam. For Android Beta, use the Android section above.
-        </p>
+          <p class="trust-note" id="t-ios-trust">
+            🔒 One-time iOS launch alert only — zero spam. For Android Beta, use the Android section above.
+          </p>
 
-        <p class="direct-store-row">
+          <p class="direct-store-row">
+            <a
+              id="t-ios-direct"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSfNIoZebxK2hLUbK_LO6A11ewC8XzZZI36Mw0ol6XDj1tOfOw/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Or open the iOS Google Form directly ↗</a>
+          </p>
+        </div>
+
+        <div id="ios-live-block" hidden>
           <a
-            id="t-ios-direct"
-            href="https://docs.google.com/forms/d/e/1FAIpQLSfNIoZebxK2hLUbK_LO6A11ewC8XzZZI36Mw0ol6XDj1tOfOw/viewform"
+            class="btn btn-primary"
+            id="t-ios-live-link"
+            href="https://apps.apple.com/"
             target="_blank"
             rel="noopener noreferrer"
-          >Or open the iOS Google Form directly ↗</a>
-        </p>
+          >
+            <div class="btn-left">
+              <span class="btn-icon" aria-hidden="true">🍏</span>
+              <div class="btn-text">
+                <span class="btn-label" id="t-ios-live-btn">Download on the App Store</span>
+                <span class="btn-sub" id="t-ios-live-sub">Free · iPhone &amp; iPad</span>
+              </div>
+            </div>
+            <span class="arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
       </section>
 
       <!-- Card 3: Separate Community & Social -->
@@ -952,6 +1018,11 @@
     <footer class="footer">
       <div class="footer-links">
         <a
+          id="t-press-footer"
+          href="./press/"
+        >Press Kit</a>
+        <span>•</span>
+        <a
           id="t-privacy"
           href="https://my-little-aquarium-privacy.fearlessosprey8.chatgpt.site/"
           target="_blank"
@@ -1018,7 +1089,17 @@
         ytLabel: "YouTube · @MyLilAquarium",
         ytSub: "Trailers, Shorts & gameplay videos",
         privacy: "Privacy Policy",
-        rules: "Community Rules"
+        rules: "Community Rules",
+        pressKit: "Press Kit",
+        androidLiveTitle: "▶ Android · Google Play",
+        androidLiveBadge: "Available Now",
+        androidLiveDesc: "Download My Little Aquarium directly on Google Play. All Closed Beta aquariums carry over automatically.",
+        androidLiveBtn: "Download on Google Play",
+        androidLiveSub: "Free · Android · All beta progress carries over",
+        iosLiveBadge: "Available Now",
+        iosLiveDesc: "Download My Little Aquarium on iPhone & iPad directly from the App Store.",
+        iosLiveBtn: "Download on the App Store",
+        iosLiveSub: "Free · iPhone & iPad"
       },
       tr: {
         title: "My Little Aquarium — Android Beta & Resmi Bağlantılar",
@@ -1067,7 +1148,17 @@
         ytLabel: "YouTube · @MyLilAquarium",
         ytSub: "Fragmanlar, Shorts ve oynanış videoları",
         privacy: "Gizlilik Politikası",
-        rules: "Topluluk Kuralları"
+        rules: "Topluluk Kuralları",
+        pressKit: "Basın Kiti",
+        androidLiveTitle: "▶ Android · Google Play",
+        androidLiveBadge: "Şimdi Yayında",
+        androidLiveDesc: "My Little Aquarium'u doğrudan Google Play'den indirin. Kapalı Beta'daki tüm ilerlemeniz otomatik aktarılır.",
+        androidLiveBtn: "Google Play'den İndir",
+        androidLiveSub: "Ücretsiz · Android · Tüm beta ilerlemesi korunur",
+        iosLiveBadge: "Şimdi Yayında",
+        iosLiveDesc: "iPhone ve iPad için My Little Aquarium'u doğrudan App Store'dan indirin.",
+        iosLiveBtn: "App Store'dan İndir",
+        iosLiveSub: "Ücretsiz · iPhone ve iPad"
       },
       de: {
         title: "My Little Aquarium — Offizielle Links & Android Beta",
@@ -1116,7 +1207,17 @@
         ytLabel: "YouTube · @MyLilAquarium",
         ytSub: "Trailer, Shorts & Gameplay-Videos",
         privacy: "Datenschutz",
-        rules: "Community-Regeln"
+        rules: "Community-Regeln",
+        pressKit: "Pressekit",
+        androidLiveTitle: "▶ Android · Google Play",
+        androidLiveBadge: "Jetzt verfügbar",
+        androidLiveDesc: "Lade My Little Aquarium direkt bei Google Play herunter. Dein Beta-Fortschritt bleibt vollständig erhalten.",
+        androidLiveBtn: "Bei Google Play laden",
+        androidLiveSub: "Kostenlos · Android · Beta-Spielstand bleibt",
+        iosLiveBadge: "Jetzt verfügbar",
+        iosLiveDesc: "Lade My Little Aquarium direkt im App Store für iPhone & iPad herunter.",
+        iosLiveBtn: "Im App Store laden",
+        iosLiveSub: "Kostenlos · iPhone & iPad"
       },
       fr: {
         title: "My Little Aquarium — Liens officiels & Bêta Android",
@@ -1165,7 +1266,17 @@
         ytLabel: "YouTube · @MyLilAquarium",
         ytSub: "Bandes-annonces, Shorts et gameplay",
         privacy: "Confidentialité",
-        rules: "Règles de la communauté"
+        rules: "Règles de la communauté",
+        pressKit: "Kit Presse",
+        androidLiveTitle: "▶ Android · Google Play",
+        androidLiveBadge: "Disponible",
+        androidLiveDesc: "Téléchargez My Little Aquarium directement sur Google Play. Toute votre progression bêta est conservée.",
+        androidLiveBtn: "Télécharger sur Google Play",
+        androidLiveSub: "Gratuit · Android · Progression bêta conservée",
+        iosLiveBadge: "Disponible",
+        iosLiveDesc: "Téléchargez My Little Aquarium sur iPhone & iPad directement depuis l’App Store.",
+        iosLiveBtn: "Télécharger dans l’App Store",
+        iosLiveSub: "Gratuit · iPhone & iPad"
       },
       es: {
         title: "My Little Aquarium — Enlaces oficiales y Beta Android",
@@ -1214,7 +1325,17 @@
         ytLabel: "YouTube · @MyLilAquarium",
         ytSub: "Tráileres, Shorts y videos de gameplay",
         privacy: "Política de privacidad",
-        rules: "Normas de la comunidad"
+        rules: "Normas de la comunidad",
+        pressKit: "Kit de Prensa",
+        androidLiveTitle: "▶ Android · Google Play",
+        androidLiveBadge: "Disponible",
+        androidLiveDesc: "Descarga My Little Aquarium directamente en Google Play. Todo tu progreso de la beta se conserva.",
+        androidLiveBtn: "Descargar en Google Play",
+        androidLiveSub: "Gratis · Android · Tu progreso beta se conserva",
+        iosLiveBadge: "Disponible",
+        iosLiveDesc: "Descarga My Little Aquarium para iPhone y iPad directamente desde el App Store.",
+        iosLiveBtn: "Descargar en el App Store",
+        iosLiveSub: "Gratis · iPhone y iPad"
       },
       pt: {
         title: "My Little Aquarium — Links Oficiais e Beta Android",
@@ -1263,7 +1384,17 @@
         ytLabel: "YouTube · @MyLilAquarium",
         ytSub: "Trailers, Shorts e vídeos de gameplay",
         privacy: "Privacidade",
-        rules: "Regras da comunidade"
+        rules: "Regras da comunidade",
+        pressKit: "Kit de Imprensa",
+        androidLiveTitle: "▶ Android · Google Play",
+        androidLiveBadge: "Disponível",
+        androidLiveDesc: "Baixe My Little Aquarium direto na Google Play. Todo o progresso do beta fechado é mantido.",
+        androidLiveBtn: "Baixar na Google Play",
+        androidLiveSub: "Grátis · Android · Progresso do beta mantido",
+        iosLiveBadge: "Disponível",
+        iosLiveDesc: "Baixe My Little Aquarium para iPhone e iPad diretamente na App Store.",
+        iosLiveBtn: "Baixar na App Store",
+        iosLiveSub: "Grátis · iPhone e iPad"
       },
       it: {
         title: "My Little Aquarium — Link Ufficiali e Beta Android",
@@ -1312,7 +1443,17 @@
         ytLabel: "YouTube · @MyLilAquarium",
         ytSub: "Trailer, Shorts e video di gameplay",
         privacy: "Privacy Policy",
-        rules: "Regole della community"
+        rules: "Regole della community",
+        pressKit: "Press Kit",
+        androidLiveTitle: "▶ Android · Google Play",
+        androidLiveBadge: "Disponibile",
+        androidLiveDesc: "Scarica My Little Aquarium direttamente su Google Play. Tutti i progressi della beta restano salvati.",
+        androidLiveBtn: "Scarica su Google Play",
+        androidLiveSub: "Gratis · Android · Progressi beta conservati",
+        iosLiveBadge: "Disponibile",
+        iosLiveDesc: "Scarica My Little Aquarium su iPhone e iPad direttamente dall'App Store.",
+        iosLiveBtn: "Scarica su App Store",
+        iosLiveSub: "Gratis · iPhone e iPad"
       },
       ru: {
         title: "My Little Aquarium — Официальные ссылки и Бета Android",
@@ -1361,7 +1502,17 @@
         ytLabel: "YouTube · @MyLilAquarium",
         ytSub: "Трейлеры, Shorts и геймплей",
         privacy: "Политика конфиденциальности",
-        rules: "Правила сообщества"
+        rules: "Правила сообщества",
+        pressKit: "Пресс-кит",
+        androidLiveTitle: "▶ Android · Google Play",
+        androidLiveBadge: "Уже доступно",
+        androidLiveDesc: "Скачайте My Little Aquarium в Google Play. Весь прогресс из закрытой беты сохранится автоматически.",
+        androidLiveBtn: "Скачать в Google Play",
+        androidLiveSub: "Бесплатно · Android · Прогресс беты сохранён",
+        iosLiveBadge: "Уже доступно",
+        iosLiveDesc: "Скачайте My Little Aquarium для iPhone и iPad в App Store.",
+        iosLiveBtn: "Загрузить в App Store",
+        iosLiveSub: "Бесплатно · iPhone и iPad"
       },
       ja: {
         title: "My Little Aquarium — 公式リンク＆Androidベータ",
@@ -1410,7 +1561,17 @@
         ytLabel: "YouTube · @MyLilAquarium",
         ytSub: "トレーラー・ショート動画・ゲームプレイ",
         privacy: "プライバシーポリシー",
-        rules: "コミュニティルール"
+        rules: "コミュニティルール",
+        pressKit: "プレスキット",
+        androidLiveTitle: "▶ Android · Google Play",
+        androidLiveBadge: "配信中",
+        androidLiveDesc: "Google Playから今すぐダウンロード。クローズドベータの進行データはそのまま引き継がれます。",
+        androidLiveBtn: "Google Playで入手",
+        androidLiveSub: "無料 · Android · ベータデータ引き継ぎ対応",
+        iosLiveBadge: "配信中",
+        iosLiveDesc: "iPhone・iPad版をApp Storeから直接ダウンロードできます。",
+        iosLiveBtn: "App Storeでダウンロード",
+        iosLiveSub: "無料 · iPhone & iPad"
       },
       ko: {
         title: "My Little Aquarium — 공식 링크 & Android 베타",
@@ -1459,7 +1620,17 @@
         ytLabel: "YouTube · @MyLilAquarium",
         ytSub: "트레일러, 쇼츠 및 게임플레이 영상",
         privacy: "개인정보 처리방침",
-        rules: "커뮤니티 규칙"
+        rules: "커뮤니티 규칙",
+        pressKit: "프레스 키트",
+        androidLiveTitle: "▶ Android · Google Play",
+        androidLiveBadge: "지금 다운로드",
+        androidLiveDesc: "Google Play에서 바로 다운로드하세요. 비공개 베타의 모든 진행 데이터가 그대로 유지됩니다.",
+        androidLiveBtn: "Google Play에서 다운로드",
+        androidLiveSub: "무료 · Android · 베타 진행 데이터 유지",
+        iosLiveBadge: "지금 다운로드",
+        iosLiveDesc: "iPhone 및 iPad용 My Little Aquarium을 App Store에서 바로 다운로드하세요.",
+        iosLiveBtn: "App Store에서 다운로드",
+        iosLiveSub: "무료 · iPhone & iPad"
       },
       zh: {
         title: "My Little Aquarium — 官方链接与 Android 封测",
@@ -1508,7 +1679,17 @@
         ytLabel: "YouTube · @MyLilAquarium",
         ytSub: "宣传片、Shorts 短视频与实机演示",
         privacy: "隐私政策",
-        rules: "社区规则"
+        rules: "社区规则",
+        pressKit: "媒体资料包",
+        androidLiveTitle: "▶ Android · Google Play",
+        androidLiveBadge: "现已上线",
+        androidLiveDesc: "立即前往 Google Play 下载《My Little Aquarium》。封闭测试期间的所有进度都会自动保留。",
+        androidLiveBtn: "在 Google Play 下载",
+        androidLiveSub: "免费 · Android · 保留所有封测进度",
+        iosLiveBadge: "现已上线",
+        iosLiveDesc: "立即前往 App Store 下载 iPhone 与 iPad 版《My Little Aquarium》。",
+        iosLiveBtn: "前往 App Store 下载",
+        iosLiveSub: "免费 · iPhone & iPad"
       }
     };
 
@@ -1555,13 +1736,86 @@
       ["t-yt-label", "ytLabel"],
       ["t-yt-sub", "ytSub"],
       ["t-privacy", "privacy"],
-      ["t-rules", "rules"]
+      ["t-rules", "rules"],
+      ["t-press-footer", "pressKit"]
     ];
+
+    const RELEASE_CONFIG = {
+      androidLive: false,
+      iosLive: false,
+      playStoreUrl: "https://play.google.com/store/apps/details?id=com.oyun.maviakvaryum.prototype",
+      appStoreUrl: ""
+    };
 
     const IOS_FORM_VIEW_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfNIoZebxK2hLUbK_LO6A11ewC8XzZZI36Mw0ol6XDj1tOfOw/viewform";
     const WAITLIST_STORAGE_KEY = "mla_ios_waitlist_done";
     let currentLang = "en";
     let iosStatusKind = "";
+
+    function resolveReleaseFlags() {
+      const preview = (new URLSearchParams(window.location.search).get("preview") || "").toLowerCase();
+      return {
+        androidLive: RELEASE_CONFIG.androidLive || preview === "launch" || preview === "android",
+        iosLive: RELEASE_CONFIG.iosLive || preview === "launch" || preview === "ios"
+      };
+    }
+
+    function applyReleaseMode(code) {
+      const t = I18N[code] || I18N.en;
+      const flags = resolveReleaseFlags();
+
+      const androidBeta = document.getElementById("android-beta-block");
+      const androidLiveBlock = document.getElementById("android-live-block");
+      const betaTitle = document.getElementById("t-beta-title");
+      const betaBadge = document.getElementById("t-beta-badge");
+      const betaDesc = document.getElementById("t-beta-desc");
+      const androidLiveBtn = document.getElementById("t-android-live-btn");
+      const androidLiveSub = document.getElementById("t-android-live-sub");
+      const androidLiveLink = document.getElementById("t-android-live-link");
+
+      if (androidBeta && androidLiveBlock) {
+        androidBeta.hidden = flags.androidLive;
+        androidLiveBlock.hidden = !flags.androidLive;
+      }
+      if (flags.androidLive) {
+        if (betaTitle) betaTitle.textContent = t.androidLiveTitle;
+        if (betaBadge) {
+          betaBadge.textContent = t.androidLiveBadge;
+          betaBadge.className = "badge badge-live";
+        }
+        if (betaDesc) betaDesc.textContent = t.androidLiveDesc;
+        if (androidLiveBtn) androidLiveBtn.textContent = t.androidLiveBtn;
+        if (androidLiveSub) androidLiveSub.textContent = t.androidLiveSub;
+        if (androidLiveLink) androidLiveLink.href = RELEASE_CONFIG.playStoreUrl;
+      } else if (betaBadge) {
+        betaBadge.className = "badge badge-live";
+      }
+
+      const iosWaitlist = document.getElementById("ios-waitlist-block");
+      const iosLiveBlock = document.getElementById("ios-live-block");
+      const iosBadge = document.getElementById("t-ios-badge");
+      const iosDesc = document.getElementById("t-ios-desc");
+      const iosLiveBtn = document.getElementById("t-ios-live-btn");
+      const iosLiveSub = document.getElementById("t-ios-live-sub");
+      const iosLiveLink = document.getElementById("t-ios-live-link");
+
+      if (iosWaitlist && iosLiveBlock) {
+        iosWaitlist.hidden = flags.iosLive;
+        iosLiveBlock.hidden = !flags.iosLive;
+      }
+      if (flags.iosLive) {
+        if (iosBadge) {
+          iosBadge.textContent = t.iosLiveBadge;
+          iosBadge.className = "badge badge-live";
+        }
+        if (iosDesc) iosDesc.textContent = t.iosLiveDesc;
+        if (iosLiveBtn) iosLiveBtn.textContent = t.iosLiveBtn;
+        if (iosLiveSub) iosLiveSub.textContent = t.iosLiveSub;
+        if (iosLiveLink) iosLiveLink.href = RELEASE_CONFIG.appStoreUrl || "https://apps.apple.com/";
+      } else if (iosBadge) {
+        iosBadge.className = "badge badge-waitlist";
+      }
+    }
 
     function showIosStatus(kind, msg) {
       const box = document.getElementById("ios-status");
@@ -1598,6 +1852,9 @@
         const el = document.getElementById(id);
         if (el && t[key]) el.textContent = t[key];
       }
+      const pressTopEl = document.getElementById("t-press-top");
+      if (pressTopEl && t.pressKit) pressTopEl.textContent = "📰 " + t.pressKit;
+      applyReleaseMode(lang);
       const emailEl = document.getElementById("ios-email-input");
       if (emailEl && t.iosPlaceholder) emailEl.placeholder = t.iosPlaceholder;
       const localeEl = document.getElementById("ios-locale-input");

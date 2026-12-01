@@ -1,0 +1,40 @@
+MY LITTLE AQUARIUM: FISH CARE — PRESS & CREATOR FACT SHEET
+=============================================================
+
+Title: My Little Aquarium: Fish Care
+Developer: Ali Çağatay Yılmaz (Solo Indie Developer, Turkey)
+Engine: Godot 4 (Real-Time 3D Simulation)
+Genre: Cozy Virtual Aquarium / Fish-Care Simulator
+Price & Monetization: Free · Non-Pay-to-Win (optional rewarded gold + cosmetic premium decorations; everything earns through normal play)
+
+Release Status:
+- Android: Closed Beta Open Now via Google Play
+- iOS (iPhone & iPad): App Store Review in Progress (Pre-launch waitlist open)
+
+Languages (11 Full Localizations):
+English, Turkish, German, French, Spanish, Portuguese, Italian, Russian, Japanese, Korean, Simplified Chinese
+
+Key Features:
+- 34 Aquatic Species: Freshwater fish, dwarf/amano shrimp, and snails — each with distinct care parameters, shoaling, feeding, and breeding behaviors.
+- Real Aquarium Chemistry: Authentic nitrogen cycle (ammonia, nitrite, nitrate), pH, GH, KH, temperature, dissolved oxygen, water changes, and filter maintenance.
+- Living Breeding & Genetics: 6 natural breeding strategies (livebearers, bubble nesters, cave spawners, mouthbrooders, leaf/substrate spawners, scatterers) plus rare 5% colour morphs.
+- 5 Tank Sizes & Custom Aquascaping: Progress from 30 L starter tanks to 300 L showpieces with 10 living plant species (that absorb nitrates & oxygenate) and 3D caves/decorations.
+- Photo Studio & Explore: Frame macro shots, hide UI for cozy sharing, visit other keepers' live 3D tanks, and complete Breeder's Orders.
+
+Creator & Press Policy:
+Content creators, streamers, and press have full permission to capture, stream, review, and monetize gameplay and audio/visual assets from My Little Aquarium.
+Need early TestFlight / Android Beta access? Email yilmazalicagatay@gmail.com.
+
+Official Links:
+- Website & Beta Hub: https://mylittleaquarium.github.io/
+- Press Kit: https://mylittleaquarium.github.io/press/
+- Google Play Beta Test: https://play.google.com/apps/testing/com.oyun.maviakvaryum.prototype
+- Google Play Listing: https://play.google.com/store/apps/details?id=com.oyun.maviakvaryum.prototype
+- Official EN Trailer: https://www.youtube.com/watch?v=3K7vg5jYtp0
+- Official TR Trailer: https://www.youtube.com/watch?v=JXErHKy3noE
+- Discord: https://discord.gg/ZMyXMDa5DD
+- YouTube: https://www.youtube.com/@MyLilAquarium
+- TikTok: https://www.tiktok.com/@mylilaquariumgame
+- X (Twitter): https://x.com/MyLilAquarium
+- Instagram: https://www.instagram.com/mylilaquariumgame/
+- Press / Creator Contact: yilmazalicagatay@gmail.com

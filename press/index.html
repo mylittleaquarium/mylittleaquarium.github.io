@@ -1,0 +1,1122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>My Little Aquarium: Fish Care — Press &amp; Creator Kit</title>
+  <meta name="description" content="Official Press &amp; Creator Kit for My Little Aquarium: Fish Care — screenshots, transparent logo, app icon, trailers, fact sheet, and 1-click ZIP download." />
+  <meta name="theme-color" content="#07212B" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="My Little Aquarium: Fish Care — Press &amp; Creator Kit" />
+  <meta property="og:description" content="Cozy 3D aquarium simulator built in Godot 4. Download high-res screenshots, logos, trailers, and fact sheet." />
+  <meta property="og:url" content="https://mylittleaquarium.github.io/press/" />
+  <meta property="og:image" content="https://mylittleaquarium.github.io/press/assets/feature-banner-1024x500.png" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@MyLilAquarium" />
+  <meta name="twitter:title" content="My Little Aquarium: Fish Care — Press &amp; Creator Kit" />
+  <meta name="twitter:description" content="Download official screenshots, logos, trailers, and fact sheet for My Little Aquarium." />
+  <meta name="twitter:image" content="https://mylittleaquarium.github.io/press/assets/feature-banner-1024x500.png" />
+
+  <link rel="icon" type="image/png" href="../assets/icon.png" />
+  <link rel="apple-touch-icon" href="../assets/icon.png" />
+
+  <style>
+    :root {
+      --bg-top: #07212B;
+      --bg-mid: #0B2D38;
+      --bg-bot: #061A22;
+      --card-bg: rgba(12, 48, 60, 0.84);
+      --card-hero: linear-gradient(160deg, rgba(16, 68, 84, 0.94), rgba(10, 44, 56, 0.96));
+      --border: rgba(114, 218, 238, 0.22);
+      --border-strong: rgba(56, 206, 230, 0.55);
+      --text: #F2FAFC;
+      --muted: #B6D7E0;
+      --dim: #83AEB9;
+      --aqua: #26C6DA;
+      --aqua-bright: #5FE3F3;
+      --gold: #FFD375;
+      --gold-dark: #07232E;
+      --mint: #53E3B8;
+      --pill-bg: rgba(7, 29, 38, 0.78);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      background: radial-gradient(circle at 50% -10%, #145368 0%, var(--bg-top) 42%, var(--bg-bot) 100%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    .bubbles {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .bubble {
+      position: absolute;
+      bottom: -80px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.35), rgba(95, 227, 243, 0.08) 65%, transparent 100%);
+      border: 1px solid rgba(150, 236, 248, 0.2);
+      animation: floatUp linear infinite;
+    }
+
+    .b1 { width: 18px; height: 18px; left: 8%; animation-duration: 14s; }
+    .b2 { width: 12px; height: 12px; left: 25%; animation-duration: 11s; animation-delay: 2s; }
+    .b3 { width: 26px; height: 26px; left: 52%; animation-duration: 18s; animation-delay: 1s; }
+    .b4 { width: 14px; height: 14px; left: 76%; animation-duration: 13s; animation-delay: 4s; }
+    .b5 { width: 22px; height: 22px; left: 91%; animation-duration: 16s; animation-delay: 2.5s; }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(0.9); opacity: 0; }
+      12% { opacity: 0.65; }
+      85% { opacity: 0.45; }
+      100% { transform: translateY(-112vh) scale(1.1); opacity: 0; }
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 18px 18px 52px;
+    }
+
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .pill-link, .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      backdrop-filter: blur(8px);
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+    }
+
+    .pill-link:hover, .lang-toggle:hover {
+      border-color: var(--border-strong);
+      background: rgba(16, 62, 77, 0.9);
+      transform: translateY(-1px);
+    }
+
+    .pill-zip {
+      background: linear-gradient(135deg, rgba(255, 211, 117, 0.2), rgba(38, 198, 218, 0.18));
+      border-color: rgba(255, 211, 117, 0.45);
+      color: var(--gold);
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 22px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 12px 30px rgba(3, 15, 20, 0.34);
+      margin-bottom: 18px;
+    }
+
+    .card-hero {
+      background: var(--card-hero);
+      border: 1.5px solid var(--border-strong);
+      text-align: center;
+      padding: 28px 22px;
+    }
+
+    .logo-frame {
+      width: min(240px, 56vw);
+      margin: 0 auto 10px;
+      filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.42));
+    }
+
+    .logo-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(22px, 3.6vw, 31px);
+      font-weight: 850;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .hero-pitch {
+      margin: 0 auto 18px;
+      max-width: 680px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 14px;
+      border: 1px solid transparent;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.14s ease, filter 0.14s ease, border-color 0.14s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.05);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #FFE18A, #FFB84D);
+      color: var(--gold-dark);
+      box-shadow: 0 8px 20px rgba(255, 196, 86, 0.25);
+    }
+
+    .btn-aqua {
+      background: rgba(38, 198, 218, 0.16);
+      border-color: rgba(95, 227, 243, 0.45);
+      color: var(--text);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.22);
+      color: var(--text);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .grid-2 .card {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 19px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .fact-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 13.5px;
+    }
+
+    .fact-list li {
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(114, 218, 238, 0.12);
+    }
+
+    .fact-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .fact-label {
+      display: block;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--aqua-bright);
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .fact-val {
+      color: var(--text);
+    }
+
+    .fact-val a, .inline-links a {
+      color: var(--aqua-bright);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .fact-val a:hover, .inline-links a:hover {
+      text-decoration: underline;
+    }
+
+    .inline-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 12px;
+      margin-top: 4px;
+    }
+
+    .about-quote {
+      margin: 0 0 14px;
+      padding: 12px 14px;
+      border-left: 3px solid var(--aqua);
+      background: rgba(6, 25, 33, 0.62);
+      border-radius: 0 12px 12px 0;
+      font-size: 14px;
+      color: #E2F7FA;
+    }
+
+    .feature-list {
+      margin: 0;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .feature-list strong {
+      color: var(--text);
+    }
+
+    /* Trailers */
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+    }
+
+    .tab-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(6, 25, 33, 0.72);
+      color: var(--muted);
+      font: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: rgba(38, 198, 218, 0.22);
+      border-color: var(--aqua-bright);
+      color: var(--text);
+    }
+
+    .video-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(114, 218, 238, 0.25);
+      background: #041319;
+    }
+
+    .video-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .video-links {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      font-size: 13px;
+      color: var(--dim);
+    }
+
+    .video-links a {
+      color: var(--aqua-bright);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .video-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* Brand Assets */
+    .brand-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .asset-card {
+      background: rgba(6, 25, 33, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      justify-content: space-between;
+    }
+
+    .asset-preview {
+      height: 140px;
+      border-radius: 12px;
+      background: repeating-conic-gradient(rgba(255,255,255,0.04) 0% 25%, rgba(0,0,0,0.16) 0% 50%) 50% / 18px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      overflow: hidden;
+    }
+
+    .asset-preview img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: block;
+      border-radius: 8px;
+    }
+
+    .asset-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+    }
+
+    .asset-meta strong {
+      color: var(--text);
+    }
+
+    .asset-meta span {
+      display: block;
+      font-size: 11.5px;
+      color: var(--dim);
+    }
+
+    .dl-mini {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 10px;
+      border-radius: 10px;
+      background: rgba(38, 198, 218, 0.16);
+      border: 1px solid rgba(95, 227, 243, 0.35);
+      color: var(--aqua-bright);
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .dl-mini:hover {
+      background: rgba(38, 198, 218, 0.28);
+    }
+
+    /* Screenshots Gallery: 4x2 desktop / 2x4 tablet / 1x8 mobile */
+    .shot-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .shot-card {
+      background: rgba(6, 25, 33, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .shot-thumb {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: #041319;
+      cursor: pointer;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+    }
+
+    .shot-thumb img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.2s ease;
+    }
+
+    .shot-thumb:hover img {
+      transform: scale(1.04);
+    }
+
+    .shot-foot {
+      padding: 9px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .notice-box {
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(83, 227, 184, 0.08);
+      border: 1px solid rgba(83, 227, 184, 0.32);
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .notice-box strong {
+      color: var(--mint);
+    }
+
+    .footer {
+      margin-top: 22px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--dim);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+      color: var(--text);
+    }
+
+    /* Lightbox Modal */
+    .lightbox[hidden] {
+      display: none;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(3, 12, 16, 0.9);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .lightbox-inner {
+      position: relative;
+      max-width: min(1040px, 96vw);
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .lightbox-inner img {
+      max-width: 100%;
+      max-height: 78vh;
+      border-radius: 14px;
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.65);
+    }
+
+    .lightbox-bar {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .lightbox-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .lb-btn {
+      padding: 7px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: rgba(12, 48, 60, 0.92);
+      color: var(--text);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .lb-btn:hover {
+      background: rgba(24, 84, 102, 0.95);
+    }
+
+    @media (max-width: 900px) {
+      .shot-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+      .brand-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .shot-grid {
+        grid-template-columns: 1fr;
+      }
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bubbles" aria-hidden="true">
+    <div class="bubble b1"></div>
+    <div class="bubble b2"></div>
+    <div class="bubble b3"></div>
+    <div class="bubble b4"></div>
+    <div class="bubble b5"></div>
+  </div>
+
+  <main class="wrap">
+    <nav class="topbar" aria-label="Press Kit navigation">
+      <a class="pill-link" href="../" id="t-back">← Official Links</a>
+      <div class="topbar-right">
+        <a class="pill-link pill-zip" href="./assets/MyLittleAquarium-PressKit.zip" download id="t-top-zip">⬇ Press Kit (.zip · 8.5 MB)</a>
+        <button class="lang-toggle" type="button" id="lang-btn" aria-label="Switch Language">🌐 EN / TR</button>
+      </div>
+    </nav>
+
+    <section class="card card-hero">
+      <div class="logo-frame">
+        <img src="../assets/logo.png" alt="My Little Aquarium: Fish Care logo" />
+      </div>
+      <h1 id="t-h1">My Little Aquarium: Fish Care — Press &amp; Creator Kit</h1>
+      <p class="hero-pitch" id="t-pitch">
+        A cozy 3D aquarium simulator built in Godot 4 by a solo indie developer — real nitrogen cycle chemistry, living plants, visible breeding &amp; rare genetic morphs, with zero pay-to-win.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="./assets/MyLittleAquarium-PressKit.zip" download id="t-dl-all">⬇ Download All Assets (.zip)</a>
+        <button class="btn btn-aqua" type="button" id="t-copy-pitch">📋 Copy Pitch &amp; Fact Sheet</button>
+        <a
+          class="btn btn-ghost"
+          id="t-inquire"
+          href="mailto:yilmazalicagatay@gmail.com?subject=My%20Little%20Aquarium%20%E2%80%94%20Press%20%2F%20Creator%20Inquiry"
+        >✉️ Request Early Access / Press Inquiry</a>
+      </div>
+    </section>
+
+    <div class="grid-2">
+      <section class="card" aria-labelledby="t-facts-title">
+        <h2 id="t-facts-title">📋 Fact Sheet</h2>
+        <ul class="fact-list">
+          <li>
+            <span class="fact-label" id="t-fl-dev">Developer</span>
+            <span class="fact-val" id="t-fv-dev">Ali Çağatay Yılmaz (Solo Indie Dev, Turkey)</span>
+          </li>
+          <li>
+            <span class="fact-label" id="t-fl-eng">Engine &amp; Tech</span>
+            <span class="fact-val" id="t-fv-eng">Godot 4 · Real-time 3D tank simulation</span>
+          </li>
+          <li>
+            <span class="fact-label" id="t-fl-plat">Platforms &amp; Status</span>
+            <span class="fact-val" id="t-fv-plat">Android (Closed Beta Open Now) · iOS (App Store Review in Progress)</span>
+          </li>
+          <li>
+            <span class="fact-label" id="t-fl-price">Price &amp; Monetization</span>
+            <span class="fact-val" id="t-fv-price">Free · Non-Pay-to-Win (optional rewarded gold + cosmetic premium decor)</span>
+          </li>
+          <li>
+            <span class="fact-label" id="t-fl-lang">Languages (11)</span>
+            <span class="fact-val">EN, TR, DE, FR, ES, PT, IT, RU, JA, KO, ZH-CN</span>
+          </li>
+          <li>
+            <span class="fact-label" id="t-fl-monetize">Creator Monetization</span>
+            <span class="fact-val" id="t-fv-monetize">Full permission to stream, record &amp; monetize footage and assets</span>
+          </li>
+          <li>
+            <span class="fact-label" id="t-fl-links">Official Links</span>
+            <div class="inline-links">
+              <a href="https://mylittleaquarium.github.io/" target="_blank" rel="noopener noreferrer">Website</a>
+              <a href="https://play.google.com/apps/testing/com.oyun.maviakvaryum.prototype" target="_blank" rel="noopener noreferrer">Play Beta</a>
+              <a href="https://discord.gg/ZMyXMDa5DD" target="_blank" rel="noopener noreferrer">Discord</a>
+              <a href="https://www.youtube.com/@MyLilAquarium" target="_blank" rel="noopener noreferrer">YouTube</a>
+              <a href="https://www.tiktok.com/@mylilaquariumgame" target="_blank" rel="noopener noreferrer">TikTok</a>
+              <a href="https://x.com/MyLilAquarium" target="_blank" rel="noopener noreferrer">X</a>
+              <a href="https://www.instagram.com/mylilaquariumgame/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card" aria-labelledby="t-about-title">
+        <h2 id="t-about-title">🐠 About the Game</h2>
+        <blockquote class="about-quote" id="t-quote">
+          “Start with a modest 30 L tabletop tank, balance your water naturally with living plants and beneficial bacteria, raise fry from courtship to adulthood, and grow into a serene 300 L underwater ecosystem.”
+        </blockquote>
+        <ul class="feature-list">
+          <li id="t-feat-1"><strong>34 Aquatic Species:</strong> Freshwater community fish, labyrinth fish, plecos, cichlids, dwarf/amano shrimp, and snails — each with distinct care &amp; tank-size needs.</li>
+          <li id="t-feat-2"><strong>Real Water Chemistry:</strong> Live nitrogen cycle (ammonia → nitrite → nitrate), pH, GH, KH, temperature, dissolved oxygen, water changes, and filter upkeep.</li>
+          <li id="t-feat-3"><strong>Living Breeding &amp; 5% Rare Morphs:</strong> 6 visible strategies (livebearers, bubble nesters, cave spawners, mouthbrooders, leaf/substrate spawners, scatterers) plus collectible rare color variants.</li>
+          <li id="t-feat-4"><strong>5 Tank Sizes (30 L – 300 L):</strong> Aquascape freely with 10 living plant species (that consume nitrates &amp; oxygenate water) and 3D caves/decorations.</li>
+          <li id="t-feat-5"><strong>Photo Studio &amp; Explore:</strong> Frame macro shots in-game, hide UI to share tanks, and visit other keepers’ aquariums.</li>
+          <li id="t-feat-6"><strong>Breeder’s Orders &amp; Care Goals:</strong> Raise healthy specimens for reputation and gold without stamina bars or paywalls.</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="card" aria-labelledby="t-trailer-title">
+      <div class="section-head">
+        <h2 id="t-trailer-title">🎬 Official Gameplay Trailers</h2>
+        <div class="tab-row">
+          <button class="tab-btn active" type="button" data-video="3K7vg5jYtp0" id="t-tab-en">🇺🇸 English Trailer</button>
+          <button class="tab-btn" type="button" data-video="JXErHKy3noE" id="t-tab-tr">🇹🇷 Türkçe Fragman</button>
+        </div>
+      </div>
+      <div class="video-frame">
+        <iframe
+          id="trailer-iframe"
+          src="https://www.youtube-nocookie.com/embed/3K7vg5jYtp0?rel=0"
+          title="My Little Aquarium Official Gameplay Trailer"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          loading="lazy"
+        ></iframe>
+      </div>
+      <div class="video-links">
+        <a href="https://www.youtube.com/watch?v=3K7vg5jYtp0" target="_blank" rel="noopener noreferrer" id="t-yt-en">Watch EN Trailer on YouTube ↗</a>
+        <a href="https://www.youtube.com/watch?v=JXErHKy3noE" target="_blank" rel="noopener noreferrer" id="t-yt-tr">Watch TR Trailer on YouTube ↗</a>
+        <a href="https://www.youtube.com/shorts/Ru0I7ILa8fw" target="_blank" rel="noopener noreferrer" id="t-yt-short">Latest Short: Bristlenose Pleco Breeding (Ep 13) ↗</a>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="t-brand-title">
+      <h2 id="t-brand-title">🎨 Logo, Icon &amp; Feature Banner</h2>
+      <div class="brand-grid">
+        <div class="asset-card">
+          <div class="asset-preview">
+            <img src="../assets/logo.png" alt="My Little Aquarium transparent logo" />
+          </div>
+          <div class="asset-meta">
+            <div>
+              <strong id="t-asset-logo">Transparent Logo</strong>
+              <span>PNG</span>
+            </div>
+            <a class="dl-mini" href="../assets/logo.png" download="MyLittleAquarium-Logo.png">⬇ PNG</a>
+          </div>
+        </div>
+
+        <div class="asset-card">
+          <div class="asset-preview">
+            <img src="../assets/icon.png" alt="My Little Aquarium app icon" />
+          </div>
+          <div class="asset-meta">
+            <div>
+              <strong id="t-asset-icon">App Icon</strong>
+              <span>PNG</span>
+            </div>
+            <a class="dl-mini" href="../assets/icon.png" download="MyLittleAquarium-Icon.png">⬇ PNG</a>
+          </div>
+        </div>
+
+        <div class="asset-card">
+          <div class="asset-preview">
+            <img src="./assets/feature-banner-1024x500.png" alt="My Little Aquarium 1024x500 feature banner" />
+          </div>
+          <div class="asset-meta">
+            <div>
+              <strong id="t-asset-banner">Feature Banner</strong>
+              <span>1024 × 500 PNG</span>
+            </div>
+            <a class="dl-mini" href="./assets/feature-banner-1024x500.png" download="MyLittleAquarium-Banner-1024x500.png">⬇ PNG</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="t-shots-title">
+      <div class="section-head">
+        <h2 id="t-shots-title">📸 High-Res Screenshots (Click to Enlarge)</h2>
+        <a class="dl-mini" href="./assets/MyLittleAquarium-PressKit.zip" download id="t-shots-zip">⬇ Download All 8 (.zip)</a>
+      </div>
+      <div class="shot-grid" id="shot-grid"></div>
+    </section>
+
+    <section class="card" aria-labelledby="t-policy-title">
+      <h2 id="t-policy-title">📣 Creator &amp; Review Policy</h2>
+      <div class="notice-box" id="t-policy-body">
+        <strong>100% Creator-Friendly &amp; Zero Pay-to-Win:</strong> Press, YouTubers, TikTokers, and streamers have full permission to capture, stream, and monetize gameplay videos, screenshots, and trailers from <em>My Little Aquarium: Fish Care</em>. No sponsored exclusivity or paywall restrictions — email <a href="mailto:yilmazalicagatay@gmail.com" style="color:#5FE3F3;">yilmazalicagatay@gmail.com</a> anytime for TestFlight or Android Beta early builds.
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-links">
+        <a href="../" id="t-foot-home">Official Links</a>
+        <span>•</span>
+        <a href="https://my-little-aquarium-privacy.fearlessosprey8.chatgpt.site/" target="_blank" rel="noopener noreferrer" id="t-foot-priv">Privacy Policy</a>
+        <span>•</span>
+        <a href="https://my-little-aquarium-privacy.fearlessosprey8.chatgpt.site/community.html" target="_blank" rel="noopener noreferrer" id="t-foot-rules">Community Rules</a>
+      </div>
+      <div>My Little Aquarium: Fish Care · Ali Çağatay Yılmaz · <a href="mailto:yilmazalicagatay@gmail.com">yilmazalicagatay@gmail.com</a></div>
+    </footer>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+    <div class="lightbox-inner">
+      <img id="lb-img" src="" alt="" />
+      <div class="lightbox-bar">
+        <span id="lb-caption"></span>
+        <div class="lightbox-actions">
+          <button class="lb-btn" type="button" id="lb-prev" aria-label="Previous">←</button>
+          <button class="lb-btn" type="button" id="lb-next" aria-label="Next">→</button>
+          <a class="lb-btn" id="lb-dl" href="" download>⬇ Download</a>
+          <button class="lb-btn" type="button" id="lb-close" aria-label="Close">✕ Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const SHOTS = [
+      { file: "01-small-start.jpg", en: "Start Small (30 L)", tr: "Küçük Başlangıç (30 L)" },
+      { file: "02-fry-to-adult.jpg", en: "Raise Fry to Adults", tr: "Yavrudan Yetişkine" },
+      { file: "03-large-aquarium.jpg", en: "300 L Show Aquariums", tr: "300 L Geniş Akvaryumlar" },
+      { file: "04-decorations.jpg", en: "3D Caves & Decor", tr: "3B Mağara ve Dekorlar" },
+      { file: "05-living-plants.jpg", en: "Living Plants Ecosystem", tr: "Canlı Bitki Ekosistemi" },
+      { file: "06-explore-tanks.jpg", en: "Explore Player Tanks", tr: "Oyuncu Tanklarını Keşfet" },
+      { file: "07-water-care.jpg", en: "Real Water Chemistry", tr: "Gerçek Su Kimyası" },
+      { file: "08-goals-orders.jpg", en: "Goals & Breeder Orders", tr: "Hedefler & Üretici Siparişleri" }
+    ];
+
+    const COPY_TEXT = {
+      en: `My Little Aquarium: Fish Care — Press & Creator Quick Sheet
+Genre: Cozy 3D Aquarium Simulator (Solo Indie, Godot 4)
+Price: Free · Zero Pay-to-Win (optional rewarded gold + cosmetic decor)
+Platforms: Android Closed Beta (Live) · iOS App Store (In Review)
+Languages: 11 (EN, TR, DE, FR, ES, PT, IT, RU, JA, KO, ZH-CN)
+
+Pitch:
+Start with a 30 L tabletop tank, balance a real nitrogen cycle with 10 living plant species, raise 34 species of fish, shrimp, and snails from courtship and cave spawning to adulthood (with rare 5% color morphs), and expand up to a 300 L ecosystem.
+
+Links:
+- Website & Beta: https://mylittleaquarium.github.io/
+- Press Kit: https://mylittleaquarium.github.io/press/
+- EN Trailer: https://www.youtube.com/watch?v=3K7vg5jYtp0
+- Contact (Early Access / Press): yilmazalicagatay@gmail.com`,
+      tr: `My Little Aquarium: Fish Care — Basın & Yayıncı Bilgi Kartı
+Tür: Huzurlu 3B Akvaryum Simülasyonu (Bağımsız Solo Geliştirici, Godot 4)
+Ücret: Ücretsiz · Pay-to-Win yok
+Platform: Android Kapalı Beta (Açık) · iOS App Store (İncelemede)
+Diller: 11 Dil (TR, EN, DE, FR, ES, PT, IT, RU, JA, KO, ZH-CN)
+
+Özet:
+30 L başlangıç akvaryumuyla başla; 10 canlı bitki ve gerçek azot döngüsüyle su değerlerini dengede tut, 34 farklı balık/karides/salyangoz türünü kur davranışından üreme ve %5 nadir genetik renklere kadar büyüt, 300 L tanklara ulaş.
+
+Bağlantılar:
+- Site & Beta: https://mylittleaquarium.github.io/
+- Basın Kiti: https://mylittleaquarium.github.io/press/
+- TR Fragman: https://www.youtube.com/watch?v=JXErHKy3noE
+- İletişim: yilmazalicagatay@gmail.com`
+    };
+
+    const TEXT = {
+      en: {
+        back: "← Official Links",
+        topZip: "⬇ Press Kit (.zip · 8.5 MB)",
+        h1: "My Little Aquarium: Fish Care — Press & Creator Kit",
+        pitch: "A cozy 3D aquarium simulator built in Godot 4 by a solo indie developer — real nitrogen cycle chemistry, living plants, visible breeding & rare genetic morphs, with zero pay-to-win.",
+        dlAll: "⬇ Download All Assets (.zip)",
+        copyPitch: "📋 Copy Pitch & Fact Sheet",
+        copied: "✅ Copied to Clipboard!",
+        inquire: "✉️ Request Early Access / Press Inquiry",
+        factsTitle: "📋 Fact Sheet",
+        flDev: "Developer",
+        fvDev: "Ali Çağatay Yılmaz (Solo Indie Dev, Turkey)",
+        flEng: "Engine & Tech",
+        fvEng: "Godot 4 · Real-time 3D tank simulation",
+        flPlat: "Platforms & Status",
+        fvPlat: "Android (Closed Beta Open Now) · iOS (App Store Review in Progress)",
+        flPrice: "Price & Monetization",
+        fvPrice: "Free · Non-Pay-to-Win (optional rewarded gold + cosmetic premium decor)",
+        flLang: "Languages (11)",
+        flMonetize: "Creator Monetization",
+        fvMonetize: "Full permission to stream, record & monetize footage and assets",
+        flLinks: "Official Links",
+        aboutTitle: "🐠 About the Game",
+        quote: "“Start with a modest 30 L tabletop tank, balance your water naturally with living plants and beneficial bacteria, raise fry from courtship to adulthood, and grow into a serene 300 L underwater ecosystem.”",
+        trailerTitle: "🎬 Official Gameplay Trailers",
+        brandTitle: "🎨 Logo, Icon & Feature Banner",
+        assetLogo: "Transparent Logo",
+        assetIcon: "App Icon",
+        assetBanner: "Feature Banner",
+        shotsTitle: "📸 High-Res Screenshots (Click to Enlarge)",
+        shotsZip: "⬇ Download All 8 (.zip)",
+        policyTitle: "📣 Creator & Review Policy",
+        footHome: "Official Links",
+        footPriv: "Privacy Policy",
+        footRules: "Community Rules"
+      },
+      tr: {
+        back: "← Resmi Bağlantılar",
+        topZip: "⬇ Basın Kiti (.zip · 8.5 MB)",
+        h1: "My Little Aquarium: Fish Care — Basın & Yayıncı Kiti",
+        pitch: "Tek kişilik bağımsız geliştirici tarafından Godot 4 ile geliştirilen huzurlu 3B akvaryum simülasyonu — gerçek azot döngüsü, canlı bitkiler, görünür üreme ve %5 nadir genetik formlar, pay-to-win yok.",
+        dlAll: "⬇ Tüm Dosyaları İndir (.zip)",
+        copyPitch: "📋 Özet & Bilgi Kartını Kopyala",
+        copied: "✅ Panoya Kopyalandı!",
+        inquire: "✉️ Erken Erişim / Basın İletişimi",
+        factsTitle: "📋 Bilgi Kartı",
+        flDev: "Geliştirici",
+        fvDev: "Ali Çağatay Yılmaz (Bağımsız Solo Geliştirici, Türkiye)",
+        flEng: "Motor & Teknoloji",
+        fvEng: "Godot 4 · Gerçek zamanlı 3B akvaryum simülasyonu",
+        flPlat: "Platformlar & Durum",
+        fvPlat: "Android (Kapalı Beta Açık) · iOS (App Store İncelemede)",
+        flPrice: "Fiyat & Gelir Modeli",
+        fvPrice: "Ücretsiz · Pay-to-Win yok (isteğe bağlı ödüllü altın + kozmetik dekorlar)",
+        flLang: "Diller (11)",
+        flMonetize: "İçerik Üretici İzni",
+        fvMonetize: "Yayın, video ve gelir elde etme için tam kullanım izni",
+        flLinks: "Resmi Bağlantılar",
+        aboutTitle: "🐠 Oyun Hakkında",
+        quote: "“Mütevazı bir 30 L akvaryumla başla; canlı bitkiler ve yararlı bakterilerle su döngünü kur, balıklarını kur davranışından yavru doğumuna kadar büyüt ve 300 L huzurlu bir ekosisteme ulaş.”",
+        trailerTitle: "🎬 Resmi Oynanış Fragmanları",
+        brandTitle: "🎨 Logo, İkon & Mağaza Afişi",
+        assetLogo: "Şeffaf Logo",
+        assetIcon: "Uygulama İkonu",
+        assetBanner: "Mağaza Afişi",
+        shotsTitle: "📸 Yüksek Çözünürlüklü Ekran Görüntüleri (Büyütmek için Tıkla)",
+        shotsZip: "⬇ 8 Görseli İndir (.zip)",
+        policyTitle: "📣 İçerik Üretici & İnceleme Politikası",
+        footHome: "Resmi Bağlantılar",
+        footPriv: "Gizlilik Politikası",
+        footRules: "Topluluk Kuralları"
+      }
+    };
+
+    let lang = (new URLSearchParams(window.location.search).get("lang") || navigator.language || "en").toLowerCase().startsWith("tr") ? "tr" : "en";
+    let lbIndex = 0;
+
+    function renderGallery() {
+      const grid = document.getElementById("shot-grid");
+      grid.innerHTML = "";
+      SHOTS.forEach((shot, i) => {
+        const cap = lang === "tr" ? shot.tr : shot.en;
+        const card = document.createElement("div");
+        card.className = "shot-card";
+        card.innerHTML = `
+          <button class="shot-thumb" type="button" aria-label="${cap}">
+            <img src="./assets/${shot.file}" alt="${cap}" loading="lazy" />
+          </button>
+          <div class="shot-foot">
+            <span>${cap}</span>
+            <a class="dl-mini" href="./assets/${shot.file}" download="${shot.file}">⬇ JPG</a>
+          </div>
+        `;
+        card.querySelector(".shot-thumb").addEventListener("click", () => openLightbox(i));
+        grid.appendChild(card);
+      });
+    }
+
+    function applyLang(nextLang) {
+      lang = nextLang === "tr" ? "tr" : "en";
+      document.documentElement.lang = lang;
+      const t = TEXT[lang];
+      const map = [
+        ["t-back", t.back],
+        ["t-top-zip", t.topZip],
+        ["t-h1", t.h1],
+        ["t-pitch", t.pitch],
+        ["t-dl-all", t.dlAll],
+        ["t-copy-pitch", t.copyPitch],
+        ["t-inquire", t.inquire],
+        ["t-facts-title", t.factsTitle],
+        ["t-fl-dev", t.flDev],
+        ["t-fv-dev", t.fvDev],
+        ["t-fl-eng", t.flEng],
+        ["t-fv-eng", t.fvEng],
+        ["t-fl-plat", t.flPlat],
+        ["t-fv-plat", t.fvPlat],
+        ["t-fl-price", t.flPrice],
+        ["t-fv-price", t.fvPrice],
+        ["t-fl-lang", t.flLang],
+        ["t-fl-monetize", t.flMonetize],
+        ["t-fv-monetize", t.fvMonetize],
+        ["t-fl-links", t.flLinks],
+        ["t-about-title", t.aboutTitle],
+        ["t-quote", t.quote],
+        ["t-trailer-title", t.trailerTitle],
+        ["t-brand-title", t.brandTitle],
+        ["t-asset-logo", t.assetLogo],
+        ["t-asset-icon", t.assetIcon],
+        ["t-asset-banner", t.assetBanner],
+        ["t-shots-title", t.shotsTitle],
+        ["t-shots-zip", t.shotsZip],
+        ["t-policy-title", t.policyTitle],
+        ["t-foot-home", t.footHome],
+        ["t-foot-priv", t.footPriv],
+        ["t-foot-rules", t.footRules]
+      ];
+      map.forEach(([id, val]) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = val;
+      });
+      document.getElementById("lang-btn").textContent = lang === "tr" ? "🌐 Türkçe → EN" : "🌐 English → TR";
+      renderGallery();
+    }
+
+    function openLightbox(index) {
+      lbIndex = (index + SHOTS.length) % SHOTS.length;
+      const shot = SHOTS[lbIndex];
+      const cap = lang === "tr" ? shot.tr : shot.en;
+      const lb = document.getElementById("lightbox");
+      document.getElementById("lb-img").src = `./assets/${shot.file}`;
+      document.getElementById("lb-img").alt = cap;
+      document.getElementById("lb-caption").textContent = `${lbIndex + 1} / ${SHOTS.length} · ${cap}`;
+      const dl = document.getElementById("lb-dl");
+      dl.href = `./assets/${shot.file}`;
+      dl.setAttribute("download", shot.file);
+      lb.hidden = false;
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").hidden = true;
+    }
+
+    document.getElementById("lang-btn").addEventListener("click", () => applyLang(lang === "en" ? "tr" : "en"));
+
+    document.getElementById("t-copy-pitch").addEventListener("click", async () => {
+      const btn = document.getElementById("t-copy-pitch");
+      const content = COPY_TEXT[lang];
+      try {
+        await navigator.clipboard.writeText(content);
+      } catch (_err) {
+        const ta = document.createElement("textarea");
+        ta.value = content;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+      }
+      btn.textContent = TEXT[lang].copied;
+      setTimeout(() => { btn.textContent = TEXT[lang].copyPitch; }, 2200);
+    });
+
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const vid = btn.getAttribute("data-video");
+        document.getElementById("trailer-iframe").src = `https://www.youtube-nocookie.com/embed/${vid}?rel=0`;
+      });
+    });
+
+    document.getElementById("lb-prev").addEventListener("click", () => openLightbox(lbIndex - 1));
+    document.getElementById("lb-next").addEventListener("click", () => openLightbox(lbIndex + 1));
+    document.getElementById("lb-close").addEventListener("click", closeLightbox);
+    document.getElementById("lightbox").addEventListener("click", (e) => {
+      if (e.target.id === "lightbox") closeLightbox();
+    });
+    document.addEventListener("keydown", (e) => {
+      const lb = document.getElementById("lightbox");
+      if (lb.hidden) return;
+      if (e.key === "Escape") closeLightbox();
+      else if (e.key === "ArrowLeft") openLightbox(lbIndex - 1);
+      else if (e.key === "ArrowRight") openLightbox(lbIndex + 1);
+    });
+
+    applyLang(lang);
+  </script>
+</body>
+</html>
