@@ -53,7 +53,6 @@
     iosFormView: "https://docs.google.com/forms/d/e/1FAIpQLSfNIoZebxK2hLUbK_LO6A11ewC8XzZZI36Mw0ol6XDj1tOfOw/viewform",
     iosFormAction: "https://docs.google.com/forms/d/e/1FAIpQLSfNIoZebxK2hLUbK_LO6A11ewC8XzZZI36Mw0ol6XDj1tOfOw/formResponse",
     discord: "https://discord.gg/ZMyXMDa5DD",
-    reddit: "https://www.reddit.com/r/MyLittleAquariumSim/",
     youtube: "https://www.youtube.com/@MyLilAquarium",
     tiktok: "https://www.tiktok.com/@mylilaquariumgame",
     x: "https://x.com/MyLilAquarium",
