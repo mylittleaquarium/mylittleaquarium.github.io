@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>My Little Aquarium — Community Rules / Topluluk Kuralları</title>
+  <meta name="description" content="Community rules for My Little Aquarium: 3D Sim (English &amp; Türkçe)." />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#07212B" />
+  <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <link rel="apple-touch-icon" href="./assets/icon.png" />
+  <style>
+    :root {
+      --bg-top: #07212B;
+      --bg-bot: #061A22;
+      --card-bg: rgba(12, 48, 60, 0.86);
+      --border: rgba(114, 218, 238, 0.24);
+      --border-strong: rgba(95, 227, 243, 0.55);
+      --text: #F2FAFC;
+      --muted: #C2DFE6;
+      --dim: #8AB3BE;
+      --aqua: #5FE3F3;
+      --mint: #53E3B8;
+      --pill-bg: rgba(7, 29, 38, 0.80);
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html {
+      margin: 0; padding: 0; min-height: 100%;
+      background-color: var(--bg-top);
+      color-scheme: dark;
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0; padding: 0; min-height: 100vh;
+      background: radial-gradient(circle at 50% 0%, #145368 0%, var(--bg-top) 40%, var(--bg-bot) 100%) fixed;
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.68;
+      font-size: 16px;
+    }
+    .wrap {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: calc(16px + env(safe-area-inset-top, 0px)) calc(18px + env(safe-area-inset-right, 0px)) calc(52px + env(safe-area-inset-bottom, 0px)) calc(18px + env(safe-area-inset-left, 0px));
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      padding: 12px 16px;
+      border-radius: 16px;
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      text-decoration: none;
+      background: rgba(16, 62, 76, 0.55);
+      border: 1px solid var(--border);
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+    .nav-pill:hover {
+      background: rgba(24, 84, 102, 0.85);
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+    .nav-pill.active {
+      background: rgba(38, 198, 218, 0.22);
+      border-color: var(--aqua);
+      color: #FFFFFF;
+    }
+    .nav-pill.lang {
+      background: rgba(83, 227, 184, 0.16);
+      border-color: rgba(83, 227, 184, 0.52);
+      color: #D7FFF1;
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+      scroll-margin-top: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.26);
+    }
+    .lang-badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      color: #07232E;
+      background: var(--aqua);
+    }
+    .lang-badge.tr { background: var(--mint); }
+    h1 {
+      margin: 4px 0 14px;
+      font-size: clamp(24px, 4vw, 30px);
+      line-height: 1.25;
+      color: #FFFFFF;
+    }
+    h2 {
+      margin: 24px 0 10px;
+      font-size: 19px;
+      line-height: 1.3;
+      color: var(--aqua);
+      border-bottom: 1px solid rgba(114, 218, 238, 0.16);
+      padding-bottom: 6px;
+    }
+    p { margin: 0 0 13px; color: var(--muted); }
+    ul, ol { margin: 0 0 14px; padding-left: 22px; color: var(--muted); }
+    li { margin-bottom: 8px; }
+    a { color: var(--aqua); overflow-wrap: anywhere; }
+    a:hover { color: #9CF2FC; }
+    strong { color: #F5FCFE; }
+    .action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      margin: 6px 0 16px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #26C6DA, #17A2B8);
+      color: #05202A;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid rgba(160, 245, 255, 0.45);
+    }
+    .action:hover { color: #05202A; filter: brightness(1.08); }
+    .footer {
+      text-align: center;
+      color: var(--dim);
+      font-size: 13px;
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(114, 218, 238, 0.14);
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+    @media (max-width: 560px) {
+      .card { padding: 18px 16px; }
+      .topbar { padding: 10px 12px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="topbar">
+      <a class="brand" href="./">
+        <img src="./assets/icon.png" alt="My Little Aquarium icon" />
+        <span>My Little Aquarium: 3D Sim</span>
+      </a>
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a class="nav-pill" href="./">Home</a>
+        <a class="nav-pill" href="./privacy.html">Privacy</a>
+        <a class="nav-pill active" href="./community.html">Community</a>
+        <a class="nav-pill" href="./delete-account.html">Delete Account</a>
+        <a class="nav-pill lang" href="#turkce">Türkçe</a>
+      </nav>
+    </header>
+    <section class="card" lang="en">
+      <span class="lang-badge">English</span>
+      <h1>My Little Aquarium — Community rules</h1><p>Play kindly. These rules apply to player names, aquarium and fish names, aquarium sharing and market listings.</p><ul><li>No harassment, hate speech, threats, sexual or otherwise abusive content.</li><li>Do not share private contact details, addresses, passwords, payment details or information about another person.</li><li>No scams, impersonation, external advertising or real-money trades. Game gold and animals cannot be cashed out.</li><li>Report inappropriate content using “Report or block”. Blocking hides that player’s aquariums and listings and prevents interactions between the two accounts. Reports also hide the reported player’s content from the reporter while pending.</li><li>The developer can review reports, remove content, cancel listings or restrict public sharing. Automated name filtering is an additional safeguard, not a guarantee that every harmful expression is detected.</li></ul><p>Sharing your own aquariums is optional. Change it in Profile. You can view and remove blocks there. Basic aquarium care does not require public sharing.</p><p>Safety contact: <a href="mailto:yilmazalicagatay@gmail.com">yilmazalicagatay@gmail.com</a>. Include the player/content identifier if available; never send passwords or card details.</p></section>
+    <section class="card" id="turkce" lang="tr">
+      <span class="lang-badge tr">Türkçe</span>
+      <h1>My Little Aquarium — Topluluk kuralları</h1><p>Birbirine saygılı ol. Bu kurallar oyuncu, akvaryum ve balık adları, akvaryum paylaşımları ve pazar ilanları için geçerlidir.</p><ul><li>Taciz, nefret söylemi, tehdit, cinsel veya başka şekilde kötüye kullanım içeren içerik yasaktır.</li><li>Özel iletişim bilgilerini, adresleri, şifreleri, ödeme bilgilerini veya başkalarının kişisel bilgilerini paylaşma.</li><li>Dolandırıcılık, başkasının kimliğine bürünme, harici reklam ve gerçek para karşılığı takas yasaktır. Oyun altını ve canlılar nakde çevrilemez.</li><li>Uygunsuz içerikte “Bildir veya engelle”yi kullan. Engelleme, iki hesap arasında akvaryumları ve ilanları gizler, etkileşimi durdurur. Bildirilen oyuncunun içeriği de inceleme sürerken bildiren kişiden gizlenir.</li><li>Geliştirici bildirimleri inceleyebilir, içeriği kaldırabilir, ilanı iptal edebilir veya herkese açık paylaşımı kısıtlayabilir. Otomatik ad filtresi ek bir önlemdir; tüm uygunsuz ifadeleri yakalama garantisi değildir.</li></ul><p>Kendi akvaryumlarını paylaşmak isteğe bağlıdır. Profilde değiştirebilir, engellerini görüp kaldırabilirsin. Temel akvaryum bakımı için herkese açık paylaşım gerekmez.</p><p>Güvenlik iletişimi: <a href="mailto:yilmazalicagatay@gmail.com">yilmazalicagatay@gmail.com</a>. Varsa oyuncu/içerik kimliğini belirt; şifre veya kart bilgisi gönderme.</p></section>
+    <footer class="footer">
+      <div class="footer-links">
+        <a href="./privacy.html">Privacy Policy</a>
+        <span>•</span>
+        <a href="./community.html">Community Rules</a>
+        <span>•</span>
+        <a href="./delete-account.html">Delete Account</a>
+        <span>•</span>
+        <a href="mailto:yilmazalicagatay@gmail.com">Contact</a>
+      </div>
+      <div>My Little Aquarium: 3D Sim · Ali Çağatay Yılmaz · Updated / Güncelleme: 15 November / Kasım 2026</div>
+    </footer>
+  </main>
+</body>
+</html>

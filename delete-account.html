@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>My Little Aquarium — Account Deletion / Hesap Silme</title>
+  <meta name="description" content="How to delete your My Little Aquarium: 3D Sim account and cloud data (English &amp; Türkçe)." />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#07212B" />
+  <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <link rel="apple-touch-icon" href="./assets/icon.png" />
+  <style>
+    :root {
+      --bg-top: #07212B;
+      --bg-bot: #061A22;
+      --card-bg: rgba(12, 48, 60, 0.86);
+      --border: rgba(114, 218, 238, 0.24);
+      --border-strong: rgba(95, 227, 243, 0.55);
+      --text: #F2FAFC;
+      --muted: #C2DFE6;
+      --dim: #8AB3BE;
+      --aqua: #5FE3F3;
+      --mint: #53E3B8;
+      --pill-bg: rgba(7, 29, 38, 0.80);
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html {
+      margin: 0; padding: 0; min-height: 100%;
+      background-color: var(--bg-top);
+      color-scheme: dark;
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0; padding: 0; min-height: 100vh;
+      background: radial-gradient(circle at 50% 0%, #145368 0%, var(--bg-top) 40%, var(--bg-bot) 100%) fixed;
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.68;
+      font-size: 16px;
+    }
+    .wrap {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: calc(16px + env(safe-area-inset-top, 0px)) calc(18px + env(safe-area-inset-right, 0px)) calc(52px + env(safe-area-inset-bottom, 0px)) calc(18px + env(safe-area-inset-left, 0px));
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      padding: 12px 16px;
+      border-radius: 16px;
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+    }
+    .brand img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      text-decoration: none;
+      background: rgba(16, 62, 76, 0.55);
+      border: 1px solid var(--border);
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+    .nav-pill:hover {
+      background: rgba(24, 84, 102, 0.85);
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+    .nav-pill.active {
+      background: rgba(38, 198, 218, 0.22);
+      border-color: var(--aqua);
+      color: #FFFFFF;
+    }
+    .nav-pill.lang {
+      background: rgba(83, 227, 184, 0.16);
+      border-color: rgba(83, 227, 184, 0.52);
+      color: #D7FFF1;
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+      scroll-margin-top: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.26);
+    }
+    .lang-badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      color: #07232E;
+      background: var(--aqua);
+    }
+    .lang-badge.tr { background: var(--mint); }
+    h1 {
+      margin: 4px 0 14px;
+      font-size: clamp(24px, 4vw, 30px);
+      line-height: 1.25;
+      color: #FFFFFF;
+    }
+    h2 {
+      margin: 24px 0 10px;
+      font-size: 19px;
+      line-height: 1.3;
+      color: var(--aqua);
+      border-bottom: 1px solid rgba(114, 218, 238, 0.16);
+      padding-bottom: 6px;
+    }
+    p { margin: 0 0 13px; color: var(--muted); }
+    ul, ol { margin: 0 0 14px; padding-left: 22px; color: var(--muted); }
+    li { margin-bottom: 8px; }
+    a { color: var(--aqua); overflow-wrap: anywhere; }
+    a:hover { color: #9CF2FC; }
+    strong { color: #F5FCFE; }
+    .action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      margin: 6px 0 16px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #26C6DA, #17A2B8);
+      color: #05202A;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid rgba(160, 245, 255, 0.45);
+    }
+    .action:hover { color: #05202A; filter: brightness(1.08); }
+    .footer {
+      text-align: center;
+      color: var(--dim);
+      font-size: 13px;
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(114, 218, 238, 0.14);
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+    @media (max-width: 560px) {
+      .card { padding: 18px 16px; }
+      .topbar { padding: 10px 12px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="topbar">
+      <a class="brand" href="./">
+        <img src="./assets/icon.png" alt="My Little Aquarium icon" />
+        <span>My Little Aquarium: 3D Sim</span>
+      </a>
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a class="nav-pill" href="./">Home</a>
+        <a class="nav-pill" href="./privacy.html">Privacy</a>
+        <a class="nav-pill" href="./community.html">Community</a>
+        <a class="nav-pill active" href="./delete-account.html">Delete Account</a>
+        <a class="nav-pill lang" href="#turkce">Türkçe</a>
+      </nav>
+    </header>
+    <section class="card" lang="en">
+      <span class="lang-badge">English</span>
+      <h1>My Little Aquarium — Delete your account</h1><p>My Little Aquarium: Fish Care is developed by Ali Çağatay Yılmaz. You can request deletion without installing the game.</p><h2>Delete inside the game</h2><p>In updated versions with this control, open Profile → Delete my account and confirm. Apple-linked accounts require fresh Apple authorization. This initiates account deletion without an email. If the control is not available or you cannot open the game, use the request method below.</p><h2>Send a deletion request</h2><ol><li>Email <a href="mailto:yilmazalicagatay@gmail.com?subject=My%20Little%20Aquarium%20%E2%80%94%20Account%20Deletion">yilmazalicagatay@gmail.com</a> with the subject <strong>My Little Aquarium — Account Deletion</strong>.</li><li>State that you want to delete your game account and associated cloud data. Include your player name and in-game player identifier if available, and which sign-in provider you used.</li><li>We will verify ownership before removing the account. Requests concerning a child can be submitted by their parent or legal guardian. Additional information may be needed to verify authority over the account.</li></ol><p>Do not send passwords, verification codes, payment card details or identity documents in the initial email. Requests are handled by the developer, rather than immediately by an automatic web form.</p><a class="action" href="mailto:yilmazalicagatay@gmail.com?subject=My%20Little%20Aquarium%20%E2%80%94%20Account%20Deletion">Request account deletion</a><h2>What is removed?</h2><p>After ownership verification, deletion covers the game account, account-linked cloud saves and aquarium data, inventory and game progress, public aquariums and active market listings, and associated profile details. Account deletion is permanent. Removing the app alone does not delete cloud data. Local game files on devices you still use may need to be removed separately through device settings.</p><h2>What may be retained?</h2><p>Minimal purchase, refund and transaction verification records may be retained for restoring permanent purchases, preventing duplicate delivery or fraud, and meeting applicable legal obligations. Such records are restricted to these purposes. Permanent-purchase verification records are needed for the lifetime of the purchase entitlement; other financial and security records are retained for the period during which refund, fraud-prevention or legal obligations apply. Any applicable exception and retention period will be explained when your request is processed. Other players' transaction records may retain transaction facts without retaining your public player profile.</p><p>Deleting an account does not automatically refund an Apple or Google purchase, cancel a store subscription, or delete your Apple/Google platform account. Store payment and refund rules apply.</p></section>
+    <section class="card" id="turkce" lang="tr">
+      <span class="lang-badge tr">Türkçe</span>
+      <h1>My Little Aquarium — Hesabını sil</h1><p>My Little Aquarium: Fish Care, Ali Çağatay Yılmaz tarafından geliştirilir. Oyunu kurmadan hesap silme talebi gönderebilirsin.</p><h2>Oyun içinden sil</h2><p>Bu seçeneğin bulunduğu güncel sürümlerde Profil → Hesabımı sil yolunu açıp onayla. Apple’a bağlı hesap için yeni Apple onayı gerekir. Böylece e-posta göndermeden hesap silme başlatılır. Bu seçenek yoksa veya oyunu açamıyorsan aşağıdaki talep yolunu kullan.</p><h2>Silme talebi gönder</h2><ol><li><a href="mailto:yilmazalicagatay@gmail.com?subject=My%20Little%20Aquarium%20%E2%80%94%20Hesap%20Silme">yilmazalicagatay@gmail.com</a> adresine <strong>My Little Aquarium — Hesap Silme</strong> konusuyla yaz.</li><li>Oyun hesabının ve ilişkili bulut verilerinin silinmesini istediğini belirt. Oyuncu adını, varsa oyundaki oyuncu kimliğini ve kullandığın giriş sağlayıcısını ekle.</li><li>Silmeden önce hesabın sana ait olduğu doğrulanır. Çocuğun verileri için ebeveyn veya yasal temsilci başvurabilir. Hesap üzerindeki yetkiyi doğrulamak için ek bilgi istenebilir.</li></ol><p>İlk e-postada şifre, doğrulama kodu, ödeme kartı bilgisi veya kimlik belgesi gönderme. Talepler geliştirici tarafından işlenir; bu sayfa anında silme yapan otomatik bir form değildir.</p><a class="action" href="mailto:yilmazalicagatay@gmail.com?subject=My%20Little%20Aquarium%20%E2%80%94%20Hesap%20Silme">Hesap silme talebi gönder</a><h2>Neler silinir?</h2><p>Sahiplik doğrulandıktan sonra oyun hesabı, hesaba bağlı bulut kayıtları ve akvaryum verileri, stoklar ve ilerleme, herkese açık akvaryumlar ve aktif pazar ilanları ile ilişkili profil bilgileri silme kapsamındadır. Hesap silme kalıcıdır. Yalnızca uygulamayı kaldırmak bulut verilerini silmez. Kullandığın cihazlardaki yerel oyun dosyalarını cihaz ayarlarından ayrıca kaldırman gerekebilir.</p><h2>Neler saklanabilir?</h2><p>Kalıcı satın alımları doğrulamak ve geri yüklemek, mükerrer teslimat veya dolandırıcılığı önlemek, iadeleri işlemek ve geçerli yasal yükümlülükleri yerine getirmek için asgari satın alma ve işlem doğrulama kayıtları saklanabilir. Bu kayıtların kullanımı bu amaçlarla sınırlıdır. Kalıcı satın alma doğrulaması, satın alma hakkı boyunca; diğer mali ve güvenlik kayıtları ise iade, dolandırıcılığı önleme veya yasal yükümlülüklerin geçerli olduğu süre boyunca gerekli olabilir. Uygulanan istisna ve saklama süresi talep işlenirken açıklanır. Diğer oyuncuların işlem kayıtlarında, herkese açık profilin korunmadan işlem bilgileri kalabilir.</p><p>Hesap silme Apple veya Google satın alımını otomatik iade etmez, mağaza aboneliğini iptal etmez ve Apple/Google hesabını silmez. Mağazanın ödeme ve iade kuralları geçerlidir.</p></section>
+    <footer class="footer">
+      <div class="footer-links">
+        <a href="./privacy.html">Privacy Policy</a>
+        <span>•</span>
+        <a href="./community.html">Community Rules</a>
+        <span>•</span>
+        <a href="./delete-account.html">Delete Account</a>
+        <span>•</span>
+        <a href="mailto:yilmazalicagatay@gmail.com">Contact</a>
+      </div>
+      <div>My Little Aquarium: 3D Sim · Ali Çağatay Yılmaz · Updated / Güncelleme: 15 November / Kasım 2026</div>
+    </footer>
+  </main>
+</body>
+</html>
