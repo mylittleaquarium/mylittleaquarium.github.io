@@ -58,8 +58,8 @@
     x: "https://x.com/MyLilAquarium",
     instagram: "https://www.instagram.com/mylilaquariumgame/",
     instagramTr: "https://www.instagram.com/mylilaquariumgame.tr/",
-    privacy: "https://my-little-aquarium-privacy.fearlessosprey8.chatgpt.site/",
-    rules: "https://my-little-aquarium-privacy.fearlessosprey8.chatgpt.site/community.html",
+    privacy: "./privacy.html",
+    rules: "./community.html",
     email: "yilmazalicagatay@gmail.com"
   };
 
